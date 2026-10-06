@@ -1,5 +1,5 @@
 """
-Collects the Polish corpus from all sources and creates a summary.
+Collects the Italian corpus from all sources and creates a summary.
 
 Usage:
     python main.py                      # 200 000 words from each source
@@ -13,10 +13,10 @@ import importlib
 import json
 from pathlib import Path
 
-BAZA = Path(__file__).parent
-RAW = BAZA / "raw"
+BASE_DIR = Path(__file__).parent
+RAW = BASE_DIR / "raw"
 
-# nazwa katalogu w raw/  ->  moduł ze skryptem źródła
+# directory name in raw/ -> source script module
 SOURCES = {
     "wikipedia": "wikipedia_source",
     "literature": "literarture_source",
@@ -25,7 +25,7 @@ SOURCES = {
 
 
 def count_words(catalog: Path) -> tuple[int, int]:
-    """Liczy pliki .txt i słowa (przybliżenie: podział po białych znakach)."""
+    """Counts .txt files and words (approximation: whitespace split)."""
     files = [p for p in catalog.rglob("*.txt")]
     words = sum(
         len(p.read_text(encoding="utf-8", errors="replace").split()) for p in files
@@ -48,10 +48,10 @@ def main():
             module = importlib.import_module(SOURCES[name])
             result = module.collect(RAW / name, args.goal)
             print(f"OK: {result}")
-        except Exception as e:  # jedno źródło nie może wywrócić reszty
+        except Exception as e:  # a failure in one source should not crash the rest
             print(f"ERROR in source {name}: {type(e).__name__}: {e}")
 
-    # podsumowanie liczone z faktycznych plików (uwzględnia też ręcznie dodane)
+    # summary computed from actual files (also includes manually added ones)
     print("\n=== SUMMARY (raw corpus, before cleaning) ===")
     summary, total = {}, 0
     for name in SOURCES:

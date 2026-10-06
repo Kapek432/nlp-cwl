@@ -1,8 +1,8 @@
 """Source 2: Italian literature from Project Gutenberg.
 
-Lista książek: najpierw API Gutendex, a gdy nie odpowiada (bywa wolne) -
-wyszukiwarka gutenberg.org. Pliki już pobrane są pomijane, więc skrypt
-można bezpiecznie uruchamiać ponownie (wznawia pracę).
+Book list: first via Gutendex API, and if unresponsive (can be slow) -
+gutenberg.org search. Already downloaded files are skipped, so the script
+can be safely rerun (resumes progress).
 """
 
 import re
@@ -11,10 +11,10 @@ from pathlib import Path
 
 import requests
 
-BAZA = Path(__file__).parent
-# Wpisz swój prawdziwy e-mail - to zalecenie polityki Wikimedii/Gutenberga.
+BASE_DIR = Path(__file__).parent
+# Provide your real email - recommended by Wikimedia/Gutenberg policies.
 HEADERS = {
-    "User-Agent": "KorpusWloski/1.0 (projekt studencki; kontakt: klipiec@student.agh.edu.pl)"
+    "User-Agent": "ItalianCorpus/1.0 (student project; contact: klipiec@student.agh.edu.pl)"
 }
 API = "https://gutendex.com/books/?languages=it"
 SEARCH_URL = (
@@ -23,9 +23,9 @@ SEARCH_URL = (
 )
 TXT_URL = "https://www.gutenberg.org/cache/epub/{id}/pg{id}.txt"
 
-MAX_WORDS_FROM_BOOK = 25_000  # żeby jeden autor nie zdominował korpusu
-MIN_BIRTH_YEAR = 1800  # w pierwszym przebiegu: język względnie współczesny
-PAUSE = 1.0  # sekundy między pobieraniami
+MAX_WORDS_FROM_BOOK = 25_000  # prevents a single author from dominating the corpus
+MIN_BIRTH_YEAR = 1800  # first pass: relatively modern language
+PAUSE = 1.0  # seconds between downloads
 
 START_RE = re.compile(
     r"\*\*\* ?START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*?\*\*\*",
@@ -45,7 +45,7 @@ SESSION.headers.update(HEADERS)
 
 
 def _get(url: str, retries: int = 4, timeout=(10, 120)) -> requests.Response:
-    """GET z ponawianiem (rosnące odstępy) i wydłużonym timeoutem."""
+    """GET with exponential backoff retries and extended timeout."""
     last = None
     for i in range(retries):
         try:
@@ -68,8 +68,8 @@ def _get(url: str, retries: int = 4, timeout=(10, 120)) -> requests.Response:
 def _books_gutendex():
     url = API
     while url:
-        dane = _get(url, retries=3, timeout=(10, 90)).json()
-        for b in dane["results"]:
+        data = _get(url, retries=3, timeout=(10, 90)).json()
+        for b in data["results"]:
             txt_url = _url_txt(b)
             if not txt_url:
                 continue
@@ -81,11 +81,11 @@ def _books_gutendex():
                 "year": authors[0].get("birth_year"),
                 "url": txt_url,
             }
-        url = dane.get("next")
+        url = data.get("next")
 
 
 def _books_gutenberg():
-    """Plan B: parsowanie wyników wyszukiwarki gutenberg.org (25 na stronę)."""
+    """Fallback: scrape gutenberg.org search results (25 per page)."""
     start = 1
     while True:
         html = _get(SEARCH_URL.format(start)).text
@@ -123,7 +123,7 @@ def _url_txt(book: dict) -> str | None:
 
 
 def _trim_content(text: str) -> str:
-    """Usuwa angielski nagłówek i stopkę licencyjną Gutenberga."""
+    """Removes Gutenberg's English header and licensing footer."""
     m = START_RE.search(text)
     if m:
         text = text[m.end() :]
@@ -147,7 +147,7 @@ def _trim_text(text: str, limit: int) -> tuple[str, int]:
 def collect(catalog: Path, words_goal: int = 200_000) -> dict:
     catalog.mkdir(parents=True, exist_ok=True)
 
-    # wznawianie: policz słowa z już pobranych książek
+    # resume: count words from already downloaded books
     used = {int(p.stem) for p in catalog.glob("*.txt") if p.stem.isdigit()}
     words = sum(
         len((catalog / f"{i}.txt").read_text(encoding="utf-8").split()) for i in used
@@ -156,14 +156,17 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
     if words:
         print(f"  [literature] resuming: {len(used)} books, {words} words already")
 
-    index_path = catalog / "_indeks.tsv"
+    index_path = catalog / "_index.tsv"
     is_new_index = not index_path.exists()
     index = open(index_path, "a", encoding="utf-8")
     if is_new_index:
         index.write("id\tauthor\ttitle\twords\n")
 
     try:
-        for only_new in (True, False):  # 1. przebieg: filtr roku, 2.: bez filtra
+        for only_new in (
+            True,
+            False,
+        ):  # pass 1: birth year filter, pass 2: without filter
             for k in _books():
                 if words >= words_goal:
                     break
@@ -202,4 +205,4 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
 
 
 if __name__ == "__main__":
-    print(collect(BAZA / "raw" / "literature"))
+    print(collect(BASE_DIR / "raw" / "literature"))

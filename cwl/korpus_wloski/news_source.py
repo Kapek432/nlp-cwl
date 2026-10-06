@@ -1,7 +1,7 @@
 """Source 3: Wikinews in Italian (contemporary journalism / news).
 
-Script continues where it left off: if it will be interrupted (or the server cuts the connection),
-run it again - it will add the missing articles to the already downloaded ones.
+The script resumes where it left off: if interrupted (or if the server cuts the connection),
+run it again - it will append newly downloaded articles to the existing ones.
 """
 
 import time
@@ -9,23 +9,23 @@ from pathlib import Path
 
 import requests
 
-BAZA = Path(__file__).parent
+BASE_DIR = Path(__file__).parent
 API = "https://it.wikinews.org/w/api.php"
-# !!! Wikimedia ogranicza (429) ruch z ogólnych User-Agentów.
-# Wpisz tu swój prawdziwy adres e-mail - to zalecenie polityki Wikimedii.
+# Wikimedia rate-limits (429) requests from generic User-Agents.
+# Provide your real email address here - recommended by Wikimedia policy.
 HEADERS = {
-    "User-Agent": "KorpusWloski/1.0 (projekt studencki; kontakt: klipiec@student.agh.edu.pl)"
+    "User-Agent": "ItalianCorpus/1.0 (student project; contact: klipiec@student.agh.edu.pl)"
 }
-PAUSE = 1.0  # sekundy między zapytaniami
+PAUSE = 1.0  # seconds between requests
 MIN_WORDS_FROM_ARTICLE = 80
-MAX_REPEATS = 50  # kiedy losowanie zaczyna dawać same duplikaty
+MAX_REPEATS = 50  # stop when random queries yield only duplicates
 
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
 
 def _get(params: dict, retries: int = 6) -> dict:
-    """GET z obsługą 429/503: czeka (Retry-After albo rosnąco) i ponawia."""
+    """GET with 429/503 handling: waits (Retry-After or exponential backoff) and retries."""
     for i in range(retries):
         r = SESSION.get(API, params=params, timeout=(10, 60))
         if r.status_code in (429, 503):
@@ -69,19 +69,26 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
     out_path = catalog / "wikinews_it.txt"
     seen_path = catalog / "_seen.txt"
 
-    # wznawianie: wczytaj to, co już mamy
-    seen = set(seen_path.read_text(encoding="utf-8").split()) if seen_path.exists() else set()
-    words = len(out_path.read_text(encoding="utf-8").split()) if out_path.exists() else 0
+    # resume: load what has already been downloaded
+    seen = (
+        set(seen_path.read_text(encoding="utf-8").split())
+        if seen_path.exists()
+        else set()
+    )
+    words = (
+        len(out_path.read_text(encoding="utf-8").split()) if out_path.exists() else 0
+    )
     articles, repeats, interrupted = 0, 0, False
     if words:
         print(f"  [wikinews] resuming: {words} words already")
 
-    with open(out_path, "a", encoding="utf-8") as f, open(
-        seen_path, "a", encoding="utf-8"
-    ) as s:
+    with (
+        open(out_path, "a", encoding="utf-8") as f,
+        open(seen_path, "a", encoding="utf-8") as s,
+    ):
         while words < words_goal and repeats < MAX_REPEATS:
             try:
-                pid, title, text = _random_article()
+                pid, _, text = _random_article()
             except RuntimeError as e:
                 print(f"  [wikinews] stopping: {e}. Run again in a few minutes.")
                 interrupted = True
@@ -119,4 +126,4 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
 
 
 if __name__ == "__main__":
-    print(collect(BAZA / "raw" / "wikinews"))
+    print(collect(BASE_DIR / "raw" / "wikinews"))

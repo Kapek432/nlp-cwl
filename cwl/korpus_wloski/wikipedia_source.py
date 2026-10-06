@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-BAZA = Path(__file__).parent
+BASE_DIR = Path(__file__).parent
 MIN_WORDS_IN_ARTICLE = 100
 
 
@@ -11,11 +11,11 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
 
     catalog.mkdir(parents=True, exist_ok=True)
 
-    # streaming=True - nie pobieramy całego dumpa
+    # streaming=True - avoids downloading the entire dump
     ds = load_dataset(
         "wikimedia/wikipedia", "20231101.it", split="train", streaming=True
     )
-    # tasowanie, żeby nie brać samych haseł od początku dumpa
+    # shuffle so we do not take entries only from the beginning of the dump
     ds = ds.shuffle(seed=42, buffer_size=10_000)
 
     words, articles = 0, 0
@@ -37,4 +37,4 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
 
 
 if __name__ == "__main__":
-    print(collect(BAZA / "raw" / "wikipedia"))
+    print(collect(BASE_DIR / "raw" / "wikipedia"))
