@@ -1,4 +1,5 @@
-"""Źródło 1: Wikipedia włoska."""
+"""Source 1: Italian Wikipedia."""
+
 from pathlib import Path
 
 BAZA = Path(__file__).parent
@@ -11,8 +12,9 @@ def collect(catalog: Path, words_goal: int = 200_000) -> dict:
     catalog.mkdir(parents=True, exist_ok=True)
 
     # streaming=True - nie pobieramy całego dumpa
-    ds = load_dataset("wikimedia/wikipedia", "20231101.it",
-                      split="train", streaming=True)
+    ds = load_dataset(
+        "wikimedia/wikipedia", "20231101.it", split="train", streaming=True
+    )
     # tasowanie, żeby nie brać samych haseł od początku dumpa
     ds = ds.shuffle(seed=42, buffer_size=10_000)
 
