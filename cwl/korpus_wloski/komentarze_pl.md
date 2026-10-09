@@ -1,3 +1,9 @@
+---
+tags:
+  - ćwiczenia
+  - nlp
+data: 2026-10-07
+---
 # Komentarze do analizy statystycznej korpusu włoskiego (PL)
 
 Polskie wersje komentarzy dodanych do notebooka `statistical_analysis_commented.ipynb`, w tej samej kolejności co w notebooku.

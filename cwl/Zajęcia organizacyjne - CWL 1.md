@@ -1,3 +1,10 @@
+---
+tags:
+  - ćwiczenia
+  - organizacyjne
+  - nlp
+data: 2026-10-06
+---
 - Informacja o praktykach
 - Temat zajęć: Przetwarzanie i analiza tekstów zapisanych w różnych językach naturalnych
 - Analiza na 3 poziomach złożoności:

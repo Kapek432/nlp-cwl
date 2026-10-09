@@ -1,3 +1,9 @@
+---
+tags:
+  - ćwiczenia
+  - nlp
+data: 2026-10-06
+---
 Plik `cleaner.py` służy do automatycznego przetwarzania i oczyszczania surowego korpusu tekstowego znajdującego się w katalogu `raw/`. Jego zadaniem jest przekształcenie plików tekstowych zawierających nieprzetworzony materiał językowy w uporządkowany korpus, w którym każde rozpoznane słowo znajduje się w osobnej linii. Program obsługuje dwa niezależne tryby przetwarzania apostrofów oraz dwa tryby filtrowania alfabetu, dzięki czemu możliwe jest wygenerowanie różnych wersji tego samego korpusu i porównanie ich statystyk.
 
 Na początku program definiuje katalog bazowy na podstawie lokalizacji pliku `cleaner.py`, a następnie przygotowuje wyrażenia regularne wykorzystywane podczas czyszczenia i tokenizacji tekstu. `JUNK_RE` służy do wykrywania i usuwania elementów, które nie powinny znaleźć się w korpusie językowym, takich jak adresy URL rozpoczynające się od `http://`, `https://` lub `www.`, adresy e-mail oraz znaczniki HTML i XML. Program definiuje również mapowanie różnych znaków apostrofu na standardowy znak `'`, dzięki czemu apostrofy występujące w różnych formach, np. `’`, `‘`, `ʼ`, `` ` `` czy `´`, są traktowane identycznie. Kolejnym elementem jest definicja dwóch wyrażeń regularnych odpowiedzialnych za tokenizację. W trybie `split` konstrukcja taka jak `l'anno` zostaje podzielona na dwa tokeny `l'` oraz `anno`, natomiast w trybie `keep` pozostaje jednym tokenem `l'anno`.
