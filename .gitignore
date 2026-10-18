@@ -1,0 +1,11 @@
+.venv/
+venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.DS_Store
+*.py[cod]
+# large corpus artifacts (reproducible from raw sources / scripts)
+cwl/korpus_wloski/raw/
+cwl/korpus_wloski/clean/
+cwl/korpus_wloski/figures/
