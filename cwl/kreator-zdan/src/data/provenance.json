@@ -1,0 +1,12 @@
+{
+  "verbSource": "https://github.com/unimorph/ita/blob/master/ita",
+  "verbLicense": "CC BY-SA 3.0",
+  "verbSourceSha256": "6347bb15b3d2c3dafcbe4adc0e7beaa97a8bc61bcccc345079afb154c03f1321",
+  "modifications": "Selected indicative forms from direct or pronominal paradigms (clitics removed in simple tenses); supplied absent paradigms from authored rule expansions; added Polish translations and supported construction labels.",
+  "nounAdjectiveMethod": "Authored lists and explicit inflections; rule-based review with Treccani. Per-entry links are lookup references, not a claim of independent dictionary certification.",
+  "counts": {
+    "nouns": 110,
+    "adjectives": 110,
+    "verbs": 110
+  }
+}

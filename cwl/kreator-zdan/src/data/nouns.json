@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "ragazza",
+    "lemma": "ragazza",
+    "translation": "dziewczynka",
+    "gender": "f",
+    "forms": {
+      "sg": "ragazza",
+      "pl": "ragazze"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/ragazza/"
+  },
+  {
+    "id": "ragazzo",
+    "lemma": "ragazzo",
+    "translation": "chłopiec",
+    "gender": "m",
+    "forms": {
+      "sg": "ragazzo",
+      "pl": "ragazzi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/ragazzo/"
+  },
+  {
+    "id": "bambino",
+    "lemma": "bambino",
+    "translation": "dziecko, chłopiec",
+    "gender": "m",
+    "forms": {
+      "sg": "bambino",
+      "pl": "bambini"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/bambino/"
+  },
+  {
+    "id": "bambina",
+    "lemma": "bambina",
+    "translation": "dziewczynka, dziecko",
+    "gender": "f",
+    "forms": {
+      "sg": "bambina",
+      "pl": "bambine"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/bambina/"
+  },
+  {
+    "id": "donna",
+    "lemma": "donna",
+    "translation": "kobieta",
+    "gender": "f",
+    "forms": {
+      "sg": "donna",
+      "pl": "donne"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/donna/"
+  },
+  {
+    "id": "uomo",
+    "lemma": "uomo",
+    "translation": "mężczyzna",
+    "gender": "m",
+    "forms": {
+      "sg": "uomo",
+      "pl": "uomini"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/uomo/"
+  },
+  {
+    "id": "amico",
+    "lemma": "amico",
+    "translation": "przyjaciel",
+    "gender": "m",
+    "forms": {
+      "sg": "amico",
+      "pl": "amici"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/amico/"
+  },
+  {
+    "id": "amica",
+    "lemma": "amica",
+    "translation": "przyjaciółka",
+    "gender": "f",
+    "forms": {
+      "sg": "amica",
+      "pl": "amiche"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/amica/"
+  },
+  {
+    "id": "studente",
+    "lemma": "studente",
+    "translation": "student",
+    "gender": "m",
+    "forms": {
+      "sg": "studente",
+      "pl": "studenti"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/studente/"
+  },
+  {
+    "id": "studentessa",
+    "lemma": "studentessa",
+    "translation": "studentka",
+    "gender": "f",
+    "forms": {
+      "sg": "studentessa",
+      "pl": "studentesse"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/studentessa/"
+  },
+  {
+    "id": "insegnante",
+    "lemma": "insegnante",
+    "translation": "nauczyciel (rodzaj męski)",
+    "gender": "m",
+    "forms": {
+      "sg": "insegnante",
+      "pl": "insegnanti"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/insegnante/"
+  },
+  {
+    "id": "medico",
+    "lemma": "medico",
+    "translation": "lekarz",
+    "gender": "m",
+    "forms": {
+      "sg": "medico",
+      "pl": "medici"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/medico/"
+  },
+  {
+    "id": "cuoco",
+    "lemma": "cuoco",
+    "translation": "kucharz",
+    "gender": "m",
+    "forms": {
+      "sg": "cuoco",
+      "pl": "cuochi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cuoco/"
+  },
+  {
+    "id": "fratello",
+    "lemma": "fratello",
+    "translation": "brat",
+    "gender": "m",
+    "forms": {
+      "sg": "fratello",
+      "pl": "fratelli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/fratello/"
+  },
+  {
+    "id": "sorella",
+    "lemma": "sorella",
+    "translation": "siostra",
+    "gender": "f",
+    "forms": {
+      "sg": "sorella",
+      "pl": "sorelle"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/sorella/"
+  },
+  {
+    "id": "padre",
+    "lemma": "padre",
+    "translation": "ojciec",
+    "gender": "m",
+    "forms": {
+      "sg": "padre",
+      "pl": "padri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/padre/"
+  },
+  {
+    "id": "madre",
+    "lemma": "madre",
+    "translation": "matka",
+    "gender": "f",
+    "forms": {
+      "sg": "madre",
+      "pl": "madri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/madre/"
+  },
+  {
+    "id": "nonno",
+    "lemma": "nonno",
+    "translation": "dziadek",
+    "gender": "m",
+    "forms": {
+      "sg": "nonno",
+      "pl": "nonni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/nonno/"
+  },
+  {
+    "id": "nonna",
+    "lemma": "nonna",
+    "translation": "babcia",
+    "gender": "f",
+    "forms": {
+      "sg": "nonna",
+      "pl": "nonne"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/nonna/"
+  },
+  {
+    "id": "zio",
+    "lemma": "zio",
+    "translation": "wujek",
+    "gender": "m",
+    "forms": {
+      "sg": "zio",
+      "pl": "zii"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/zio/"
+  },
+  {
+    "id": "zia",
+    "lemma": "zia",
+    "translation": "ciocia",
+    "gender": "f",
+    "forms": {
+      "sg": "zia",
+      "pl": "zie"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/zia/"
+  },
+  {
+    "id": "vicino",
+    "lemma": "vicino",
+    "translation": "sąsiad",
+    "gender": "m",
+    "forms": {
+      "sg": "vicino",
+      "pl": "vicini"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/vicino/"
+  },
+  {
+    "id": "vicina",
+    "lemma": "vicina",
+    "translation": "sąsiadka",
+    "gender": "f",
+    "forms": {
+      "sg": "vicina",
+      "pl": "vicine"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/vicina/"
+  },
+  {
+    "id": "attore",
+    "lemma": "attore",
+    "translation": "aktor",
+    "gender": "m",
+    "forms": {
+      "sg": "attore",
+      "pl": "attori"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/attore/"
+  },
+  {
+    "id": "attrice",
+    "lemma": "attrice",
+    "translation": "aktorka",
+    "gender": "f",
+    "forms": {
+      "sg": "attrice",
+      "pl": "attrici"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/attrice/"
+  },
+  {
+    "id": "cantante",
+    "lemma": "cantante",
+    "translation": "piosenkarz (rodzaj męski)",
+    "gender": "m",
+    "forms": {
+      "sg": "cantante",
+      "pl": "cantanti"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cantante/"
+  },
+  {
+    "id": "pittore",
+    "lemma": "pittore",
+    "translation": "malarz",
+    "gender": "m",
+    "forms": {
+      "sg": "pittore",
+      "pl": "pittori"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pittore/"
+  },
+  {
+    "id": "scrittore",
+    "lemma": "scrittore",
+    "translation": "pisarz",
+    "gender": "m",
+    "forms": {
+      "sg": "scrittore",
+      "pl": "scrittori"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/scrittore/"
+  },
+  {
+    "id": "cane",
+    "lemma": "cane",
+    "translation": "pies",
+    "gender": "m",
+    "forms": {
+      "sg": "cane",
+      "pl": "cani"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cane/"
+  },
+  {
+    "id": "gatto",
+    "lemma": "gatto",
+    "translation": "kot",
+    "gender": "m",
+    "forms": {
+      "sg": "gatto",
+      "pl": "gatti"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/gatto/"
+  },
+  {
+    "id": "cavallo",
+    "lemma": "cavallo",
+    "translation": "koń",
+    "gender": "m",
+    "forms": {
+      "sg": "cavallo",
+      "pl": "cavalli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cavallo/"
+  },
+  {
+    "id": "uccello",
+    "lemma": "uccello",
+    "translation": "ptak",
+    "gender": "m",
+    "forms": {
+      "sg": "uccello",
+      "pl": "uccelli"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/uccello/"
+  },
+  {
+    "id": "pesce",
+    "lemma": "pesce",
+    "translation": "ryba",
+    "gender": "m",
+    "forms": {
+      "sg": "pesce",
+      "pl": "pesci"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pesce/"
+  },
+  {
+    "id": "coniglio",
+    "lemma": "coniglio",
+    "translation": "królik",
+    "gender": "m",
+    "forms": {
+      "sg": "coniglio",
+      "pl": "conigli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/coniglio/"
+  },
+  {
+    "id": "leone",
+    "lemma": "leone",
+    "translation": "lew",
+    "gender": "m",
+    "forms": {
+      "sg": "leone",
+      "pl": "leoni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/leone/"
+  },
+  {
+    "id": "tigre",
+    "lemma": "tigre",
+    "translation": "tygrys",
+    "gender": "f",
+    "forms": {
+      "sg": "tigre",
+      "pl": "tigri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/tigre/"
+  },
+  {
+    "id": "mucca",
+    "lemma": "mucca",
+    "translation": "krowa",
+    "gender": "f",
+    "forms": {
+      "sg": "mucca",
+      "pl": "mucche"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/mucca/"
+  },
+  {
+    "id": "pecora",
+    "lemma": "pecora",
+    "translation": "owca",
+    "gender": "f",
+    "forms": {
+      "sg": "pecora",
+      "pl": "pecore"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pecora/"
+  },
+  {
+    "id": "farfalla",
+    "lemma": "farfalla",
+    "translation": "motyl",
+    "gender": "f",
+    "forms": {
+      "sg": "farfalla",
+      "pl": "farfalle"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/farfalla/"
+  },
+  {
+    "id": "ape",
+    "lemma": "ape",
+    "translation": "pszczoła",
+    "gender": "f",
+    "forms": {
+      "sg": "ape",
+      "pl": "api"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/ape/"
+  },
+  {
+    "id": "libro",
+    "lemma": "libro",
+    "translation": "książka",
+    "gender": "m",
+    "forms": {
+      "sg": "libro",
+      "pl": "libri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/libro/"
+  },
+  {
+    "id": "quaderno",
+    "lemma": "quaderno",
+    "translation": "zeszyt",
+    "gender": "m",
+    "forms": {
+      "sg": "quaderno",
+      "pl": "quaderni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/quaderno/"
+  },
+  {
+    "id": "giornale",
+    "lemma": "giornale",
+    "translation": "gazeta",
+    "gender": "m",
+    "forms": {
+      "sg": "giornale",
+      "pl": "giornali"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/giornale/"
+  },
+  {
+    "id": "lettera",
+    "lemma": "lettera",
+    "translation": "list",
+    "gender": "f",
+    "forms": {
+      "sg": "lettera",
+      "pl": "lettere"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/lettera/"
+  },
+  {
+    "id": "penna",
+    "lemma": "penna",
+    "translation": "długopis",
+    "gender": "f",
+    "forms": {
+      "sg": "penna",
+      "pl": "penne"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/penna/"
+  },
+  {
+    "id": "matita",
+    "lemma": "matita",
+    "translation": "ołówek",
+    "gender": "f",
+    "forms": {
+      "sg": "matita",
+      "pl": "matite"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/matita/"
+  },
+  {
+    "id": "tavolo",
+    "lemma": "tavolo",
+    "translation": "stół",
+    "gender": "m",
+    "forms": {
+      "sg": "tavolo",
+      "pl": "tavoli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/tavolo/"
+  },
+  {
+    "id": "sedia",
+    "lemma": "sedia",
+    "translation": "krzesło",
+    "gender": "f",
+    "forms": {
+      "sg": "sedia",
+      "pl": "sedie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/sedia/"
+  },
+  {
+    "id": "porta",
+    "lemma": "porta",
+    "translation": "drzwi",
+    "gender": "f",
+    "forms": {
+      "sg": "porta",
+      "pl": "porte"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/porta/"
+  },
+  {
+    "id": "finestra",
+    "lemma": "finestra",
+    "translation": "okno",
+    "gender": "f",
+    "forms": {
+      "sg": "finestra",
+      "pl": "finestre"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/finestra/"
+  },
+  {
+    "id": "casa",
+    "lemma": "casa",
+    "translation": "dom",
+    "gender": "f",
+    "forms": {
+      "sg": "casa",
+      "pl": "case"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/casa/"
+  },
+  {
+    "id": "scuola",
+    "lemma": "scuola",
+    "translation": "szkoła",
+    "gender": "f",
+    "forms": {
+      "sg": "scuola",
+      "pl": "scuole"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/scuola/"
+  },
+  {
+    "id": "negozio",
+    "lemma": "negozio",
+    "translation": "sklep",
+    "gender": "m",
+    "forms": {
+      "sg": "negozio",
+      "pl": "negozi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/negozio/"
+  },
+  {
+    "id": "strada",
+    "lemma": "strada",
+    "translation": "ulica",
+    "gender": "f",
+    "forms": {
+      "sg": "strada",
+      "pl": "strade"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/strada/"
+  },
+  {
+    "id": "piazza",
+    "lemma": "piazza",
+    "translation": "plac",
+    "gender": "f",
+    "forms": {
+      "sg": "piazza",
+      "pl": "piazze"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/piazza/"
+  },
+  {
+    "id": "giardino",
+    "lemma": "giardino",
+    "translation": "ogród",
+    "gender": "m",
+    "forms": {
+      "sg": "giardino",
+      "pl": "giardini"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/giardino/"
+  },
+  {
+    "id": "parco",
+    "lemma": "parco",
+    "translation": "park",
+    "gender": "m",
+    "forms": {
+      "sg": "parco",
+      "pl": "parchi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/parco/"
+  },
+  {
+    "id": "albero",
+    "lemma": "albero",
+    "translation": "drzewo",
+    "gender": "m",
+    "forms": {
+      "sg": "albero",
+      "pl": "alberi"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/albero/"
+  },
+  {
+    "id": "fiore",
+    "lemma": "fiore",
+    "translation": "kwiat",
+    "gender": "m",
+    "forms": {
+      "sg": "fiore",
+      "pl": "fiori"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/fiore/"
+  },
+  {
+    "id": "foglia",
+    "lemma": "foglia",
+    "translation": "liść",
+    "gender": "f",
+    "forms": {
+      "sg": "foglia",
+      "pl": "foglie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/foglia/"
+  },
+  {
+    "id": "mela",
+    "lemma": "mela",
+    "translation": "jabłko",
+    "gender": "f",
+    "forms": {
+      "sg": "mela",
+      "pl": "mele"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/mela/"
+  },
+  {
+    "id": "pera",
+    "lemma": "pera",
+    "translation": "gruszka",
+    "gender": "f",
+    "forms": {
+      "sg": "pera",
+      "pl": "pere"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pera/"
+  },
+  {
+    "id": "arancia",
+    "lemma": "arancia",
+    "translation": "pomarańcza",
+    "gender": "f",
+    "forms": {
+      "sg": "arancia",
+      "pl": "arance"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/arancia/"
+  },
+  {
+    "id": "banana",
+    "lemma": "banana",
+    "translation": "banan",
+    "gender": "f",
+    "forms": {
+      "sg": "banana",
+      "pl": "banane"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/banana/"
+  },
+  {
+    "id": "limone",
+    "lemma": "limone",
+    "translation": "cytryna",
+    "gender": "m",
+    "forms": {
+      "sg": "limone",
+      "pl": "limoni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/limone/"
+  },
+  {
+    "id": "pomodoro",
+    "lemma": "pomodoro",
+    "translation": "pomidor",
+    "gender": "m",
+    "forms": {
+      "sg": "pomodoro",
+      "pl": "pomodori"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pomodoro/"
+  },
+  {
+    "id": "patata",
+    "lemma": "patata",
+    "translation": "ziemniak",
+    "gender": "f",
+    "forms": {
+      "sg": "patata",
+      "pl": "patate"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/patata/"
+  },
+  {
+    "id": "carota",
+    "lemma": "carota",
+    "translation": "marchewka",
+    "gender": "f",
+    "forms": {
+      "sg": "carota",
+      "pl": "carote"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/carota/"
+  },
+  {
+    "id": "pizza",
+    "lemma": "pizza",
+    "translation": "pizza",
+    "gender": "f",
+    "forms": {
+      "sg": "pizza",
+      "pl": "pizze"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/pizza/"
+  },
+  {
+    "id": "panino",
+    "lemma": "panino",
+    "translation": "kanapka",
+    "gender": "m",
+    "forms": {
+      "sg": "panino",
+      "pl": "panini"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/panino/"
+  },
+  {
+    "id": "biscotto",
+    "lemma": "biscotto",
+    "translation": "ciastko",
+    "gender": "m",
+    "forms": {
+      "sg": "biscotto",
+      "pl": "biscotti"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/biscotto/"
+  },
+  {
+    "id": "torta",
+    "lemma": "torta",
+    "translation": "ciasto",
+    "gender": "f",
+    "forms": {
+      "sg": "torta",
+      "pl": "torte"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/torta/"
+  },
+  {
+    "id": "gelato",
+    "lemma": "gelato",
+    "translation": "lody, porcja lodów",
+    "gender": "m",
+    "forms": {
+      "sg": "gelato",
+      "pl": "gelati"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/gelato/"
+  },
+  {
+    "id": "uovo",
+    "lemma": "uovo",
+    "translation": "jajko",
+    "gender": "m",
+    "forms": {
+      "sg": "uovo",
+      "pl": "uova"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/uovo/",
+    "pluralGender": "f"
+  },
+  {
+    "id": "piatto",
+    "lemma": "piatto",
+    "translation": "talerz",
+    "gender": "m",
+    "forms": {
+      "sg": "piatto",
+      "pl": "piatti"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/piatto/"
+  },
+  {
+    "id": "bicchiere",
+    "lemma": "bicchiere",
+    "translation": "szklanka",
+    "gender": "m",
+    "forms": {
+      "sg": "bicchiere",
+      "pl": "bicchieri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/bicchiere/"
+  },
+  {
+    "id": "tazza",
+    "lemma": "tazza",
+    "translation": "filiżanka",
+    "gender": "f",
+    "forms": {
+      "sg": "tazza",
+      "pl": "tazze"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/tazza/"
+  },
+  {
+    "id": "bottiglia",
+    "lemma": "bottiglia",
+    "translation": "butelka",
+    "gender": "f",
+    "forms": {
+      "sg": "bottiglia",
+      "pl": "bottiglie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/bottiglia/"
+  },
+  {
+    "id": "cucchiaio",
+    "lemma": "cucchiaio",
+    "translation": "łyżka",
+    "gender": "m",
+    "forms": {
+      "sg": "cucchiaio",
+      "pl": "cucchiai"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cucchiaio/"
+  },
+  {
+    "id": "forchetta",
+    "lemma": "forchetta",
+    "translation": "widelec",
+    "gender": "f",
+    "forms": {
+      "sg": "forchetta",
+      "pl": "forchette"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/forchetta/"
+  },
+  {
+    "id": "coltello",
+    "lemma": "coltello",
+    "translation": "nóż",
+    "gender": "m",
+    "forms": {
+      "sg": "coltello",
+      "pl": "coltelli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/coltello/"
+  },
+  {
+    "id": "borsa",
+    "lemma": "borsa",
+    "translation": "torba",
+    "gender": "f",
+    "forms": {
+      "sg": "borsa",
+      "pl": "borse"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/borsa/"
+  },
+  {
+    "id": "zaino",
+    "lemma": "zaino",
+    "translation": "plecak",
+    "gender": "m",
+    "forms": {
+      "sg": "zaino",
+      "pl": "zaini"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/zaino/"
+  },
+  {
+    "id": "ombrello",
+    "lemma": "ombrello",
+    "translation": "parasol",
+    "gender": "m",
+    "forms": {
+      "sg": "ombrello",
+      "pl": "ombrelli"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/ombrello/"
+  },
+  {
+    "id": "orologio",
+    "lemma": "orologio",
+    "translation": "zegarek",
+    "gender": "m",
+    "forms": {
+      "sg": "orologio",
+      "pl": "orologi"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/orologio/"
+  },
+  {
+    "id": "telefono",
+    "lemma": "telefono",
+    "translation": "telefon",
+    "gender": "m",
+    "forms": {
+      "sg": "telefono",
+      "pl": "telefoni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/telefono/"
+  },
+  {
+    "id": "chiave",
+    "lemma": "chiave",
+    "translation": "klucz",
+    "gender": "f",
+    "forms": {
+      "sg": "chiave",
+      "pl": "chiavi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/chiave/"
+  },
+  {
+    "id": "macchina",
+    "lemma": "macchina",
+    "translation": "samochód",
+    "gender": "f",
+    "forms": {
+      "sg": "macchina",
+      "pl": "macchine"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/macchina/"
+  },
+  {
+    "id": "bicicletta",
+    "lemma": "bicicletta",
+    "translation": "rower",
+    "gender": "f",
+    "forms": {
+      "sg": "bicicletta",
+      "pl": "biciclette"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/bicicletta/"
+  },
+  {
+    "id": "treno",
+    "lemma": "treno",
+    "translation": "pociąg",
+    "gender": "m",
+    "forms": {
+      "sg": "treno",
+      "pl": "treni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/treno/"
+  },
+  {
+    "id": "aereo",
+    "lemma": "aereo",
+    "translation": "samolot",
+    "gender": "m",
+    "forms": {
+      "sg": "aereo",
+      "pl": "aerei"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/aereo/"
+  },
+  {
+    "id": "barca",
+    "lemma": "barca",
+    "translation": "łódź",
+    "gender": "f",
+    "forms": {
+      "sg": "barca",
+      "pl": "barche"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/barca/"
+  },
+  {
+    "id": "fotografia",
+    "lemma": "fotografia",
+    "translation": "fotografia",
+    "gender": "f",
+    "forms": {
+      "sg": "fotografia",
+      "pl": "fotografie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/fotografia/"
+  },
+  {
+    "id": "quadro",
+    "lemma": "quadro",
+    "translation": "obraz",
+    "gender": "m",
+    "forms": {
+      "sg": "quadro",
+      "pl": "quadri"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/quadro/"
+  },
+  {
+    "id": "canzone",
+    "lemma": "canzone",
+    "translation": "piosenka",
+    "gender": "f",
+    "forms": {
+      "sg": "canzone",
+      "pl": "canzoni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/canzone/"
+  },
+  {
+    "id": "storia",
+    "lemma": "storia",
+    "translation": "historia",
+    "gender": "f",
+    "forms": {
+      "sg": "storia",
+      "pl": "storie"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/storia/"
+  },
+  {
+    "id": "parola",
+    "lemma": "parola",
+    "translation": "słowo",
+    "gender": "f",
+    "forms": {
+      "sg": "parola",
+      "pl": "parole"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/parola/"
+  },
+  {
+    "id": "domanda",
+    "lemma": "domanda",
+    "translation": "pytanie",
+    "gender": "f",
+    "forms": {
+      "sg": "domanda",
+      "pl": "domande"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/domanda/"
+  },
+  {
+    "id": "risposta",
+    "lemma": "risposta",
+    "translation": "odpowiedź",
+    "gender": "f",
+    "forms": {
+      "sg": "risposta",
+      "pl": "risposte"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/risposta/"
+  },
+  {
+    "id": "problema",
+    "lemma": "problema",
+    "translation": "problem",
+    "gender": "m",
+    "forms": {
+      "sg": "problema",
+      "pl": "problemi"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/problema/"
+  },
+  {
+    "id": "esercizio",
+    "lemma": "esercizio",
+    "translation": "ćwiczenie",
+    "gender": "m",
+    "forms": {
+      "sg": "esercizio",
+      "pl": "esercizi"
+    },
+    "onset": "vowel",
+    "source": "https://www.treccani.it/vocabolario/esercizio/"
+  },
+  {
+    "id": "regalo",
+    "lemma": "regalo",
+    "translation": "prezent",
+    "gender": "m",
+    "forms": {
+      "sg": "regalo",
+      "pl": "regali"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/regalo/"
+  },
+  {
+    "id": "vestito",
+    "lemma": "vestito",
+    "translation": "sukienka, ubranie",
+    "gender": "m",
+    "forms": {
+      "sg": "vestito",
+      "pl": "vestiti"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/vestito/"
+  },
+  {
+    "id": "camicia",
+    "lemma": "camicia",
+    "translation": "koszula",
+    "gender": "f",
+    "forms": {
+      "sg": "camicia",
+      "pl": "camicie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/camicia/"
+  },
+  {
+    "id": "scarpa",
+    "lemma": "scarpa",
+    "translation": "but",
+    "gender": "f",
+    "forms": {
+      "sg": "scarpa",
+      "pl": "scarpe"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/scarpa/"
+  },
+  {
+    "id": "cappello",
+    "lemma": "cappello",
+    "translation": "kapelusz",
+    "gender": "m",
+    "forms": {
+      "sg": "cappello",
+      "pl": "cappelli"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/cappello/"
+  },
+  {
+    "id": "valigia",
+    "lemma": "valigia",
+    "translation": "walizka",
+    "gender": "f",
+    "forms": {
+      "sg": "valigia",
+      "pl": "valigie"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/valigia/"
+  },
+  {
+    "id": "specchio",
+    "lemma": "specchio",
+    "translation": "lustro",
+    "gender": "m",
+    "forms": {
+      "sg": "specchio",
+      "pl": "specchi"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/specchio/"
+  },
+  {
+    "id": "spettacolo",
+    "lemma": "spettacolo",
+    "translation": "przedstawienie",
+    "gender": "m",
+    "forms": {
+      "sg": "spettacolo",
+      "pl": "spettacoli"
+    },
+    "onset": "special",
+    "source": "https://www.treccani.it/vocabolario/spettacolo/"
+  },
+  {
+    "id": "sogno",
+    "lemma": "sogno",
+    "translation": "sen",
+    "gender": "m",
+    "forms": {
+      "sg": "sogno",
+      "pl": "sogni"
+    },
+    "onset": "normal",
+    "source": "https://www.treccani.it/vocabolario/sogno/"
+  }
+]
