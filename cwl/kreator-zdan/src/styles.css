@@ -1765,3 +1765,283 @@ button:hover {
     width: 42px;
   }
 }
+/* Two-clause exercises reuse the active clause's existing editor. */
+.composition-controls {
+  margin-bottom: 20px;
+}
+.mode-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 15px;
+}
+.mode-row > .field-label {
+  margin: 0;
+}
+.mode-switch {
+  width: 310px;
+}
+.compound-controls {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+.compound-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: #5d7065;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+.compound-intro svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.conjunction-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.conjunction-grid button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  border: 1px solid #e2e6ed;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px 15px;
+  color: #657484;
+  text-align: left;
+}
+.conjunction-grid button[aria-pressed="true"] {
+  border-color: #bdb0d8;
+  background: #f6f3fb;
+  color: #71588f;
+}
+.conjunction-grid strong {
+  font-size: 17px;
+  font-weight: 600;
+}
+.conjunction-grid span {
+  font-size: 12px;
+}
+.conjunction-grid small {
+  width: 100%;
+  font-size: 10px;
+}
+.conjunction-description {
+  margin: 12px 0 18px;
+  color: #657484;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.clause-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 17px;
+}
+.clause-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e0e6ed;
+  border-radius: 8px;
+  background: #fafbfd;
+  padding: 12px;
+  text-align: left;
+  color: #657484;
+}
+.clause-tabs button[aria-pressed="true"] {
+  background: #eef3fc;
+  border-color: #a6bce5;
+  color: #49669d;
+}
+.clause-number {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 29px;
+  height: 29px;
+  border-radius: 7px;
+  background: #fff;
+  border: 1px solid #e1e7f0;
+  font-size: 12px;
+}
+.clause-tabs strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.clause-tabs small {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+}
+.editing-label {
+  margin-left: auto;
+  font-size: 10px;
+}
+.tense-lock {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  background: #f5f2fa;
+  border: 1px solid #e6dfee;
+  border-radius: 8px;
+  padding: 14px;
+  color: #756487;
+  font-size: 12px;
+  line-height: 1.7;
+}
+.tense-lock > svg {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+.tense-lock strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 13px;
+}
+.compound-sentence {
+  min-height: 150px;
+}
+.compound-first {
+  color: #4f6d9d;
+}
+.compound-second {
+  color: #50795f;
+}
+.compound-join {
+  color: #816296;
+  font-weight: 600;
+}
+.compound-structure {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  margin: 0 0 17px;
+}
+.compound-structure > div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+}
+.clause-badge {
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #edf2fb;
+  color: #5274a6;
+  width: 32px;
+  height: 32px;
+  font-size: 13px;
+}
+.clause-badge.second {
+  background: #edf4ee;
+  color: #537f62;
+}
+.compound-structure strong {
+  font-size: 12px;
+  font-weight: 500;
+  color: #5c6c7d;
+}
+.compound-structure small {
+  font-size: 10px;
+  color: #667483;
+}
+.join-badge {
+  font-size: 13px;
+  color: #7c608e;
+  border: 1px solid #e6ddee;
+  border-radius: 7px;
+  padding: 6px 10px;
+  background: #faf7fc;
+}
+.compound-relation {
+  text-align: center;
+  font-size: 11px;
+  color: #736282;
+  margin: 0 0 20px;
+}
+@media (max-width: 700px) {
+  .mode-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .mode-switch {
+    width: 100%;
+  }
+  .compound-controls {
+    padding: 17px 15px;
+  }
+  .conjunction-grid {
+    gap: 7px;
+  }
+  .conjunction-grid button {
+    padding: 10px;
+    gap: 6px;
+  }
+  .conjunction-grid strong {
+    width: 100%;
+    font-size: 16px;
+  }
+  .conjunction-grid span {
+    font-size: 11px;
+  }
+  .conjunction-grid small {
+    font-size: 9px;
+    overflow-wrap: anywhere;
+  }
+  .clause-tabs {
+    gap: 8px;
+  }
+  .clause-tabs button {
+    padding: 9px;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .clause-tabs strong {
+    font-size: 12px;
+  }
+  .clause-tabs small {
+    font-size: 9px;
+  }
+  .editing-label {
+    width: 100%;
+    margin: 3px 0 0 36px;
+    font-size: 9px;
+  }
+  .clause-number {
+    width: 26px;
+    height: 26px;
+  }
+  .compound-intro,
+  .conjunction-description {
+    font-size: 11px;
+  }
+  .compound-sentence {
+    font-size: 25px;
+    min-height: 100px;
+  }
+  .compound-structure {
+    padding-top: 16px;
+    margin-bottom: 12px;
+  }
+  .compound-relation {
+    font-size: 10px;
+    margin-bottom: 15px;
+  }
+}

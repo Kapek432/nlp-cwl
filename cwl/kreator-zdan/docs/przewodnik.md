@@ -1,6 +1,6 @@
 # Przewodnik użytkownika - Frase
 
-Frase pomaga składać proste zdania po włosku i obserwować zgodność form. Interfejs jest po polsku, a listy słów zawierają włoskie hasła i polskie znaczenia. Wybory są przetwarzane lokalnie w przeglądarce.
+Frase pomaga składać proste i wybrane złożone zdania po włosku i obserwować zgodność form. Interfejs jest po polsku, a listy słów zawierają włoskie hasła i polskie znaczenia. Wybory są przetwarzane lokalnie w przeglądarce.
 
 ## 1. Wybierz podmiot
 
@@ -48,4 +48,20 @@ Klawisz Tab przenosi fokus między elementami, Shift+Tab cofa, Enter lub Spacja 
 
 Rodzajnik nieokreślony nie ma liczby mnogiej. Program w tym zakresie stosuje w liczbie mnogiej rodzajnik określony i wyświetla informację o ograniczeniu. Rzeczownik uovo zmienia w liczbie mnogiej rodzaj na żeński: le uova fresche. Niektóre hasła osobowe oznaczono jako męskie, np. insegnante; to konkretne użycie zapisane w słowniku, a nie twierdzenie, że słowo nie ma użyć żeńskich.
 
-Kreator ćwiczy składnię i odmianę. Przypadkowo wybrane słowa mogą tworzyć zdanie dziwne znaczeniowo. Ocena znaczenia, zdania złożone, pytania i negacja pozostają poza tym etapem.
+Kreator ćwiczy składnię i odmianę. Przypadkowo wybrane słowa mogą tworzyć zdanie dziwne znaczeniowo. Ocena znaczenia, inne konstrukcje złożone niż opisane poniżej, pytania i negacja pozostają poza tym etapem.
+
+## Zdanie złożone: dwa zdania i spójnik
+
+Pod nagłówkiem kreatora wybierz „Zdanie złożone”. W tym trybie obie części mają czas presente. Jeśli pierwsze zdanie miało wcześniej imperfetto lub futuro semplice, jego słowa zostają zachowane, a czas zmienia się na presente. Powrót do „Zdanie proste” zachowuje pierwszą część i ponownie pozwala wybierać trzy czasy.
+
+Wybierz spójnik: e (i) dodaje informację, ma (ale) wprowadza przeciwstawienie, a perché (ponieważ) wprowadza zdanie wyjaśniające przyczynę. Przyciski „Zdanie 1” i „Zdanie 2” przełączają edytowany formularz. Każde zdanie ma własny podmiot, czasownik, konstrukcję SV/SVO i ewentualne dopełnienie. Przełączanie formularza nie usuwa wybranych słów; wyszukiwanie można rozpocząć ponownie przy każdym przejściu między częściami.
+
+Najpierw uzupełnij pierwszą część, potem przejdź do drugiej. Wspólny podgląd uzyska oznaczenie „Zdanie gotowe” dopiero po uzupełnieniu obu. Generator usuwa kropkę między częściami, zaczyna drugą małą literą i umieszcza jedną kropkę na końcu. W tym schemacie stosujemy przecinek przed ma. Nie jest to twierdzenie, że przed każdym ma w dowolnej konstrukcji włoskiej musi występować przecinek.
+
+Przykłady dostępne przez „Wylosuj przykład” w tym trybie:
+
+- Io leggo un libro e tu ascolti una canzone. - Czytam książkę i ty słuchasz piosenki.
+- Io lavoro, ma tu riposi. - Pracuję, ale ty odpoczywasz.
+- La ragazza legge un libro perché il bambino dorme. - Dziewczynka czyta książkę, ponieważ dziecko śpi.
+
+„Wyjaśnij formy” opisuje funkcję spójnika oraz formy i konstrukcję każdego zdania. „Zacznij od nowa” czyści obie części, ustawia e i wybiera pierwszą część do edycji, zachowując tryb złożony. W tym trybie nie obsługujemy innych czasów, zdań warunkowych, trybu łączącego ani trzech lub więcej zdań składowych. Poprawność form nie gwarantuje sensownego związku przyczynowego lub przeciwstawienia.

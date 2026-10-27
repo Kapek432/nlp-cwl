@@ -86,3 +86,62 @@ it("losowanie wypełnia kreator kompletnym przykładem", async () => {
   expect(screen.getByText("Zdanie gotowe")).toBeVisible();
   expect(screen.getByTestId("sentence").textContent).toMatch(/\.$/);
 });
+it("buduje dwa niezależne zdania i zmienia spójnik oraz interpunkcję", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "Zdanie złożone" }));
+  expect(
+    screen.queryByRole("button", { name: /Futuro semplice/ }),
+  ).not.toBeInTheDocument();
+  await user.click(screen.getByRole("button", { name: "io — ja" }));
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "lavorare");
+  expect(screen.getByText("Uzupełnij oba zdania")).toBeVisible();
+  await user.click(screen.getByRole("button", { name: "Zdanie 2" }));
+  await user.click(screen.getByRole("button", { name: "tu — ty" }));
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "riposare");
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Io lavoro e tu riposi.",
+  );
+  await user.click(screen.getByRole("button", { name: "ma — ale" }));
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Io lavoro, ma tu riposi.",
+  );
+  await user.click(screen.getByRole("button", { name: "perché — ponieważ" }));
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Io lavoro perché tu riposi.",
+  );
+  await user.click(screen.getByRole("button", { name: "Wyjaśnij formy" }));
+  expect(
+    within(screen.getByRole("list")).getByText(
+      /Drugie zdanie wyjaśnia przyczynę pierwszego/,
+    ),
+  ).toBeVisible();
+  await user.click(screen.getByRole("button", { name: "Zdanie 1" }));
+  expect(screen.getByLabelText("Czasownik")).toHaveValue("lavorare");
+  expect(screen.getByRole("button", { name: "io — ja" })).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "mangiare");
+  await user.click(screen.getByRole("button", { name: /Z dopełnieniem/ }));
+  expect(screen.getByText("Uzupełnij oba zdania")).toBeVisible();
+  expect(screen.getByTestId("sentence").textContent).not.toMatch(/\.$/);
+  await user.click(screen.getByRole("button", { name: "Zdanie proste" }));
+  expect(screen.getByRole("button", { name: /Futuro semplice/ })).toBeVisible();
+  expect(screen.getByLabelText("Czasownik")).toHaveValue("mangiare");
+});
+it("losuje przykład złożony i resetuje obie części bez zmiany trybu", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "Zdanie złożone" }));
+  await user.click(screen.getByRole("button", { name: "Wylosuj przykład" }));
+  expect(screen.getByText("Zdanie gotowe")).toBeVisible();
+  expect(screen.getByTestId("sentence").textContent).toMatch(/\.$/);
+  await user.click(screen.getByRole("button", { name: "Zacznij od nowa" }));
+  expect(
+    screen.getByRole("button", { name: "Zdanie złożone" }),
+  ).toHaveAttribute("aria-pressed", "true");
+  expect(screen.getByText("Uzupełnij oba zdania")).toBeVisible();
+  await user.click(screen.getByRole("button", { name: "Zdanie 2" }));
+  expect(screen.getByLabelText("Czasownik")).toHaveValue("");
+});

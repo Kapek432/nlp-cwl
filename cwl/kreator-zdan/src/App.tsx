@@ -10,7 +10,13 @@ import {
   X,
   Info,
 } from "lucide-react";
-import { builderReducer, emptyPhrase, initialState } from "./state/builder";
+import { emptyPhrase } from "./state/builder";
+import type { BuilderAction } from "./state/builder";
+import { compositionReducer, initialComposition } from "./state/composition";
+import { buildCompoundSentence } from "./domain/compound";
+import { compoundExamples } from "./data/compound-examples";
+import { CompositionControls } from "./components/CompositionControls";
+import { CompoundPreview } from "./components/CompoundPreview";
 import { buildSentence } from "./domain/grammar";
 import { lexicon } from "./data/lexicon";
 import { examples } from "./data/examples";
@@ -55,7 +61,21 @@ function StepCard({
   );
 }
 export default function App() {
-  const [state, dispatch] = useReducer(builderReducer, initialState);
+  const [composition, dispatchComposition] = useReducer(
+    compositionReducer,
+    initialComposition,
+  );
+  const state = composition.clauses[composition.activeClause];
+  const dispatch = (action: BuilderAction) =>
+    dispatchComposition({ type: "edit", action });
+  const compoundResult =
+    composition.mode === "compound"
+      ? buildCompoundSentence(
+          composition.clauses,
+          composition.conjunction,
+          lexicon,
+        )
+      : null;
   const [generation, setGeneration] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const result = buildSentence(state, lexicon);
@@ -68,14 +88,24 @@ export default function App() {
   ];
   const count = completeSteps.filter(Boolean).length;
   const reset = () => {
-    dispatch({ type: "reset" });
+    dispatchComposition({ type: "reset" });
     setGeneration((g) => g + 1);
   };
   const random = () => {
-    let index = Math.floor(Math.random() * examples.length);
-    if (examples[index].text === result.text)
-      index = (index + 1) % examples.length;
-    dispatch({ type: "example", state: examples[index].state });
+    if (composition.mode === "compound") {
+      let index = Math.floor(Math.random() * compoundExamples.length);
+      if (compoundExamples[index].text === compoundResult?.text)
+        index = (index + 1) % compoundExamples.length;
+      dispatchComposition({
+        type: "example",
+        example: compoundExamples[index],
+      });
+    } else {
+      let index = Math.floor(Math.random() * examples.length);
+      if (examples[index].text === result.text)
+        index = (index + 1) % examples.length;
+      dispatch({ type: "example", state: examples[index].state });
+    }
     setGeneration((g) => g + 1);
   };
   return (
@@ -130,7 +160,7 @@ export default function App() {
                   lexicon.adjectives.length}{" "}
                 słów. Wiele możliwości.
               </strong>
-              <span>3 czasy · proste zdania · Twój rytm</span>
+              <span>Zdania proste i złożone · Twój rytm</span>
             </div>
           </div>
         </div>
@@ -155,6 +185,15 @@ export default function App() {
             </button>
           </div>
         </div>
+        <CompositionControls
+          state={composition}
+          dispatch={dispatchComposition}
+          complete={
+            composition.clauses.map(
+              (c) => buildSentence(c, lexicon).complete,
+            ) as [boolean, boolean]
+          }
+        />
         <div className="progress-strip" aria-label="Etapy budowania zdania">
           {[
             "Podmiot",
@@ -178,7 +217,10 @@ export default function App() {
           </span>
         </div>
         <div className="workspace-grid">
-          <div className="editor-column" key={generation}>
+          <div
+            className="editor-column"
+            key={`${generation}-${composition.mode}-${composition.activeClause}`}
+          >
             <StepCard
               number="01"
               title="Kto wykonuje czynność?"
@@ -204,10 +246,21 @@ export default function App() {
               tone="tense"
               done
             >
-              <TensePicker
-                value={state.tense}
-                onChange={(tense) => dispatch({ type: "tense", tense })}
-              />
+              {composition.mode === "compound" ? (
+                <p className="tense-lock">
+                  <Check size={16} />
+                  <span>
+                    <strong>Presente</strong>Oba zdania budujemy w czasie
+                    teraźniejszym. Pozostałe czasy są dostępne w trybie zdania
+                    prostego.
+                  </span>
+                </p>
+              ) : (
+                <TensePicker
+                  value={state.tense}
+                  onChange={(tense) => dispatch({ type: "tense", tense })}
+                />
+              )}
             </StepCard>
             {state.construction === "svo" ? (
               <StepCard
@@ -238,7 +291,14 @@ export default function App() {
               </div>
             )}
           </div>
-          <SentencePreview result={result} construction={state.construction} />
+          {compoundResult ? (
+            <CompoundPreview result={compoundResult} />
+          ) : (
+            <SentencePreview
+              result={result}
+              construction={state.construction}
+            />
+          )}
         </div>
         <footer className="page-footer">
           <span>
@@ -268,13 +328,14 @@ export default function App() {
         </div>
         <h2 id="about-title">Gramatyka, którą widać.</h2>
         <p>
-          Frase to edukacyjny generator prostych zdań włoskich, przygotowany na
-          etap analizy składniowej CWL.
+          Frase to edukacyjny generator zdań włoskich, przygotowany na etap
+          analizy składniowej CWL.
         </p>
         <ul>
           <li>110 rzeczowników, 110 czasowników i 110 przymiotników.</li>
           <li>Presente, imperfetto i futuro semplice.</li>
           <li>Zdania twierdzące SVO oraz SV, rodzajniki i zgodność form.</li>
+          <li>Dwa zdania w presente połączone przez e, ma lub perché.</li>
         </ul>
         <p>
           Ćwiczymy wybrane konstrukcje. Aplikacja nie ocenia sensu zdania i nie
@@ -317,7 +378,7 @@ export default function App() {
             CC BY-SA 3.0
           </a>
           . Zmiany: wybór podzbioru, usunięcie zaimków z form prostych, korekty
-          i uzupełnienia oraz polskie glosy. Pochodna tabela czasowników
+          i uzupełnienia oraz polskie tłumaczenia. Pochodna tabela czasowników
           zachowuje tę licencję.
         </p>
         <p className="field-note">

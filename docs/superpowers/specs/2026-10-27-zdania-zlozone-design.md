@@ -1,0 +1,9 @@
+# Rozszerzenie Frase o zdania złożone
+
+Użytkownik zatwierdził rozszerzenie: dwa zdania proste w presente, połączone przez e (i), ma (ale) albo perché (ponieważ). Zachowujemy obecny kreator i jego reguły SV/SVO, słownik oraz dotychczasowe trzy czasy w trybie zdania prostego. Nie dodajemy zdań warunkowych, trybu łączącego ani dowolnej liczby zdań składowych.
+
+Interfejs otrzymuje wybór „Zdanie proste” / „Zdanie złożone”. W trybie złożonym użytkownik przełącza się między edycją pierwszego i drugiego zdania, wybiera spójnik i przez cały czas widzi wspólny podgląd. Jeden aktywny formularz zapobiega powieleniu etykiet i długiej stronie z ośmioma kartami. Oba zdania zachowują niezależne wybory. Wejście w tryb złożony ustawia presente w obu zdaniach; powrót do prostego zachowuje pierwsze zdanie i ponownie udostępnia trzy czasy. Reset czyści oba zdania, zachowując wybrany tryb. Losowanie dostarcza kompletny przykład odpowiedni do trybu.
+
+Generator usuwa kropkę między zdaniami, zaczyna drugie zdanie małą literą i umieszcza jedną kropkę na końcu kompletnego wyniku. W obsługiwanym schemacie stawia przecinek przed ma; nie dodaje go przed e ani przed następującym po zdaniu głównym wyjaśnieniem przyczyny z perché. Kompletność wymaga uzupełnienia obu zdań; brakujące pola nie mogą prowadzić do oznaczenia „Zdanie gotowe”. Podgląd i wyjaśnienia opisują funkcję spójnika i obie konstrukcje. Ocena sensowności związku przyczynowego lub przeciwstawienia pozostaje po stronie użytkownika.
+
+Wdrożenie wykorzystuje dotychczasowy reduktor jako mechanizm edycji pojedynczego zdania, otoczony stanem całej wypowiedzi. Nowe testy obejmują łączenie, interpunkcję, małą literę i apostrof w drugim zdaniu, niekompletne wybory, wymuszenie presente, niezależność obu formularzy, przełączanie trybu, reset i losowanie. Dokumentacja otrzymuje instrukcję nowego trybu oraz jawne ograniczenie do presente.

@@ -10,7 +10,7 @@ Zmiany względem UniMorph: wybór podzbioru, usunięcie zaimków z części form
 
 ## Rzeczowniki i przymiotniki
 
-Listy, polskie glosy i jawne formy utworzono na potrzeby aplikacji. Odmianę sprawdzono regułowo, z uwzględnieniem zmian pisowni, form nieregularnych oraz zmiany rodzaju uovo → uova. Odnośnik przy haśle prowadzi do konkretnego hasła słownikowego jako punkt dalszej kontroli; nie oznacza indywidualnej certyfikacji wszystkich 220 haseł przez redakcję słownika. Przed wykorzystaniem jako ocenianego materiału dydaktycznego zalecana jest również kontrola prowadzącego lub osoby znającej włoski.
+Listy, polskie tłumaczenia i jawne formy utworzono na potrzeby aplikacji. Odmianę sprawdzono regułowo, z uwzględnieniem zmian pisowni, form nieregularnych oraz zmiany rodzaju uovo → uova. Odnośnik przy haśle prowadzi do konkretnego hasła słownikowego jako punkt dalszej kontroli; nie oznacza indywidualnej certyfikacji wszystkich 220 haseł przez redakcję słownika. Przed wykorzystaniem jako ocenianego materiału dydaktycznego zalecana jest również kontrola prowadzącego lub osoby znającej włoski.
 
 Reguły odniesienia:
 
@@ -23,3 +23,12 @@ Reguły odniesienia:
 ## Zakres weryfikacji
 
 Testy automatyczne sprawdzają kompletność haseł i wszystkie deklarowane komórki odmiany; wybrane przypadki porównują z niezależnymi oczekiwaniami. Nie dowodzi to poprawności każdej możliwej kombinacji semantycznej. Polskie tłumaczenia dotyczą wybranego użycia, a lista konstrukcji nie jest pełnym opisem wszystkich znaczeń danego czasownika. Aplikacja nie obsługuje m.in. wymaganego orzecznika, obowiązkowych dopełnień przyimkowych i konstrukcji zwrotnych.
+
+## Zdania złożone w presente
+
+Rozszerzenie ogranicza się do dwóch zdań twierdzących w trybie oznajmującym. E realizuje połączenie współrzędne łączne, ma współrzędne przeciwstawne, a perché podrzędne przyczynowe umieszczone po zdaniu głównym. Przecinek przed ma jest przyjętym schematem redakcyjnym tego ćwiczenia, nie uniwersalnym obowiązkiem dla wszystkich użyć spójnika. Wybór obu zdań w presente jest ograniczeniem aplikacji, nie ogólną regułą uzgadniania włoskich czasów.
+
+- [Treccani: congiunzioni copulative](https://www.treccani.it/enciclopedia/congiunzioni-copulative_%28La-grammatica-italiana%29/) - funkcja łącząca e.
+- [Treccani: congiunzioni avversative](https://www.treccani.it/enciclopedia/congiunzioni-avversative_%28La-grammatica-italiana%29/) - relacja przeciwstawienia z ma.
+- [Treccani: proposizioni causali](https://www.treccani.it/enciclopedia/proposizioni-causali_%28La-grammatica-italiana%29/) - przyczynowe perché i użycie trybu oznajmującego w typowych zdaniach oznajmujących.
+- [Treccani: przecinek przed spójnikami przeciwstawnymi](https://www.treccani.it/magazine/lingua_italiana/domande_e_risposte/grammatica/grammatica_1796.html) - interpunkcja zależy od budowy i zamierzonego podziału wypowiedzi.
