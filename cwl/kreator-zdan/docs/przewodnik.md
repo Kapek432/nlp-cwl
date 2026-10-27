@@ -1,0 +1,51 @@
+# Przewodnik użytkownika - Frase
+
+Frase pomaga składać proste zdania po włosku i obserwować zgodność form. Interfejs jest po polsku, a listy słów zawierają włoskie hasła i polskie znaczenia. Wybory są przetwarzane lokalnie w przeglądarce.
+
+## 1. Wybierz podmiot
+
+W karcie „Kto wykonuje czynność?” wybierz zaimek osobowy albo rzeczownik. Tabela zaimków ma wiersze dla trzech osób i kolumny dla liczby pojedynczej oraz mnogiej. Przy trzeciej osobie liczby pojedynczej dostępne są lui i lei.
+
+Dla rzeczownika wyszukaj hasło po polsku lub włosku, następnie wybierz je z listy pod wyszukiwarką. Samo wpisanie tekstu do filtra nie wybiera słowa. Ustaw liczbę i rodzajnik; program pokazuje rodzaj gramatyczny rzeczownika. Przycisk „Dodaj przymiotnik” rozwija opcjonalny wybór przymiotnika. Program dobiera jego formę i umieszcza go po rzeczowniku.
+
+## 2. Wybierz czasownik
+
+W karcie „Co robi?” wyszukaj i wybierz czasownik. Jeśli dostępne są dwa użycia, wybierz „Z dopełnieniem” lub „Bez dopełnienia”. Dla konstrukcji SVO musisz uzupełnić kartę „Kogo lub czego dotyczy czynność?”. W konstrukcji SV karta ta znika, a poprzednie dopełnienie zostaje usunięte z wyniku i stanu.
+
+## 3. Ustaw czas
+
+Presente opisuje m.in. czynności teraźniejsze i zwyczaje. Imperfetto nadaje się m.in. do opisów i zwyczajów w przeszłości. Futuro semplice pozwala budować zdania o przyszłości. Są to skrócone wskazówki edukacyjne, a nie pełny opis użycia czasów.
+
+Forma czasownika zależy od osoby i liczby podmiotu. Podmiot rzeczownikowy wymaga trzeciej osoby. Zmiana podmiotu lub czasu aktualizuje odmianę bez dodatkowego przycisku zatwierdzania.
+
+## 4. Dodaj dopełnienie
+
+Dla SVO wybierz rzeczownik odpowiadający na „kogo? co?”, jego liczbę, rodzajnik i ewentualnie przymiotnik. Na przykład podmiot ragazza w liczbie mnogiej, przymiotnik piccolo, czasownik mangiare w presente i dopełnienie una mela dają zdanie „Le ragazze piccole mangiano una mela.”.
+
+![Kompletny przykład SVO w układzie komputerowym](screenshots/desktop.png)
+
+## 5. Obejrzyj wynik i objaśnienia
+
+Podgląd zmienia się po każdym wyborze. Niebieski segment to podmiot, pomarańczowy orzeczenie, a zielony dopełnienie. Dopóki wymagane pola są puste, wyświetla się „Uzupełnij zdanie”. Dopiero kompletny wynik ma końcową kropkę i oznaczenie „Zdanie gotowe”. To oznaczenie dotyczy obsługiwanej konstrukcji; nie ocenia sensu wypowiedzi.
+
+„Wyjaśnij formy” pokazuje źródło formy czasownika, dobór rodzajników i zgodność przymiotników z rzeczownikami. Możesz potem zmienić jeden element i porównać wynik. Na przykład mangiano zmieni się na mangeranno po wybraniu futuro semplice dla tego samego podmiotu.
+
+![Przykład z rozwiniętymi wyjaśnieniami](screenshots/wyjasnienia.png)
+
+## 6. Przykłady i reset
+
+„Wylosuj przykład” ładuje jeden z dziesięciu przygotowanych zestawów wyborów. Przykłady obejmują wszystkie trzy czasy oraz obie konstrukcje. Można dalej je modyfikować. „Zacznij od nowa” usuwa wybory i przywraca domyślne presente. Odświeżenie strony także rozpoczyna nową sesję.
+
+## Telefon i klawiatura
+
+Na telefonie podgląd znajduje się nad kartami wyborów, aby wynik można było łatwo znaleźć. Po zmianie słów przewiń do podglądu. Poniższy rzeczywisty zrzut przedstawia szerokość 360 px i zdanie „Noi sogneremo.”.
+
+![Mobilny przykład SV w futuro semplice](screenshots/mobile.png)
+
+Klawisz Tab przenosi fokus między elementami, Shift+Tab cofa, Enter lub Spacja aktywuje przyciski. Lista wyboru obsługuje klawiaturę zgodnie z systemem i przeglądarką; w testowanej przeglądarce otworzono ją strzałką w dół, wpisano początek hasła i zatwierdzono Enter. Widoczna obwódka wskazuje aktualny fokus. „Zakres i źródła” w stopce otwiera informacje o aplikacji; okno można zamknąć przyciskiem lub Escape.
+
+## Co warto wiedzieć
+
+Rodzajnik nieokreślony nie ma liczby mnogiej. Program w tym zakresie stosuje w liczbie mnogiej rodzajnik określony i wyświetla informację o ograniczeniu. Rzeczownik uovo zmienia w liczbie mnogiej rodzaj na żeński: le uova fresche. Niektóre hasła osobowe oznaczono jako męskie, np. insegnante; to konkretne użycie zapisane w słowniku, a nie twierdzenie, że słowo nie ma użyć żeńskich.
+
+Kreator ćwiczy składnię i odmianę. Przypadkowo wybrane słowa mogą tworzyć zdanie dziwne znaczeniowo. Ocena znaczenia, zdania złożone, pytania i negacja pozostają poza tym etapem.

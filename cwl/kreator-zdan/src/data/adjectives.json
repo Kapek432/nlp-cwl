@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "piccolo",
+    "lemma": "piccolo",
+    "translation": "mały",
+    "forms": {
+      "m_sg": "piccolo",
+      "f_sg": "piccola",
+      "m_pl": "piccoli",
+      "f_pl": "piccole"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/piccolo/"
+  },
+  {
+    "id": "grande",
+    "lemma": "grande",
+    "translation": "duży",
+    "forms": {
+      "m_sg": "grande",
+      "f_sg": "grande",
+      "m_pl": "grandi",
+      "f_pl": "grandi"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/grande/"
+  },
+  {
+    "id": "alto",
+    "lemma": "alto",
+    "translation": "wysoki",
+    "forms": {
+      "m_sg": "alto",
+      "f_sg": "alta",
+      "m_pl": "alti",
+      "f_pl": "alte"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/alto/"
+  },
+  {
+    "id": "basso",
+    "lemma": "basso",
+    "translation": "niski",
+    "forms": {
+      "m_sg": "basso",
+      "f_sg": "bassa",
+      "m_pl": "bassi",
+      "f_pl": "basse"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/basso/"
+  },
+  {
+    "id": "lungo",
+    "lemma": "lungo",
+    "translation": "długi",
+    "forms": {
+      "m_sg": "lungo",
+      "f_sg": "lunga",
+      "m_pl": "lunghi",
+      "f_pl": "lunghe"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/lungo/"
+  },
+  {
+    "id": "corto",
+    "lemma": "corto",
+    "translation": "krótki",
+    "forms": {
+      "m_sg": "corto",
+      "f_sg": "corta",
+      "m_pl": "corti",
+      "f_pl": "corte"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/corto/"
+  },
+  {
+    "id": "nuovo",
+    "lemma": "nuovo",
+    "translation": "nowy",
+    "forms": {
+      "m_sg": "nuovo",
+      "f_sg": "nuova",
+      "m_pl": "nuovi",
+      "f_pl": "nuove"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/nuovo/"
+  },
+  {
+    "id": "vecchio",
+    "lemma": "vecchio",
+    "translation": "stary",
+    "forms": {
+      "m_sg": "vecchio",
+      "f_sg": "vecchia",
+      "m_pl": "vecchi",
+      "f_pl": "vecchie"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/vecchio/"
+  },
+  {
+    "id": "giovane",
+    "lemma": "giovane",
+    "translation": "młody",
+    "forms": {
+      "m_sg": "giovane",
+      "f_sg": "giovane",
+      "m_pl": "giovani",
+      "f_pl": "giovani"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/giovane/"
+  },
+  {
+    "id": "rosso",
+    "lemma": "rosso",
+    "translation": "czerwony",
+    "forms": {
+      "m_sg": "rosso",
+      "f_sg": "rossa",
+      "m_pl": "rossi",
+      "f_pl": "rosse"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/rosso/"
+  },
+  {
+    "id": "nero",
+    "lemma": "nero",
+    "translation": "czarny",
+    "forms": {
+      "m_sg": "nero",
+      "f_sg": "nera",
+      "m_pl": "neri",
+      "f_pl": "nere"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/nero/"
+  },
+  {
+    "id": "bianco",
+    "lemma": "bianco",
+    "translation": "biały",
+    "forms": {
+      "m_sg": "bianco",
+      "f_sg": "bianca",
+      "m_pl": "bianchi",
+      "f_pl": "bianche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/bianco/"
+  },
+  {
+    "id": "verde",
+    "lemma": "verde",
+    "translation": "zielony",
+    "forms": {
+      "m_sg": "verde",
+      "f_sg": "verde",
+      "m_pl": "verdi",
+      "f_pl": "verdi"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/verde/"
+  },
+  {
+    "id": "giallo",
+    "lemma": "giallo",
+    "translation": "żółty",
+    "forms": {
+      "m_sg": "giallo",
+      "f_sg": "gialla",
+      "m_pl": "gialli",
+      "f_pl": "gialle"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/giallo/"
+  },
+  {
+    "id": "azzurro",
+    "lemma": "azzurro",
+    "translation": "błękitny",
+    "forms": {
+      "m_sg": "azzurro",
+      "f_sg": "azzurra",
+      "m_pl": "azzurri",
+      "f_pl": "azzurre"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/azzurro/"
+  },
+  {
+    "id": "grigio",
+    "lemma": "grigio",
+    "translation": "szary",
+    "forms": {
+      "m_sg": "grigio",
+      "f_sg": "grigia",
+      "m_pl": "grigi",
+      "f_pl": "grigie"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/grigio/"
+  },
+  {
+    "id": "caldo",
+    "lemma": "caldo",
+    "translation": "ciepły",
+    "forms": {
+      "m_sg": "caldo",
+      "f_sg": "calda",
+      "m_pl": "caldi",
+      "f_pl": "calde"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/caldo/"
+  },
+  {
+    "id": "freddo",
+    "lemma": "freddo",
+    "translation": "zimny",
+    "forms": {
+      "m_sg": "freddo",
+      "f_sg": "fredda",
+      "m_pl": "freddi",
+      "f_pl": "fredde"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/freddo/"
+  },
+  {
+    "id": "pulito",
+    "lemma": "pulito",
+    "translation": "czysty",
+    "forms": {
+      "m_sg": "pulito",
+      "f_sg": "pulita",
+      "m_pl": "puliti",
+      "f_pl": "pulite"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/pulito/"
+  },
+  {
+    "id": "sporco",
+    "lemma": "sporco",
+    "translation": "brudny",
+    "forms": {
+      "m_sg": "sporco",
+      "f_sg": "sporca",
+      "m_pl": "sporci",
+      "f_pl": "sporce"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/sporco/"
+  },
+  {
+    "id": "aperto",
+    "lemma": "aperto",
+    "translation": "otwarty",
+    "forms": {
+      "m_sg": "aperto",
+      "f_sg": "aperta",
+      "m_pl": "aperti",
+      "f_pl": "aperte"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/aperto/"
+  },
+  {
+    "id": "chiuso",
+    "lemma": "chiuso",
+    "translation": "zamknięty",
+    "forms": {
+      "m_sg": "chiuso",
+      "f_sg": "chiusa",
+      "m_pl": "chiusi",
+      "f_pl": "chiuse"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/chiuso/"
+  },
+  {
+    "id": "pieno",
+    "lemma": "pieno",
+    "translation": "pełny",
+    "forms": {
+      "m_sg": "pieno",
+      "f_sg": "piena",
+      "m_pl": "pieni",
+      "f_pl": "piene"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/pieno/"
+  },
+  {
+    "id": "vuoto",
+    "lemma": "vuoto",
+    "translation": "pusty",
+    "forms": {
+      "m_sg": "vuoto",
+      "f_sg": "vuota",
+      "m_pl": "vuoti",
+      "f_pl": "vuote"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/vuoto/"
+  },
+  {
+    "id": "ricco",
+    "lemma": "ricco",
+    "translation": "bogaty",
+    "forms": {
+      "m_sg": "ricco",
+      "f_sg": "ricca",
+      "m_pl": "ricchi",
+      "f_pl": "ricche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/ricco/"
+  },
+  {
+    "id": "povero",
+    "lemma": "povero",
+    "translation": "biedny",
+    "forms": {
+      "m_sg": "povero",
+      "f_sg": "povera",
+      "m_pl": "poveri",
+      "f_pl": "povere"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/povero/"
+  },
+  {
+    "id": "facile",
+    "lemma": "facile",
+    "translation": "łatwy",
+    "forms": {
+      "m_sg": "facile",
+      "f_sg": "facile",
+      "m_pl": "facili",
+      "f_pl": "facili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/facile/"
+  },
+  {
+    "id": "difficile",
+    "lemma": "difficile",
+    "translation": "trudny",
+    "forms": {
+      "m_sg": "difficile",
+      "f_sg": "difficile",
+      "m_pl": "difficili",
+      "f_pl": "difficili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/difficile/"
+  },
+  {
+    "id": "semplice",
+    "lemma": "semplice",
+    "translation": "prosty",
+    "forms": {
+      "m_sg": "semplice",
+      "f_sg": "semplice",
+      "m_pl": "semplici",
+      "f_pl": "semplici"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/semplice/"
+  },
+  {
+    "id": "complicato",
+    "lemma": "complicato",
+    "translation": "skomplikowany",
+    "forms": {
+      "m_sg": "complicato",
+      "f_sg": "complicata",
+      "m_pl": "complicati",
+      "f_pl": "complicate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/complicato/"
+  },
+  {
+    "id": "veloce",
+    "lemma": "veloce",
+    "translation": "szybki",
+    "forms": {
+      "m_sg": "veloce",
+      "f_sg": "veloce",
+      "m_pl": "veloci",
+      "f_pl": "veloci"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/veloce/"
+  },
+  {
+    "id": "lento",
+    "lemma": "lento",
+    "translation": "powolny",
+    "forms": {
+      "m_sg": "lento",
+      "f_sg": "lenta",
+      "m_pl": "lenti",
+      "f_pl": "lente"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/lento/"
+  },
+  {
+    "id": "forte",
+    "lemma": "forte",
+    "translation": "silny",
+    "forms": {
+      "m_sg": "forte",
+      "f_sg": "forte",
+      "m_pl": "forti",
+      "f_pl": "forti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/forte/"
+  },
+  {
+    "id": "debole",
+    "lemma": "debole",
+    "translation": "słaby",
+    "forms": {
+      "m_sg": "debole",
+      "f_sg": "debole",
+      "m_pl": "deboli",
+      "f_pl": "deboli"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/debole/"
+  },
+  {
+    "id": "felice",
+    "lemma": "felice",
+    "translation": "szczęśliwy",
+    "forms": {
+      "m_sg": "felice",
+      "f_sg": "felice",
+      "m_pl": "felici",
+      "f_pl": "felici"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/felice/"
+  },
+  {
+    "id": "triste",
+    "lemma": "triste",
+    "translation": "smutny",
+    "forms": {
+      "m_sg": "triste",
+      "f_sg": "triste",
+      "m_pl": "tristi",
+      "f_pl": "tristi"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/triste/"
+  },
+  {
+    "id": "contento",
+    "lemma": "contento",
+    "translation": "zadowolony",
+    "forms": {
+      "m_sg": "contento",
+      "f_sg": "contenta",
+      "m_pl": "contenti",
+      "f_pl": "contente"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/contento/"
+  },
+  {
+    "id": "stanco",
+    "lemma": "stanco",
+    "translation": "zmęczony",
+    "forms": {
+      "m_sg": "stanco",
+      "f_sg": "stanca",
+      "m_pl": "stanci",
+      "f_pl": "stance"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/stanco/"
+  },
+  {
+    "id": "sano",
+    "lemma": "sano",
+    "translation": "zdrowy",
+    "forms": {
+      "m_sg": "sano",
+      "f_sg": "sana",
+      "m_pl": "sani",
+      "f_pl": "sane"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/sano/"
+  },
+  {
+    "id": "malato",
+    "lemma": "malato",
+    "translation": "chory",
+    "forms": {
+      "m_sg": "malato",
+      "f_sg": "malata",
+      "m_pl": "malati",
+      "f_pl": "malate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/malato/"
+  },
+  {
+    "id": "tranquillo",
+    "lemma": "tranquillo",
+    "translation": "spokojny",
+    "forms": {
+      "m_sg": "tranquillo",
+      "f_sg": "tranquilla",
+      "m_pl": "tranquilli",
+      "f_pl": "tranquille"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/tranquillo/"
+  },
+  {
+    "id": "nervoso",
+    "lemma": "nervoso",
+    "translation": "nerwowy",
+    "forms": {
+      "m_sg": "nervoso",
+      "f_sg": "nervosa",
+      "m_pl": "nervosi",
+      "f_pl": "nervose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/nervoso/"
+  },
+  {
+    "id": "gentile",
+    "lemma": "gentile",
+    "translation": "uprzejmy",
+    "forms": {
+      "m_sg": "gentile",
+      "f_sg": "gentile",
+      "m_pl": "gentili",
+      "f_pl": "gentili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/gentile/"
+  },
+  {
+    "id": "simpatico",
+    "lemma": "simpatico",
+    "translation": "sympatyczny",
+    "forms": {
+      "m_sg": "simpatico",
+      "f_sg": "simpatica",
+      "m_pl": "simpatici",
+      "f_pl": "simpatiche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/simpatico/"
+  },
+  {
+    "id": "antipatico",
+    "lemma": "antipatico",
+    "translation": "niesympatyczny",
+    "forms": {
+      "m_sg": "antipatico",
+      "f_sg": "antipatica",
+      "m_pl": "antipatici",
+      "f_pl": "antipatiche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/antipatico/"
+  },
+  {
+    "id": "intelligente",
+    "lemma": "intelligente",
+    "translation": "inteligentny",
+    "forms": {
+      "m_sg": "intelligente",
+      "f_sg": "intelligente",
+      "m_pl": "intelligenti",
+      "f_pl": "intelligenti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/intelligente/"
+  },
+  {
+    "id": "curioso",
+    "lemma": "curioso",
+    "translation": "ciekawy, dociekliwy",
+    "forms": {
+      "m_sg": "curioso",
+      "f_sg": "curiosa",
+      "m_pl": "curiosi",
+      "f_pl": "curiose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/curioso/"
+  },
+  {
+    "id": "attento",
+    "lemma": "attento",
+    "translation": "uważny",
+    "forms": {
+      "m_sg": "attento",
+      "f_sg": "attenta",
+      "m_pl": "attenti",
+      "f_pl": "attente"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/attento/"
+  },
+  {
+    "id": "distratto",
+    "lemma": "distratto",
+    "translation": "roztargniony",
+    "forms": {
+      "m_sg": "distratto",
+      "f_sg": "distratta",
+      "m_pl": "distratti",
+      "f_pl": "distratte"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/distratto/"
+  },
+  {
+    "id": "coraggioso",
+    "lemma": "coraggioso",
+    "translation": "odważny",
+    "forms": {
+      "m_sg": "coraggioso",
+      "f_sg": "coraggiosa",
+      "m_pl": "coraggiosi",
+      "f_pl": "coraggiose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/coraggioso/"
+  },
+  {
+    "id": "timido",
+    "lemma": "timido",
+    "translation": "nieśmiały",
+    "forms": {
+      "m_sg": "timido",
+      "f_sg": "timida",
+      "m_pl": "timidi",
+      "f_pl": "timide"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/timido/"
+  },
+  {
+    "id": "generoso",
+    "lemma": "generoso",
+    "translation": "hojny",
+    "forms": {
+      "m_sg": "generoso",
+      "f_sg": "generosa",
+      "m_pl": "generosi",
+      "f_pl": "generose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/generoso/"
+  },
+  {
+    "id": "onesto",
+    "lemma": "onesto",
+    "translation": "uczciwy",
+    "forms": {
+      "m_sg": "onesto",
+      "f_sg": "onesta",
+      "m_pl": "onesti",
+      "f_pl": "oneste"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/onesto/"
+  },
+  {
+    "id": "sincero",
+    "lemma": "sincero",
+    "translation": "szczery",
+    "forms": {
+      "m_sg": "sincero",
+      "f_sg": "sincera",
+      "m_pl": "sinceri",
+      "f_pl": "sincere"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/sincero/"
+  },
+  {
+    "id": "serio",
+    "lemma": "serio",
+    "translation": "poważny",
+    "forms": {
+      "m_sg": "serio",
+      "f_sg": "seria",
+      "m_pl": "seri",
+      "f_pl": "serie"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/serio/"
+  },
+  {
+    "id": "divertente",
+    "lemma": "divertente",
+    "translation": "zabawny",
+    "forms": {
+      "m_sg": "divertente",
+      "f_sg": "divertente",
+      "m_pl": "divertenti",
+      "f_pl": "divertenti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/divertente/"
+  },
+  {
+    "id": "interessante",
+    "lemma": "interessante",
+    "translation": "interesujący",
+    "forms": {
+      "m_sg": "interessante",
+      "f_sg": "interessante",
+      "m_pl": "interessanti",
+      "f_pl": "interessanti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/interessante/"
+  },
+  {
+    "id": "noioso",
+    "lemma": "noioso",
+    "translation": "nudny",
+    "forms": {
+      "m_sg": "noioso",
+      "f_sg": "noiosa",
+      "m_pl": "noiosi",
+      "f_pl": "noiose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/noioso/"
+  },
+  {
+    "id": "famoso",
+    "lemma": "famoso",
+    "translation": "sławny",
+    "forms": {
+      "m_sg": "famoso",
+      "f_sg": "famosa",
+      "m_pl": "famosi",
+      "f_pl": "famose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/famoso/"
+  },
+  {
+    "id": "importante",
+    "lemma": "importante",
+    "translation": "ważny",
+    "forms": {
+      "m_sg": "importante",
+      "f_sg": "importante",
+      "m_pl": "importanti",
+      "f_pl": "importanti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/importante/"
+  },
+  {
+    "id": "utile",
+    "lemma": "utile",
+    "translation": "użyteczny",
+    "forms": {
+      "m_sg": "utile",
+      "f_sg": "utile",
+      "m_pl": "utili",
+      "f_pl": "utili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/utile/"
+  },
+  {
+    "id": "inutile",
+    "lemma": "inutile",
+    "translation": "bezużyteczny",
+    "forms": {
+      "m_sg": "inutile",
+      "f_sg": "inutile",
+      "m_pl": "inutili",
+      "f_pl": "inutili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/inutile/"
+  },
+  {
+    "id": "necessario",
+    "lemma": "necessario",
+    "translation": "potrzebny",
+    "forms": {
+      "m_sg": "necessario",
+      "f_sg": "necessaria",
+      "m_pl": "necessari",
+      "f_pl": "necessarie"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/necessario/"
+  },
+  {
+    "id": "possibile",
+    "lemma": "possibile",
+    "translation": "możliwy",
+    "forms": {
+      "m_sg": "possibile",
+      "f_sg": "possibile",
+      "m_pl": "possibili",
+      "f_pl": "possibili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/possibile/"
+  },
+  {
+    "id": "impossibile",
+    "lemma": "impossibile",
+    "translation": "niemożliwy",
+    "forms": {
+      "m_sg": "impossibile",
+      "f_sg": "impossibile",
+      "m_pl": "impossibili",
+      "f_pl": "impossibili"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/impossibile/"
+  },
+  {
+    "id": "normale",
+    "lemma": "normale",
+    "translation": "normalny",
+    "forms": {
+      "m_sg": "normale",
+      "f_sg": "normale",
+      "m_pl": "normali",
+      "f_pl": "normali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/normale/"
+  },
+  {
+    "id": "speciale",
+    "lemma": "speciale",
+    "translation": "specjalny",
+    "forms": {
+      "m_sg": "speciale",
+      "f_sg": "speciale",
+      "m_pl": "speciali",
+      "f_pl": "speciali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/speciale/"
+  },
+  {
+    "id": "diverso",
+    "lemma": "diverso",
+    "translation": "różny",
+    "forms": {
+      "m_sg": "diverso",
+      "f_sg": "diversa",
+      "m_pl": "diversi",
+      "f_pl": "diverse"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/diverso/"
+  },
+  {
+    "id": "uguale",
+    "lemma": "uguale",
+    "translation": "jednakowy",
+    "forms": {
+      "m_sg": "uguale",
+      "f_sg": "uguale",
+      "m_pl": "uguali",
+      "f_pl": "uguali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/uguale/"
+  },
+  {
+    "id": "libero",
+    "lemma": "libero",
+    "translation": "wolny, swobodny",
+    "forms": {
+      "m_sg": "libero",
+      "f_sg": "libera",
+      "m_pl": "liberi",
+      "f_pl": "libere"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/libero/"
+  },
+  {
+    "id": "occupato",
+    "lemma": "occupato",
+    "translation": "zajęty",
+    "forms": {
+      "m_sg": "occupato",
+      "f_sg": "occupata",
+      "m_pl": "occupati",
+      "f_pl": "occupate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/occupato/"
+  },
+  {
+    "id": "pronto",
+    "lemma": "pronto",
+    "translation": "gotowy",
+    "forms": {
+      "m_sg": "pronto",
+      "f_sg": "pronta",
+      "m_pl": "pronti",
+      "f_pl": "pronte"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/pronto/"
+  },
+  {
+    "id": "sicuro",
+    "lemma": "sicuro",
+    "translation": "bezpieczny, pewny",
+    "forms": {
+      "m_sg": "sicuro",
+      "f_sg": "sicura",
+      "m_pl": "sicuri",
+      "f_pl": "sicure"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/sicuro/"
+  },
+  {
+    "id": "pericoloso",
+    "lemma": "pericoloso",
+    "translation": "niebezpieczny",
+    "forms": {
+      "m_sg": "pericoloso",
+      "f_sg": "pericolosa",
+      "m_pl": "pericolosi",
+      "f_pl": "pericolose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/pericoloso/"
+  },
+  {
+    "id": "caro",
+    "lemma": "caro",
+    "translation": "drogi",
+    "forms": {
+      "m_sg": "caro",
+      "f_sg": "cara",
+      "m_pl": "cari",
+      "f_pl": "care"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/caro/"
+  },
+  {
+    "id": "economico",
+    "lemma": "economico",
+    "translation": "ekonomiczny, niedrogi",
+    "forms": {
+      "m_sg": "economico",
+      "f_sg": "economica",
+      "m_pl": "economici",
+      "f_pl": "economiche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/economico/"
+  },
+  {
+    "id": "costoso",
+    "lemma": "costoso",
+    "translation": "kosztowny",
+    "forms": {
+      "m_sg": "costoso",
+      "f_sg": "costosa",
+      "m_pl": "costosi",
+      "f_pl": "costose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/costoso/"
+  },
+  {
+    "id": "leggero",
+    "lemma": "leggero",
+    "translation": "lekki",
+    "forms": {
+      "m_sg": "leggero",
+      "f_sg": "leggera",
+      "m_pl": "leggeri",
+      "f_pl": "leggere"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/leggero/"
+  },
+  {
+    "id": "pesante",
+    "lemma": "pesante",
+    "translation": "ciężki",
+    "forms": {
+      "m_sg": "pesante",
+      "f_sg": "pesante",
+      "m_pl": "pesanti",
+      "f_pl": "pesanti"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/pesante/"
+  },
+  {
+    "id": "duro",
+    "lemma": "duro",
+    "translation": "twardy",
+    "forms": {
+      "m_sg": "duro",
+      "f_sg": "dura",
+      "m_pl": "duri",
+      "f_pl": "dure"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/duro/"
+  },
+  {
+    "id": "morbido",
+    "lemma": "morbido",
+    "translation": "miękki",
+    "forms": {
+      "m_sg": "morbido",
+      "f_sg": "morbida",
+      "m_pl": "morbidi",
+      "f_pl": "morbide"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/morbido/"
+  },
+  {
+    "id": "dolce",
+    "lemma": "dolce",
+    "translation": "słodki",
+    "forms": {
+      "m_sg": "dolce",
+      "f_sg": "dolce",
+      "m_pl": "dolci",
+      "f_pl": "dolci"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/dolce/"
+  },
+  {
+    "id": "amaro",
+    "lemma": "amaro",
+    "translation": "gorzki",
+    "forms": {
+      "m_sg": "amaro",
+      "f_sg": "amara",
+      "m_pl": "amari",
+      "f_pl": "amare"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/amaro/"
+  },
+  {
+    "id": "salato",
+    "lemma": "salato",
+    "translation": "słony",
+    "forms": {
+      "m_sg": "salato",
+      "f_sg": "salata",
+      "m_pl": "salati",
+      "f_pl": "salate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/salato/"
+  },
+  {
+    "id": "fresco",
+    "lemma": "fresco",
+    "translation": "świeży",
+    "forms": {
+      "m_sg": "fresco",
+      "f_sg": "fresca",
+      "m_pl": "freschi",
+      "f_pl": "fresche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/fresco/"
+  },
+  {
+    "id": "secco",
+    "lemma": "secco",
+    "translation": "suchy",
+    "forms": {
+      "m_sg": "secco",
+      "f_sg": "secca",
+      "m_pl": "secchi",
+      "f_pl": "secche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/secco/"
+  },
+  {
+    "id": "bagnato",
+    "lemma": "bagnato",
+    "translation": "mokry",
+    "forms": {
+      "m_sg": "bagnato",
+      "f_sg": "bagnata",
+      "m_pl": "bagnati",
+      "f_pl": "bagnate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/bagnato/"
+  },
+  {
+    "id": "rotondo",
+    "lemma": "rotondo",
+    "translation": "okrągły",
+    "forms": {
+      "m_sg": "rotondo",
+      "f_sg": "rotonda",
+      "m_pl": "rotondi",
+      "f_pl": "rotonde"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/rotondo/"
+  },
+  {
+    "id": "quadrato",
+    "lemma": "quadrato",
+    "translation": "kwadratowy",
+    "forms": {
+      "m_sg": "quadrato",
+      "f_sg": "quadrata",
+      "m_pl": "quadrati",
+      "f_pl": "quadrate"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/quadrato/"
+  },
+  {
+    "id": "stretto",
+    "lemma": "stretto",
+    "translation": "wąski",
+    "forms": {
+      "m_sg": "stretto",
+      "f_sg": "stretta",
+      "m_pl": "stretti",
+      "f_pl": "strette"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/stretto/"
+  },
+  {
+    "id": "largo",
+    "lemma": "largo",
+    "translation": "szeroki",
+    "forms": {
+      "m_sg": "largo",
+      "f_sg": "larga",
+      "m_pl": "larghi",
+      "f_pl": "larghe"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/largo/"
+  },
+  {
+    "id": "profondo",
+    "lemma": "profondo",
+    "translation": "głęboki",
+    "forms": {
+      "m_sg": "profondo",
+      "f_sg": "profonda",
+      "m_pl": "profondi",
+      "f_pl": "profonde"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/profondo/"
+  },
+  {
+    "id": "luminoso",
+    "lemma": "luminoso",
+    "translation": "jasny, świetlisty",
+    "forms": {
+      "m_sg": "luminoso",
+      "f_sg": "luminosa",
+      "m_pl": "luminosi",
+      "f_pl": "luminose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/luminoso/"
+  },
+  {
+    "id": "scuro",
+    "lemma": "scuro",
+    "translation": "ciemny",
+    "forms": {
+      "m_sg": "scuro",
+      "f_sg": "scura",
+      "m_pl": "scuri",
+      "f_pl": "scure"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/scuro/"
+  },
+  {
+    "id": "silenzioso",
+    "lemma": "silenzioso",
+    "translation": "cichy",
+    "forms": {
+      "m_sg": "silenzioso",
+      "f_sg": "silenziosa",
+      "m_pl": "silenziosi",
+      "f_pl": "silenziose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/silenzioso/"
+  },
+  {
+    "id": "rumoroso",
+    "lemma": "rumoroso",
+    "translation": "hałaśliwy",
+    "forms": {
+      "m_sg": "rumoroso",
+      "f_sg": "rumorosa",
+      "m_pl": "rumorosi",
+      "f_pl": "rumorose"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/rumoroso/"
+  },
+  {
+    "id": "moderno",
+    "lemma": "moderno",
+    "translation": "nowoczesny",
+    "forms": {
+      "m_sg": "moderno",
+      "f_sg": "moderna",
+      "m_pl": "moderni",
+      "f_pl": "moderne"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/moderno/"
+  },
+  {
+    "id": "antico",
+    "lemma": "antico",
+    "translation": "dawny, zabytkowy",
+    "forms": {
+      "m_sg": "antico",
+      "f_sg": "antica",
+      "m_pl": "antichi",
+      "f_pl": "antiche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/antico/"
+  },
+  {
+    "id": "italiano",
+    "lemma": "italiano",
+    "translation": "włoski",
+    "forms": {
+      "m_sg": "italiano",
+      "f_sg": "italiana",
+      "m_pl": "italiani",
+      "f_pl": "italiane"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/italiano/"
+  },
+  {
+    "id": "polacco",
+    "lemma": "polacco",
+    "translation": "polski",
+    "forms": {
+      "m_sg": "polacco",
+      "f_sg": "polacca",
+      "m_pl": "polacchi",
+      "f_pl": "polacche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/polacco/"
+  },
+  {
+    "id": "francese",
+    "lemma": "francese",
+    "translation": "francuski",
+    "forms": {
+      "m_sg": "francese",
+      "f_sg": "francese",
+      "m_pl": "francesi",
+      "f_pl": "francesi"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/francese/"
+  },
+  {
+    "id": "inglese",
+    "lemma": "inglese",
+    "translation": "angielski",
+    "forms": {
+      "m_sg": "inglese",
+      "f_sg": "inglese",
+      "m_pl": "inglesi",
+      "f_pl": "inglesi"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/inglese/"
+  },
+  {
+    "id": "tedesco",
+    "lemma": "tedesco",
+    "translation": "niemiecki",
+    "forms": {
+      "m_sg": "tedesco",
+      "f_sg": "tedesca",
+      "m_pl": "tedeschi",
+      "f_pl": "tedesche"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/tedesco/"
+  },
+  {
+    "id": "spagnolo",
+    "lemma": "spagnolo",
+    "translation": "hiszpański",
+    "forms": {
+      "m_sg": "spagnolo",
+      "f_sg": "spagnola",
+      "m_pl": "spagnoli",
+      "f_pl": "spagnole"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/spagnolo/"
+  },
+  {
+    "id": "sportivo",
+    "lemma": "sportivo",
+    "translation": "sportowy",
+    "forms": {
+      "m_sg": "sportivo",
+      "f_sg": "sportiva",
+      "m_pl": "sportivi",
+      "f_pl": "sportive"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/sportivo/"
+  },
+  {
+    "id": "musicale",
+    "lemma": "musicale",
+    "translation": "muzyczny",
+    "forms": {
+      "m_sg": "musicale",
+      "f_sg": "musicale",
+      "m_pl": "musicali",
+      "f_pl": "musicali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/musicale/"
+  },
+  {
+    "id": "naturale",
+    "lemma": "naturale",
+    "translation": "naturalny",
+    "forms": {
+      "m_sg": "naturale",
+      "f_sg": "naturale",
+      "m_pl": "naturali",
+      "f_pl": "naturali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/naturale/"
+  },
+  {
+    "id": "artificiale",
+    "lemma": "artificiale",
+    "translation": "sztuczny",
+    "forms": {
+      "m_sg": "artificiale",
+      "f_sg": "artificiale",
+      "m_pl": "artificiali",
+      "f_pl": "artificiali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/artificiale/"
+  },
+  {
+    "id": "locale",
+    "lemma": "locale",
+    "translation": "lokalny",
+    "forms": {
+      "m_sg": "locale",
+      "f_sg": "locale",
+      "m_pl": "locali",
+      "f_pl": "locali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/locale/"
+  },
+  {
+    "id": "internazionale",
+    "lemma": "internazionale",
+    "translation": "międzynarodowy",
+    "forms": {
+      "m_sg": "internazionale",
+      "f_sg": "internazionale",
+      "m_pl": "internazionali",
+      "f_pl": "internazionali"
+    },
+    "position": "after",
+    "source": "https://www.treccani.it/vocabolario/internazionale/"
+  }
+]

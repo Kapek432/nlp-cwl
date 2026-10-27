@@ -1,0 +1,3971 @@
+[
+  {
+    "id": "mangiare",
+    "lemma": "mangiare",
+    "translation": "jeść",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "mangio",
+        "mangi",
+        "mangia",
+        "mangiamo",
+        "mangiate",
+        "mangiano"
+      ],
+      "imperfetto": [
+        "mangiavo",
+        "mangiavi",
+        "mangiava",
+        "mangiavamo",
+        "mangiavate",
+        "mangiavano"
+      ],
+      "futuro": [
+        "mangerò",
+        "mangerai",
+        "mangerà",
+        "mangeremo",
+        "mangerete",
+        "mangeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/mangiare/"
+  },
+  {
+    "id": "bere",
+    "lemma": "bere",
+    "translation": "pić",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "bevo",
+        "bevi",
+        "beve",
+        "beviamo",
+        "bevete",
+        "bevono"
+      ],
+      "imperfetto": [
+        "bevevo",
+        "bevevi",
+        "beveva",
+        "bevevamo",
+        "bevevate",
+        "bevevano"
+      ],
+      "futuro": [
+        "berrò",
+        "berrai",
+        "berrà",
+        "berremo",
+        "berrete",
+        "berranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/bere/"
+  },
+  {
+    "id": "leggere",
+    "lemma": "leggere",
+    "translation": "czytać",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "leggo",
+        "leggi",
+        "legge",
+        "leggiamo",
+        "leggete",
+        "leggono"
+      ],
+      "imperfetto": [
+        "leggevo",
+        "leggevi",
+        "leggeva",
+        "leggevamo",
+        "leggevate",
+        "leggevano"
+      ],
+      "futuro": [
+        "leggerò",
+        "leggerai",
+        "leggerà",
+        "leggeremo",
+        "leggerete",
+        "leggeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/leggere/"
+  },
+  {
+    "id": "scrivere",
+    "lemma": "scrivere",
+    "translation": "pisać",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "scrivo",
+        "scrivi",
+        "scrive",
+        "scriviamo",
+        "scrivete",
+        "scrivono"
+      ],
+      "imperfetto": [
+        "scrivevo",
+        "scrivevi",
+        "scriveva",
+        "scrivevamo",
+        "scrivevate",
+        "scrivevano"
+      ],
+      "futuro": [
+        "scriverò",
+        "scriverai",
+        "scriverà",
+        "scriveremo",
+        "scriverete",
+        "scriveranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/scrivere/"
+  },
+  {
+    "id": "guardare",
+    "lemma": "guardare",
+    "translation": "oglądać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "guardo",
+        "guardi",
+        "guarda",
+        "guardiamo",
+        "guardate",
+        "guardano"
+      ],
+      "imperfetto": [
+        "guardavo",
+        "guardavi",
+        "guardava",
+        "guardavamo",
+        "guardavate",
+        "guardavano"
+      ],
+      "futuro": [
+        "guarderò",
+        "guarderai",
+        "guarderà",
+        "guarderemo",
+        "guarderete",
+        "guarderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/guardare/"
+  },
+  {
+    "id": "ascoltare",
+    "lemma": "ascoltare",
+    "translation": "słuchać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ascolto",
+        "ascolti",
+        "ascolta",
+        "ascoltiamo",
+        "ascoltate",
+        "ascoltano"
+      ],
+      "imperfetto": [
+        "ascoltavo",
+        "ascoltavi",
+        "ascoltava",
+        "ascoltavamo",
+        "ascoltavate",
+        "ascoltavano"
+      ],
+      "futuro": [
+        "ascolterò",
+        "ascolterai",
+        "ascolterà",
+        "ascolteremo",
+        "ascolterete",
+        "ascolteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ascoltare/"
+  },
+  {
+    "id": "comprare",
+    "lemma": "comprare",
+    "translation": "kupować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "compro",
+        "compri",
+        "compra",
+        "compriamo",
+        "comprate",
+        "comprano"
+      ],
+      "imperfetto": [
+        "compravo",
+        "compravi",
+        "comprava",
+        "compravamo",
+        "compravate",
+        "compravano"
+      ],
+      "futuro": [
+        "comprerò",
+        "comprerai",
+        "comprerà",
+        "compreremo",
+        "comprerete",
+        "compreranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/comprare/"
+  },
+  {
+    "id": "vendere",
+    "lemma": "vendere",
+    "translation": "sprzedawać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "vendo",
+        "vendi",
+        "vende",
+        "vendiamo",
+        "vendete",
+        "vendono"
+      ],
+      "imperfetto": [
+        "vendevo",
+        "vendevi",
+        "vendeva",
+        "vendevamo",
+        "vendevate",
+        "vendevano"
+      ],
+      "futuro": [
+        "venderò",
+        "venderai",
+        "venderà",
+        "venderemo",
+        "venderete",
+        "venderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/vendere/"
+  },
+  {
+    "id": "aprire",
+    "lemma": "aprire",
+    "translation": "otwierać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "apro",
+        "apri",
+        "apre",
+        "apriamo",
+        "aprite",
+        "aprono"
+      ],
+      "imperfetto": [
+        "aprivo",
+        "aprivi",
+        "apriva",
+        "aprivamo",
+        "aprivate",
+        "aprivano"
+      ],
+      "futuro": [
+        "aprirò",
+        "aprirai",
+        "aprirà",
+        "apriremo",
+        "aprirete",
+        "apriranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/aprire/"
+  },
+  {
+    "id": "chiudere",
+    "lemma": "chiudere",
+    "translation": "zamykać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "chiudo",
+        "chiudi",
+        "chiude",
+        "chiudiamo",
+        "chiudete",
+        "chiudono"
+      ],
+      "imperfetto": [
+        "chiudevo",
+        "chiudevi",
+        "chiudeva",
+        "chiudevamo",
+        "chiudevate",
+        "chiudevano"
+      ],
+      "futuro": [
+        "chiuderò",
+        "chiuderai",
+        "chiuderà",
+        "chiuderemo",
+        "chiuderete",
+        "chiuderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/chiudere/"
+  },
+  {
+    "id": "prendere",
+    "lemma": "prendere",
+    "translation": "brać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "prendo",
+        "prendi",
+        "prende",
+        "prendiamo",
+        "prendete",
+        "prendono"
+      ],
+      "imperfetto": [
+        "prendevo",
+        "prendevi",
+        "prendeva",
+        "prendevamo",
+        "prendevate",
+        "prendevano"
+      ],
+      "futuro": [
+        "prenderò",
+        "prenderai",
+        "prenderà",
+        "prenderemo",
+        "prenderete",
+        "prenderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/prendere/"
+  },
+  {
+    "id": "portare",
+    "lemma": "portare",
+    "translation": "nieść",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "porto",
+        "porti",
+        "porta",
+        "portiamo",
+        "portate",
+        "portano"
+      ],
+      "imperfetto": [
+        "portavo",
+        "portavi",
+        "portava",
+        "portavamo",
+        "portavate",
+        "portavano"
+      ],
+      "futuro": [
+        "porterò",
+        "porterai",
+        "porterà",
+        "porteremo",
+        "porterete",
+        "porteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/portare/"
+  },
+  {
+    "id": "cercare",
+    "lemma": "cercare",
+    "translation": "szukać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "cerco",
+        "cerchi",
+        "cerca",
+        "cerchiamo",
+        "cercate",
+        "cercano"
+      ],
+      "imperfetto": [
+        "cercavo",
+        "cercavi",
+        "cercava",
+        "cercavamo",
+        "cercavate",
+        "cercavano"
+      ],
+      "futuro": [
+        "cercherò",
+        "cercherai",
+        "cercherà",
+        "cercheremo",
+        "cercherete",
+        "cercheranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/cercare/"
+  },
+  {
+    "id": "trovare",
+    "lemma": "trovare",
+    "translation": "znajdować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "trovo",
+        "trovi",
+        "trova",
+        "troviamo",
+        "trovate",
+        "trovano"
+      ],
+      "imperfetto": [
+        "trovavo",
+        "trovavi",
+        "trovava",
+        "trovavamo",
+        "trovavate",
+        "trovavano"
+      ],
+      "futuro": [
+        "troverò",
+        "troverai",
+        "troverà",
+        "troveremo",
+        "troverete",
+        "troveranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/trovare/"
+  },
+  {
+    "id": "vedere",
+    "lemma": "vedere",
+    "translation": "widzieć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "vedo",
+        "vedi",
+        "vede",
+        "vediamo",
+        "vedete",
+        "vedono"
+      ],
+      "imperfetto": [
+        "vedevo",
+        "vedevi",
+        "vedeva",
+        "vedevamo",
+        "vedevate",
+        "vedevano"
+      ],
+      "futuro": [
+        "vedrò",
+        "vedrai",
+        "vedrà",
+        "vedremo",
+        "vedrete",
+        "vedranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/vedere/"
+  },
+  {
+    "id": "conoscere",
+    "lemma": "conoscere",
+    "translation": "znać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "conosco",
+        "conosci",
+        "conosce",
+        "conosciamo",
+        "conoscete",
+        "conoscono"
+      ],
+      "imperfetto": [
+        "conoscevo",
+        "conoscevi",
+        "conosceva",
+        "conoscevamo",
+        "conoscevate",
+        "conoscevano"
+      ],
+      "futuro": [
+        "conoscerò",
+        "conoscerai",
+        "conoscerà",
+        "conosceremo",
+        "conoscerete",
+        "conosceranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/conoscere/"
+  },
+  {
+    "id": "amare",
+    "lemma": "amare",
+    "translation": "kochać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "amo",
+        "ami",
+        "ama",
+        "amiamo",
+        "amate",
+        "amano"
+      ],
+      "imperfetto": [
+        "amavo",
+        "amavi",
+        "amava",
+        "amavamo",
+        "amavate",
+        "amavano"
+      ],
+      "futuro": [
+        "amerò",
+        "amerai",
+        "amerà",
+        "ameremo",
+        "amerete",
+        "ameranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/amare/"
+  },
+  {
+    "id": "odiare",
+    "lemma": "odiare",
+    "translation": "nienawidzić",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "odio",
+        "odi",
+        "odia",
+        "odiamo",
+        "odiate",
+        "odiano"
+      ],
+      "imperfetto": [
+        "odiavo",
+        "odiavi",
+        "odiava",
+        "odiavamo",
+        "odiavate",
+        "odiavano"
+      ],
+      "futuro": [
+        "odierò",
+        "odierai",
+        "odierà",
+        "odieremo",
+        "odierete",
+        "odieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/odiare/"
+  },
+  {
+    "id": "preferire",
+    "lemma": "preferire",
+    "translation": "woleć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "preferisco",
+        "preferisci",
+        "preferisce",
+        "preferiamo",
+        "preferite",
+        "preferiscono"
+      ],
+      "imperfetto": [
+        "preferivo",
+        "preferivi",
+        "preferiva",
+        "preferivamo",
+        "preferivate",
+        "preferivano"
+      ],
+      "futuro": [
+        "preferirò",
+        "preferirai",
+        "preferirà",
+        "preferiremo",
+        "preferirete",
+        "preferiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/preferire/"
+  },
+  {
+    "id": "scegliere",
+    "lemma": "scegliere",
+    "translation": "wybierać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "scelgo",
+        "scegli",
+        "sceglie",
+        "scegliamo",
+        "scegliete",
+        "scelgono"
+      ],
+      "imperfetto": [
+        "sceglievo",
+        "sceglievi",
+        "sceglieva",
+        "sceglievamo",
+        "sceglievate",
+        "sceglievano"
+      ],
+      "futuro": [
+        "sceglierò",
+        "sceglierai",
+        "sceglierà",
+        "sceglieremo",
+        "sceglierete",
+        "sceglieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/scegliere/"
+  },
+  {
+    "id": "preparare",
+    "lemma": "preparare",
+    "translation": "przygotowywać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "preparo",
+        "prepari",
+        "prepara",
+        "prepariamo",
+        "preparate",
+        "preparano"
+      ],
+      "imperfetto": [
+        "preparavo",
+        "preparavi",
+        "preparava",
+        "preparavamo",
+        "preparavate",
+        "preparavano"
+      ],
+      "futuro": [
+        "preparerò",
+        "preparerai",
+        "preparerà",
+        "prepareremo",
+        "preparerete",
+        "prepareranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/preparare/"
+  },
+  {
+    "id": "cucinare",
+    "lemma": "cucinare",
+    "translation": "gotować",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "cucino",
+        "cucini",
+        "cucina",
+        "cuciniamo",
+        "cucinate",
+        "cucinano"
+      ],
+      "imperfetto": [
+        "cucinavo",
+        "cucinavi",
+        "cucinava",
+        "cucinavamo",
+        "cucinavate",
+        "cucinavano"
+      ],
+      "futuro": [
+        "cucinerò",
+        "cucinerai",
+        "cucinerà",
+        "cucineremo",
+        "cucinerete",
+        "cucineranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/cucinare/"
+  },
+  {
+    "id": "lavare",
+    "lemma": "lavare",
+    "translation": "myć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "lavo",
+        "lavi",
+        "lava",
+        "laviamo",
+        "lavate",
+        "lavano"
+      ],
+      "imperfetto": [
+        "lavavo",
+        "lavavi",
+        "lavava",
+        "lavavamo",
+        "lavavate",
+        "lavavano"
+      ],
+      "futuro": [
+        "laverò",
+        "laverai",
+        "laverà",
+        "laveremo",
+        "laverete",
+        "laveranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/lavare/"
+  },
+  {
+    "id": "pulire",
+    "lemma": "pulire",
+    "translation": "czyścić",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "pulisco",
+        "pulisci",
+        "pulisce",
+        "puliamo",
+        "pulite",
+        "puliscono"
+      ],
+      "imperfetto": [
+        "pulivo",
+        "pulivi",
+        "puliva",
+        "pulivamo",
+        "pulivate",
+        "pulivano"
+      ],
+      "futuro": [
+        "pulirò",
+        "pulirai",
+        "pulirà",
+        "puliremo",
+        "pulirete",
+        "puliranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/pulire/"
+  },
+  {
+    "id": "tagliare",
+    "lemma": "tagliare",
+    "translation": "ciąć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "taglio",
+        "tagli",
+        "taglia",
+        "tagliamo",
+        "tagliate",
+        "tagliano"
+      ],
+      "imperfetto": [
+        "tagliavo",
+        "tagliavi",
+        "tagliava",
+        "tagliavamo",
+        "tagliavate",
+        "tagliavano"
+      ],
+      "futuro": [
+        "taglierò",
+        "taglierai",
+        "taglierà",
+        "taglieremo",
+        "taglierete",
+        "taglieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/tagliare/"
+  },
+  {
+    "id": "usare",
+    "lemma": "usare",
+    "translation": "używać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "uso",
+        "usi",
+        "usa",
+        "usiamo",
+        "usate",
+        "usano"
+      ],
+      "imperfetto": [
+        "usavo",
+        "usavi",
+        "usava",
+        "usavamo",
+        "usavate",
+        "usavano"
+      ],
+      "futuro": [
+        "userò",
+        "userai",
+        "userà",
+        "useremo",
+        "userete",
+        "useranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/usare/"
+  },
+  {
+    "id": "imparare",
+    "lemma": "imparare",
+    "translation": "uczyć się czegoś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "imparo",
+        "impari",
+        "impara",
+        "impariamo",
+        "imparate",
+        "imparano"
+      ],
+      "imperfetto": [
+        "imparavo",
+        "imparavi",
+        "imparava",
+        "imparavamo",
+        "imparavate",
+        "imparavano"
+      ],
+      "futuro": [
+        "imparerò",
+        "imparerai",
+        "imparerà",
+        "impareremo",
+        "imparerete",
+        "impareranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/imparare/"
+  },
+  {
+    "id": "studiare",
+    "lemma": "studiare",
+    "translation": "studiować, uczyć się",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "studio",
+        "studi",
+        "studia",
+        "studiamo",
+        "studiate",
+        "studiano"
+      ],
+      "imperfetto": [
+        "studiavo",
+        "studiavi",
+        "studiava",
+        "studiavamo",
+        "studiavate",
+        "studiavano"
+      ],
+      "futuro": [
+        "studierò",
+        "studierai",
+        "studierà",
+        "studieremo",
+        "studierete",
+        "studieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/studiare/"
+  },
+  {
+    "id": "insegnare",
+    "lemma": "insegnare",
+    "translation": "uczyć, nauczać czegoś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "insegno",
+        "insegni",
+        "insegna",
+        "insegniamo",
+        "insegnate",
+        "insegnano"
+      ],
+      "imperfetto": [
+        "insegnavo",
+        "insegnavi",
+        "insegnava",
+        "insegnavamo",
+        "insegnavate",
+        "insegnavano"
+      ],
+      "futuro": [
+        "insegnerò",
+        "insegnerai",
+        "insegnerà",
+        "insegneremo",
+        "insegnerete",
+        "insegneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/insegnare/"
+  },
+  {
+    "id": "spiegare",
+    "lemma": "spiegare",
+    "translation": "wyjaśniać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "spiego",
+        "spieghi",
+        "spiega",
+        "spieghiamo",
+        "spiegate",
+        "spiegano"
+      ],
+      "imperfetto": [
+        "spiegavo",
+        "spiegavi",
+        "spiegava",
+        "spiegavamo",
+        "spiegavate",
+        "spiegavano"
+      ],
+      "futuro": [
+        "spiegherò",
+        "spiegherai",
+        "spiegherà",
+        "spiegheremo",
+        "spiegherete",
+        "spiegheranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/spiegare/"
+  },
+  {
+    "id": "capire",
+    "lemma": "capire",
+    "translation": "rozumieć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "capisco",
+        "capisci",
+        "capisce",
+        "capiamo",
+        "capite",
+        "capiscono"
+      ],
+      "imperfetto": [
+        "capivo",
+        "capivi",
+        "capiva",
+        "capivamo",
+        "capivate",
+        "capivano"
+      ],
+      "futuro": [
+        "capirò",
+        "capirai",
+        "capirà",
+        "capiremo",
+        "capirete",
+        "capiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/capire/"
+  },
+  {
+    "id": "ricordare",
+    "lemma": "ricordare",
+    "translation": "pamiętać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ricordo",
+        "ricordi",
+        "ricorda",
+        "ricordiamo",
+        "ricordate",
+        "ricordano"
+      ],
+      "imperfetto": [
+        "ricordavo",
+        "ricordavi",
+        "ricordava",
+        "ricordavamo",
+        "ricordavate",
+        "ricordavano"
+      ],
+      "futuro": [
+        "ricorderò",
+        "ricorderai",
+        "ricorderà",
+        "ricorderemo",
+        "ricorderete",
+        "ricorderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ricordare/"
+  },
+  {
+    "id": "dimenticare",
+    "lemma": "dimenticare",
+    "translation": "zapominać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "dimentico",
+        "dimentichi",
+        "dimentica",
+        "dimentichiamo",
+        "dimenticate",
+        "dimenticano"
+      ],
+      "imperfetto": [
+        "dimenticavo",
+        "dimenticavi",
+        "dimenticava",
+        "dimenticavamo",
+        "dimenticavate",
+        "dimenticavano"
+      ],
+      "futuro": [
+        "dimenticherò",
+        "dimenticherai",
+        "dimenticherà",
+        "dimenticheremo",
+        "dimenticherete",
+        "dimenticheranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/dimenticare/"
+  },
+  {
+    "id": "aspettare",
+    "lemma": "aspettare",
+    "translation": "czekać na",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "aspetto",
+        "aspetti",
+        "aspetta",
+        "aspettiamo",
+        "aspettate",
+        "aspettano"
+      ],
+      "imperfetto": [
+        "aspettavo",
+        "aspettavi",
+        "aspettava",
+        "aspettavamo",
+        "aspettavate",
+        "aspettavano"
+      ],
+      "futuro": [
+        "aspetterò",
+        "aspetterai",
+        "aspetterà",
+        "aspetteremo",
+        "aspetterete",
+        "aspetteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/aspettare/"
+  },
+  {
+    "id": "aiutare",
+    "lemma": "aiutare",
+    "translation": "pomagać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "aiuto",
+        "aiuti",
+        "aiuta",
+        "aiutiamo",
+        "aiutate",
+        "aiutano"
+      ],
+      "imperfetto": [
+        "aiutavo",
+        "aiutavi",
+        "aiutava",
+        "aiutavamo",
+        "aiutavate",
+        "aiutavano"
+      ],
+      "futuro": [
+        "aiuterò",
+        "aiuterai",
+        "aiuterà",
+        "aiuteremo",
+        "aiuterete",
+        "aiuteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/aiutare/"
+  },
+  {
+    "id": "chiamare",
+    "lemma": "chiamare",
+    "translation": "wołać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "chiamo",
+        "chiami",
+        "chiama",
+        "chiamiamo",
+        "chiamate",
+        "chiamano"
+      ],
+      "imperfetto": [
+        "chiamavo",
+        "chiamavi",
+        "chiamava",
+        "chiamavamo",
+        "chiamavate",
+        "chiamavano"
+      ],
+      "futuro": [
+        "chiamerò",
+        "chiamerai",
+        "chiamerà",
+        "chiameremo",
+        "chiamerete",
+        "chiameranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/chiamare/"
+  },
+  {
+    "id": "salutare",
+    "lemma": "salutare",
+    "translation": "pozdrawiać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "saluto",
+        "saluti",
+        "saluta",
+        "salutiamo",
+        "salutate",
+        "salutano"
+      ],
+      "imperfetto": [
+        "salutavo",
+        "salutavi",
+        "salutava",
+        "salutavamo",
+        "salutavate",
+        "salutavano"
+      ],
+      "futuro": [
+        "saluterò",
+        "saluterai",
+        "saluterà",
+        "saluteremo",
+        "saluterete",
+        "saluteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/salutare/"
+  },
+  {
+    "id": "incontrare",
+    "lemma": "incontrare",
+    "translation": "spotykać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "incontro",
+        "incontri",
+        "incontra",
+        "incontriamo",
+        "incontrate",
+        "incontrano"
+      ],
+      "imperfetto": [
+        "incontravo",
+        "incontravi",
+        "incontrava",
+        "incontravamo",
+        "incontravate",
+        "incontravano"
+      ],
+      "futuro": [
+        "incontrerò",
+        "incontrerai",
+        "incontrerà",
+        "incontreremo",
+        "incontrerete",
+        "incontreranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/incontrare/"
+  },
+  {
+    "id": "visitare",
+    "lemma": "visitare",
+    "translation": "odwiedzać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "visito",
+        "visiti",
+        "visita",
+        "visitiamo",
+        "visitate",
+        "visitano"
+      ],
+      "imperfetto": [
+        "visitavo",
+        "visitavi",
+        "visitava",
+        "visitavamo",
+        "visitavate",
+        "visitavano"
+      ],
+      "futuro": [
+        "visiterò",
+        "visiterai",
+        "visiterà",
+        "visiteremo",
+        "visiterete",
+        "visiteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/visitare/"
+  },
+  {
+    "id": "invitare",
+    "lemma": "invitare",
+    "translation": "zapraszać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "invito",
+        "inviti",
+        "invita",
+        "invitiamo",
+        "invitate",
+        "invitano"
+      ],
+      "imperfetto": [
+        "invitavo",
+        "invitavi",
+        "invitava",
+        "invitavamo",
+        "invitavate",
+        "invitavano"
+      ],
+      "futuro": [
+        "inviterò",
+        "inviterai",
+        "inviterà",
+        "inviteremo",
+        "inviterete",
+        "inviteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/invitare/"
+  },
+  {
+    "id": "ringraziare",
+    "lemma": "ringraziare",
+    "translation": "dziękować komuś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ringrazio",
+        "ringrazi",
+        "ringrazia",
+        "ringraziamo",
+        "ringraziate",
+        "ringraziano"
+      ],
+      "imperfetto": [
+        "ringraziavo",
+        "ringraziavi",
+        "ringraziava",
+        "ringraziavamo",
+        "ringraziavate",
+        "ringraziavano"
+      ],
+      "futuro": [
+        "ringrazierò",
+        "ringrazierai",
+        "ringrazierà",
+        "ringrazieremo",
+        "ringrazierete",
+        "ringrazieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ringraziare/"
+  },
+  {
+    "id": "accompagnare",
+    "lemma": "accompagnare",
+    "translation": "towarzyszyć komuś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "accompagno",
+        "accompagni",
+        "accompagna",
+        "accompagniamo",
+        "accompagnate",
+        "accompagnano"
+      ],
+      "imperfetto": [
+        "accompagnavo",
+        "accompagnavi",
+        "accompagnava",
+        "accompagnavamo",
+        "accompagnavate",
+        "accompagnavano"
+      ],
+      "futuro": [
+        "accompagnerò",
+        "accompagnerai",
+        "accompagnerà",
+        "accompagneremo",
+        "accompagnerete",
+        "accompagneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/accompagnare/"
+  },
+  {
+    "id": "seguire",
+    "lemma": "seguire",
+    "translation": "śledzić, podążać za",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "seguo",
+        "segui",
+        "segue",
+        "seguiamo",
+        "seguite",
+        "seguono"
+      ],
+      "imperfetto": [
+        "seguivo",
+        "seguivi",
+        "seguiva",
+        "seguivamo",
+        "seguivate",
+        "seguivano"
+      ],
+      "futuro": [
+        "seguirò",
+        "seguirai",
+        "seguirà",
+        "seguiremo",
+        "seguirete",
+        "seguiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/seguire/"
+  },
+  {
+    "id": "fermare",
+    "lemma": "fermare",
+    "translation": "zatrzymywać kogoś lub coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "fermo",
+        "fermi",
+        "ferma",
+        "fermiamo",
+        "fermate",
+        "fermano"
+      ],
+      "imperfetto": [
+        "fermavo",
+        "fermavi",
+        "fermava",
+        "fermavamo",
+        "fermavate",
+        "fermavano"
+      ],
+      "futuro": [
+        "fermerò",
+        "fermerai",
+        "fermerà",
+        "fermeremo",
+        "fermerete",
+        "fermeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/fermare/"
+  },
+  {
+    "id": "lasciare",
+    "lemma": "lasciare",
+    "translation": "zostawiać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "lascio",
+        "lasci",
+        "lascia",
+        "lasciamo",
+        "lasciate",
+        "lasciano"
+      ],
+      "imperfetto": [
+        "lasciavo",
+        "lasciavi",
+        "lasciava",
+        "lasciavamo",
+        "lasciavate",
+        "lasciavano"
+      ],
+      "futuro": [
+        "lascerò",
+        "lascerai",
+        "lascerà",
+        "lasceremo",
+        "lascerete",
+        "lasceranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/lasciare/"
+  },
+  {
+    "id": "perdere",
+    "lemma": "perdere",
+    "translation": "gubić, tracić",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "perdo",
+        "perdi",
+        "perde",
+        "perdiamo",
+        "perdete",
+        "perdono"
+      ],
+      "imperfetto": [
+        "perdevo",
+        "perdevi",
+        "perdeva",
+        "perdevamo",
+        "perdevate",
+        "perdevano"
+      ],
+      "futuro": [
+        "perderò",
+        "perderai",
+        "perderà",
+        "perderemo",
+        "perderete",
+        "perderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/perdere/"
+  },
+  {
+    "id": "ricevere",
+    "lemma": "ricevere",
+    "translation": "otrzymywać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ricevo",
+        "ricevi",
+        "riceve",
+        "riceviamo",
+        "ricevete",
+        "ricevono"
+      ],
+      "imperfetto": [
+        "ricevevo",
+        "ricevevi",
+        "riceveva",
+        "ricevevamo",
+        "ricevevate",
+        "ricevevano"
+      ],
+      "futuro": [
+        "riceverò",
+        "riceverai",
+        "riceverà",
+        "riceveremo",
+        "riceverete",
+        "riceveranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ricevere/"
+  },
+  {
+    "id": "mandare",
+    "lemma": "mandare",
+    "translation": "wysyłać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "mando",
+        "mandi",
+        "manda",
+        "mandiamo",
+        "mandate",
+        "mandano"
+      ],
+      "imperfetto": [
+        "mandavo",
+        "mandavi",
+        "mandava",
+        "mandavamo",
+        "mandavate",
+        "mandavano"
+      ],
+      "futuro": [
+        "manderò",
+        "manderai",
+        "manderà",
+        "manderemo",
+        "manderete",
+        "manderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/mandare/"
+  },
+  {
+    "id": "spedire",
+    "lemma": "spedire",
+    "translation": "wysyłać pocztą",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "spedisco",
+        "spedisci",
+        "spedisce",
+        "spediamo",
+        "spedite",
+        "spediscono"
+      ],
+      "imperfetto": [
+        "spedivo",
+        "spedivi",
+        "spediva",
+        "spedivamo",
+        "spedivate",
+        "spedivano"
+      ],
+      "futuro": [
+        "spedirò",
+        "spedirai",
+        "spedirà",
+        "spediremo",
+        "spedirete",
+        "spediranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/spedire/"
+  },
+  {
+    "id": "pagare",
+    "lemma": "pagare",
+    "translation": "opłacać coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "pago",
+        "paghi",
+        "paga",
+        "paghiamo",
+        "pagate",
+        "pagano"
+      ],
+      "imperfetto": [
+        "pagavo",
+        "pagavi",
+        "pagava",
+        "pagavamo",
+        "pagavate",
+        "pagavano"
+      ],
+      "futuro": [
+        "pagherò",
+        "pagherai",
+        "pagherà",
+        "pagheremo",
+        "pagherete",
+        "pagheranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/pagare/"
+  },
+  {
+    "id": "contare",
+    "lemma": "contare",
+    "translation": "liczyć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "conto",
+        "conti",
+        "conta",
+        "contiamo",
+        "contate",
+        "contano"
+      ],
+      "imperfetto": [
+        "contavo",
+        "contavi",
+        "contava",
+        "contavamo",
+        "contavate",
+        "contavano"
+      ],
+      "futuro": [
+        "conterò",
+        "conterai",
+        "conterà",
+        "conteremo",
+        "conterete",
+        "conteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/contare/"
+  },
+  {
+    "id": "misurare",
+    "lemma": "misurare",
+    "translation": "mierzyć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "misuro",
+        "misuri",
+        "misura",
+        "misuriamo",
+        "misurate",
+        "misurano"
+      ],
+      "imperfetto": [
+        "misuravo",
+        "misuravi",
+        "misurava",
+        "misuravamo",
+        "misuravate",
+        "misuravano"
+      ],
+      "futuro": [
+        "misurerò",
+        "misurerai",
+        "misurerà",
+        "misureremo",
+        "misurerete",
+        "misureranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/misurare/"
+  },
+  {
+    "id": "pesare",
+    "lemma": "pesare",
+    "translation": "ważyć coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "peso",
+        "pesi",
+        "pesa",
+        "pesiamo",
+        "pesate",
+        "pesano"
+      ],
+      "imperfetto": [
+        "pesavo",
+        "pesavi",
+        "pesava",
+        "pesavamo",
+        "pesavate",
+        "pesavano"
+      ],
+      "futuro": [
+        "peserò",
+        "peserai",
+        "peserà",
+        "peseremo",
+        "peserete",
+        "peseranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/pesare/"
+  },
+  {
+    "id": "costruire",
+    "lemma": "costruire",
+    "translation": "budować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "costruisco",
+        "costruisci",
+        "costruisce",
+        "costruiamo",
+        "costruite",
+        "costruiscono"
+      ],
+      "imperfetto": [
+        "costruivo",
+        "costruivi",
+        "costruiva",
+        "costruivamo",
+        "costruivate",
+        "costruivano"
+      ],
+      "futuro": [
+        "costruirò",
+        "costruirai",
+        "costruirà",
+        "costruiremo",
+        "costruirete",
+        "costruiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/costruire/"
+  },
+  {
+    "id": "riparare",
+    "lemma": "riparare",
+    "translation": "naprawiać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "riparo",
+        "ripari",
+        "ripara",
+        "ripariamo",
+        "riparate",
+        "riparano"
+      ],
+      "imperfetto": [
+        "riparavo",
+        "riparavi",
+        "riparava",
+        "riparavamo",
+        "riparavate",
+        "riparavano"
+      ],
+      "futuro": [
+        "riparerò",
+        "riparerai",
+        "riparerà",
+        "ripareremo",
+        "riparerete",
+        "ripareranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/riparare/"
+  },
+  {
+    "id": "disegnare",
+    "lemma": "disegnare",
+    "translation": "rysować",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "disegno",
+        "disegni",
+        "disegna",
+        "disegniamo",
+        "disegnate",
+        "disegnano"
+      ],
+      "imperfetto": [
+        "disegnavo",
+        "disegnavi",
+        "disegnava",
+        "disegnavamo",
+        "disegnavate",
+        "disegnavano"
+      ],
+      "futuro": [
+        "disegnerò",
+        "disegnerai",
+        "disegnerà",
+        "disegneremo",
+        "disegnerete",
+        "disegneranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/disegnare/"
+  },
+  {
+    "id": "dipingere",
+    "lemma": "dipingere",
+    "translation": "malować",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "dipingo",
+        "dipingi",
+        "dipinge",
+        "dipingiamo",
+        "dipingete",
+        "dipingono"
+      ],
+      "imperfetto": [
+        "dipingevo",
+        "dipingevi",
+        "dipingeva",
+        "dipingevamo",
+        "dipingevate",
+        "dipingevano"
+      ],
+      "futuro": [
+        "dipingerò",
+        "dipingerai",
+        "dipingerà",
+        "dipingeremo",
+        "dipingerete",
+        "dipingeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/dipingere/"
+  },
+  {
+    "id": "fotografare",
+    "lemma": "fotografare",
+    "translation": "fotografować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "fotografo",
+        "fotografi",
+        "fotografa",
+        "fotografiamo",
+        "fotografate",
+        "fotografano"
+      ],
+      "imperfetto": [
+        "fotografavo",
+        "fotografavi",
+        "fotografava",
+        "fotografavamo",
+        "fotografavate",
+        "fotografavano"
+      ],
+      "futuro": [
+        "fotograferò",
+        "fotograferai",
+        "fotograferà",
+        "fotograferemo",
+        "fotograferete",
+        "fotograferanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/fotografare/"
+  },
+  {
+    "id": "cantare",
+    "lemma": "cantare",
+    "translation": "śpiewać",
+    "constructions": [
+      "svo",
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "canto",
+        "canti",
+        "canta",
+        "cantiamo",
+        "cantate",
+        "cantano"
+      ],
+      "imperfetto": [
+        "cantavo",
+        "cantavi",
+        "cantava",
+        "cantavamo",
+        "cantavate",
+        "cantavano"
+      ],
+      "futuro": [
+        "canterò",
+        "canterai",
+        "canterà",
+        "canteremo",
+        "canterete",
+        "canteranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/cantare/"
+  },
+  {
+    "id": "suonare",
+    "lemma": "suonare",
+    "translation": "grać na instrumencie",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "suono",
+        "suoni",
+        "suona",
+        "suoniamo",
+        "suonate",
+        "suonano"
+      ],
+      "imperfetto": [
+        "suonavo",
+        "suonavi",
+        "suonava",
+        "suonavamo",
+        "suonavate",
+        "suonavano"
+      ],
+      "futuro": [
+        "suonerò",
+        "suonerai",
+        "suonerà",
+        "suoneremo",
+        "suonerete",
+        "suoneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/suonare/"
+  },
+  {
+    "id": "ballare",
+    "lemma": "ballare",
+    "translation": "tańczyć",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "ballo",
+        "balli",
+        "balla",
+        "balliamo",
+        "ballate",
+        "ballano"
+      ],
+      "imperfetto": [
+        "ballavo",
+        "ballavi",
+        "ballava",
+        "ballavamo",
+        "ballavate",
+        "ballavano"
+      ],
+      "futuro": [
+        "ballerò",
+        "ballerai",
+        "ballerà",
+        "balleremo",
+        "ballerete",
+        "balleranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ballare/"
+  },
+  {
+    "id": "nuotare",
+    "lemma": "nuotare",
+    "translation": "pływać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "nuoto",
+        "nuoti",
+        "nuota",
+        "nuotiamo",
+        "nuotate",
+        "nuotano"
+      ],
+      "imperfetto": [
+        "nuotavo",
+        "nuotavi",
+        "nuotava",
+        "nuotavamo",
+        "nuotavate",
+        "nuotavano"
+      ],
+      "futuro": [
+        "nuoterò",
+        "nuoterai",
+        "nuoterà",
+        "nuoteremo",
+        "nuoterete",
+        "nuoteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/nuotare/"
+  },
+  {
+    "id": "camminare",
+    "lemma": "camminare",
+    "translation": "chodzić",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "cammino",
+        "cammini",
+        "cammina",
+        "camminiamo",
+        "camminate",
+        "camminano"
+      ],
+      "imperfetto": [
+        "camminavo",
+        "camminavi",
+        "camminava",
+        "camminavamo",
+        "camminavate",
+        "camminavano"
+      ],
+      "futuro": [
+        "camminerò",
+        "camminerai",
+        "camminerà",
+        "cammineremo",
+        "camminerete",
+        "cammineranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/camminare/"
+  },
+  {
+    "id": "correre",
+    "lemma": "correre",
+    "translation": "biegać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "corro",
+        "corri",
+        "corre",
+        "corriamo",
+        "correte",
+        "corrono"
+      ],
+      "imperfetto": [
+        "correvo",
+        "correvi",
+        "correva",
+        "correvamo",
+        "correvate",
+        "correvano"
+      ],
+      "futuro": [
+        "correrò",
+        "correrai",
+        "correrà",
+        "correremo",
+        "correrete",
+        "correranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/correre/"
+  },
+  {
+    "id": "dormire",
+    "lemma": "dormire",
+    "translation": "spać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "dormo",
+        "dormi",
+        "dorme",
+        "dormiamo",
+        "dormite",
+        "dormono"
+      ],
+      "imperfetto": [
+        "dormivo",
+        "dormivi",
+        "dormiva",
+        "dormivamo",
+        "dormivate",
+        "dormivano"
+      ],
+      "futuro": [
+        "dormirò",
+        "dormirai",
+        "dormirà",
+        "dormiremo",
+        "dormirete",
+        "dormiranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/dormire/"
+  },
+  {
+    "id": "riposare",
+    "lemma": "riposare",
+    "translation": "odpoczywać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "riposo",
+        "riposi",
+        "riposa",
+        "riposiamo",
+        "riposate",
+        "riposano"
+      ],
+      "imperfetto": [
+        "riposavo",
+        "riposavi",
+        "riposava",
+        "riposavamo",
+        "riposavate",
+        "riposavano"
+      ],
+      "futuro": [
+        "riposerò",
+        "riposerai",
+        "riposerà",
+        "riposeremo",
+        "riposerete",
+        "riposeranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/riposare/"
+  },
+  {
+    "id": "lavorare",
+    "lemma": "lavorare",
+    "translation": "pracować",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "lavoro",
+        "lavori",
+        "lavora",
+        "lavoriamo",
+        "lavorate",
+        "lavorano"
+      ],
+      "imperfetto": [
+        "lavoravo",
+        "lavoravi",
+        "lavorava",
+        "lavoravamo",
+        "lavoravate",
+        "lavoravano"
+      ],
+      "futuro": [
+        "lavorerò",
+        "lavorerai",
+        "lavorerà",
+        "lavoreremo",
+        "lavorerete",
+        "lavoreranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/lavorare/"
+  },
+  {
+    "id": "viaggiare",
+    "lemma": "viaggiare",
+    "translation": "podróżować",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "viaggio",
+        "viaggi",
+        "viaggia",
+        "viaggiamo",
+        "viaggiate",
+        "viaggiano"
+      ],
+      "imperfetto": [
+        "viaggiavo",
+        "viaggiavi",
+        "viaggiava",
+        "viaggiavamo",
+        "viaggiavate",
+        "viaggiavano"
+      ],
+      "futuro": [
+        "viaggerò",
+        "viaggerai",
+        "viaggerà",
+        "viaggeremo",
+        "viaggerete",
+        "viaggeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/viaggiare/"
+  },
+  {
+    "id": "partire",
+    "lemma": "partire",
+    "translation": "wyjeżdżać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "parto",
+        "parti",
+        "parte",
+        "partiamo",
+        "partite",
+        "partono"
+      ],
+      "imperfetto": [
+        "partivo",
+        "partivi",
+        "partiva",
+        "partivamo",
+        "partivate",
+        "partivano"
+      ],
+      "futuro": [
+        "partirò",
+        "partirai",
+        "partirà",
+        "partiremo",
+        "partirete",
+        "partiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/partire/"
+  },
+  {
+    "id": "arrivare",
+    "lemma": "arrivare",
+    "translation": "przybywać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "arrivo",
+        "arrivi",
+        "arriva",
+        "arriviamo",
+        "arrivate",
+        "arrivano"
+      ],
+      "imperfetto": [
+        "arrivavo",
+        "arrivavi",
+        "arrivava",
+        "arrivavamo",
+        "arrivavate",
+        "arrivavano"
+      ],
+      "futuro": [
+        "arriverò",
+        "arriverai",
+        "arriverà",
+        "arriveremo",
+        "arriverete",
+        "arriveranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/arrivare/"
+  },
+  {
+    "id": "entrare",
+    "lemma": "entrare",
+    "translation": "wchodzić",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "entro",
+        "entri",
+        "entra",
+        "entriamo",
+        "entrate",
+        "entrano"
+      ],
+      "imperfetto": [
+        "entravo",
+        "entravi",
+        "entrava",
+        "entravamo",
+        "entravate",
+        "entravano"
+      ],
+      "futuro": [
+        "entrerò",
+        "entrerai",
+        "entrerà",
+        "entreremo",
+        "entrerete",
+        "entreranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/entrare/"
+  },
+  {
+    "id": "uscire",
+    "lemma": "uscire",
+    "translation": "wychodzić",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "esco",
+        "esci",
+        "esce",
+        "usciamo",
+        "uscite",
+        "escono"
+      ],
+      "imperfetto": [
+        "uscivo",
+        "uscivi",
+        "usciva",
+        "uscivamo",
+        "uscivate",
+        "uscivano"
+      ],
+      "futuro": [
+        "uscirò",
+        "uscirai",
+        "uscirà",
+        "usciremo",
+        "uscirete",
+        "usciranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/uscire/"
+  },
+  {
+    "id": "andare",
+    "lemma": "andare",
+    "translation": "iść",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "vado",
+        "vai",
+        "va",
+        "andiamo",
+        "andate",
+        "vanno"
+      ],
+      "imperfetto": [
+        "andavo",
+        "andavi",
+        "andava",
+        "andavamo",
+        "andavate",
+        "andavano"
+      ],
+      "futuro": [
+        "andrò",
+        "andrai",
+        "andrà",
+        "andremo",
+        "andrete",
+        "andranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/andare/"
+  },
+  {
+    "id": "tornare",
+    "lemma": "tornare",
+    "translation": "wracać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "torno",
+        "torni",
+        "torna",
+        "torniamo",
+        "tornate",
+        "tornano"
+      ],
+      "imperfetto": [
+        "tornavo",
+        "tornavi",
+        "tornava",
+        "tornavamo",
+        "tornavate",
+        "tornavano"
+      ],
+      "futuro": [
+        "tornerò",
+        "tornerai",
+        "tornerà",
+        "torneremo",
+        "tornerete",
+        "torneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/tornare/"
+  },
+  {
+    "id": "restare",
+    "lemma": "restare",
+    "translation": "pozostawać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "resto",
+        "resti",
+        "resta",
+        "restiamo",
+        "restate",
+        "restano"
+      ],
+      "imperfetto": [
+        "restavo",
+        "restavi",
+        "restava",
+        "restavamo",
+        "restavate",
+        "restavano"
+      ],
+      "futuro": [
+        "resterò",
+        "resterai",
+        "resterà",
+        "resteremo",
+        "resterete",
+        "resteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/restare/"
+  },
+  {
+    "id": "ridere",
+    "lemma": "ridere",
+    "translation": "śmiać się",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "rido",
+        "ridi",
+        "ride",
+        "ridiamo",
+        "ridete",
+        "ridono"
+      ],
+      "imperfetto": [
+        "ridevo",
+        "ridevi",
+        "rideva",
+        "ridevamo",
+        "ridevate",
+        "ridevano"
+      ],
+      "futuro": [
+        "riderò",
+        "riderai",
+        "riderà",
+        "rideremo",
+        "riderete",
+        "rideranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ridere/"
+  },
+  {
+    "id": "piangere",
+    "lemma": "piangere",
+    "translation": "płakać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "piango",
+        "piangi",
+        "piange",
+        "piangiamo",
+        "piangete",
+        "piangono"
+      ],
+      "imperfetto": [
+        "piangevo",
+        "piangevi",
+        "piangeva",
+        "piangevamo",
+        "piangevate",
+        "piangevano"
+      ],
+      "futuro": [
+        "piangerò",
+        "piangerai",
+        "piangerà",
+        "piangeremo",
+        "piangerete",
+        "piangeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/piangere/"
+  },
+  {
+    "id": "sorridere",
+    "lemma": "sorridere",
+    "translation": "uśmiechać się",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "sorrido",
+        "sorridi",
+        "sorride",
+        "sorridiamo",
+        "sorridete",
+        "sorridono"
+      ],
+      "imperfetto": [
+        "sorridevo",
+        "sorridevi",
+        "sorrideva",
+        "sorridevamo",
+        "sorridevate",
+        "sorridevano"
+      ],
+      "futuro": [
+        "sorriderò",
+        "sorriderai",
+        "sorriderà",
+        "sorrideremo",
+        "sorriderete",
+        "sorrideranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/sorridere/"
+  },
+  {
+    "id": "cadere",
+    "lemma": "cadere",
+    "translation": "upadać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "cado",
+        "cadi",
+        "cade",
+        "cadiamo",
+        "cadete",
+        "cadono"
+      ],
+      "imperfetto": [
+        "cadevo",
+        "cadevi",
+        "cadeva",
+        "cadevamo",
+        "cadevate",
+        "cadevano"
+      ],
+      "futuro": [
+        "cadrò",
+        "cadrai",
+        "cadrà",
+        "cadremo",
+        "cadrete",
+        "cadranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/cadere/"
+  },
+  {
+    "id": "saltare",
+    "lemma": "saltare",
+    "translation": "skakać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "salto",
+        "salti",
+        "salta",
+        "saltiamo",
+        "saltate",
+        "saltano"
+      ],
+      "imperfetto": [
+        "saltavo",
+        "saltavi",
+        "saltava",
+        "saltavamo",
+        "saltavate",
+        "saltavano"
+      ],
+      "futuro": [
+        "salterò",
+        "salterai",
+        "salterà",
+        "salteremo",
+        "salterete",
+        "salteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/saltare/"
+  },
+  {
+    "id": "volare",
+    "lemma": "volare",
+    "translation": "latać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "volo",
+        "voli",
+        "vola",
+        "voliamo",
+        "volate",
+        "volano"
+      ],
+      "imperfetto": [
+        "volavo",
+        "volavi",
+        "volava",
+        "volavamo",
+        "volavate",
+        "volavano"
+      ],
+      "futuro": [
+        "volerò",
+        "volerai",
+        "volerà",
+        "voleremo",
+        "volerete",
+        "voleranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/volare/"
+  },
+  {
+    "id": "telefonare",
+    "lemma": "telefonare",
+    "translation": "telefonować (bez wskazania odbiorcy)",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "telefono",
+        "telefoni",
+        "telefona",
+        "telefoniamo",
+        "telefonate",
+        "telefonano"
+      ],
+      "imperfetto": [
+        "telefonavo",
+        "telefonavi",
+        "telefonava",
+        "telefonavamo",
+        "telefonavate",
+        "telefonavano"
+      ],
+      "futuro": [
+        "telefonerò",
+        "telefonerai",
+        "telefonerà",
+        "telefoneremo",
+        "telefonerete",
+        "telefoneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/telefonare/"
+  },
+  {
+    "id": "parlare",
+    "lemma": "parlare",
+    "translation": "mówić (bez wskazania rozmówcy)",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "parlo",
+        "parli",
+        "parla",
+        "parliamo",
+        "parlate",
+        "parlano"
+      ],
+      "imperfetto": [
+        "parlavo",
+        "parlavi",
+        "parlava",
+        "parlavamo",
+        "parlavate",
+        "parlavano"
+      ],
+      "futuro": [
+        "parlerò",
+        "parlerai",
+        "parlerà",
+        "parleremo",
+        "parlerete",
+        "parleranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/parlare/"
+  },
+  {
+    "id": "fare",
+    "lemma": "fare",
+    "translation": "robić",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "faccio",
+        "fai",
+        "fa",
+        "facciamo",
+        "fate",
+        "fanno"
+      ],
+      "imperfetto": [
+        "facevo",
+        "facevi",
+        "faceva",
+        "facevamo",
+        "facevate",
+        "facevano"
+      ],
+      "futuro": [
+        "farò",
+        "farai",
+        "farà",
+        "faremo",
+        "farete",
+        "faranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/fare/"
+  },
+  {
+    "id": "avere",
+    "lemma": "avere",
+    "translation": "mieć, posiadać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ho",
+        "hai",
+        "ha",
+        "abbiamo",
+        "avete",
+        "hanno"
+      ],
+      "imperfetto": [
+        "avevo",
+        "avevi",
+        "aveva",
+        "avevamo",
+        "avevate",
+        "avevano"
+      ],
+      "futuro": [
+        "avrò",
+        "avrai",
+        "avrà",
+        "avremo",
+        "avrete",
+        "avranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/avere/"
+  },
+  {
+    "id": "finire",
+    "lemma": "finire",
+    "translation": "kończyć coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "finisco",
+        "finisci",
+        "finisce",
+        "finiamo",
+        "finite",
+        "finiscono"
+      ],
+      "imperfetto": [
+        "finivo",
+        "finivi",
+        "finiva",
+        "finivamo",
+        "finivate",
+        "finivano"
+      ],
+      "futuro": [
+        "finirò",
+        "finirai",
+        "finirà",
+        "finiremo",
+        "finirete",
+        "finiranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/finire/"
+  },
+  {
+    "id": "cominciare",
+    "lemma": "cominciare",
+    "translation": "zaczynać coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "comincio",
+        "cominci",
+        "comincia",
+        "cominciamo",
+        "cominciate",
+        "cominciano"
+      ],
+      "imperfetto": [
+        "cominciavo",
+        "cominciavi",
+        "cominciava",
+        "cominciavamo",
+        "cominciavate",
+        "cominciavano"
+      ],
+      "futuro": [
+        "comincerò",
+        "comincerai",
+        "comincerà",
+        "cominceremo",
+        "comincerete",
+        "cominceranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/cominciare/"
+  },
+  {
+    "id": "continuare",
+    "lemma": "continuare",
+    "translation": "kontynuować coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "continuo",
+        "continui",
+        "continua",
+        "continuiamo",
+        "continuate",
+        "continuano"
+      ],
+      "imperfetto": [
+        "continuavo",
+        "continuavi",
+        "continuava",
+        "continuavamo",
+        "continuavate",
+        "continuavano"
+      ],
+      "futuro": [
+        "continuerò",
+        "continuerai",
+        "continuerà",
+        "continueremo",
+        "continuerete",
+        "continueranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/continuare/"
+  },
+  {
+    "id": "ripetere",
+    "lemma": "ripetere",
+    "translation": "powtarzać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ripeto",
+        "ripeti",
+        "ripete",
+        "ripetiamo",
+        "ripetete",
+        "ripetono"
+      ],
+      "imperfetto": [
+        "ripetevo",
+        "ripetevi",
+        "ripeteva",
+        "ripetevamo",
+        "ripetevate",
+        "ripetevano"
+      ],
+      "futuro": [
+        "ripeterò",
+        "ripeterai",
+        "ripeterà",
+        "ripeteremo",
+        "ripeterete",
+        "ripeteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ripetere/"
+  },
+  {
+    "id": "tradurre",
+    "lemma": "tradurre",
+    "translation": "tłumaczyć",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "traduco",
+        "traduci",
+        "traduce",
+        "traduciamo",
+        "traducete",
+        "traducono"
+      ],
+      "imperfetto": [
+        "traducevo",
+        "traducevi",
+        "traduceva",
+        "traducevamo",
+        "traducevate",
+        "traducevano"
+      ],
+      "futuro": [
+        "tradurrò",
+        "tradurrai",
+        "tradurrà",
+        "tradurremo",
+        "tradurrete",
+        "tradurranno"
+      ]
+    },
+    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "usageSource": "https://www.treccani.it/vocabolario/tradurre/"
+  },
+  {
+    "id": "correggere",
+    "lemma": "correggere",
+    "translation": "poprawiać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "correggo",
+        "correggi",
+        "corregge",
+        "correggiamo",
+        "correggete",
+        "correggono"
+      ],
+      "imperfetto": [
+        "correggevo",
+        "correggevi",
+        "correggeva",
+        "correggevamo",
+        "correggevate",
+        "correggevano"
+      ],
+      "futuro": [
+        "correggerò",
+        "correggerai",
+        "correggerà",
+        "correggeremo",
+        "correggerete",
+        "correggeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/correggere/"
+  },
+  {
+    "id": "accendere",
+    "lemma": "accendere",
+    "translation": "włączać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "accendo",
+        "accendi",
+        "accende",
+        "accendiamo",
+        "accendete",
+        "accendono"
+      ],
+      "imperfetto": [
+        "accendevo",
+        "accendevi",
+        "accendeva",
+        "accendevamo",
+        "accendevate",
+        "accendevano"
+      ],
+      "futuro": [
+        "accenderò",
+        "accenderai",
+        "accenderà",
+        "accenderemo",
+        "accenderete",
+        "accenderanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/accendere/"
+  },
+  {
+    "id": "spegnere",
+    "lemma": "spegnere",
+    "translation": "wyłączać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "spengo",
+        "spegni",
+        "spegne",
+        "spegniamo",
+        "spegnete",
+        "spengono"
+      ],
+      "imperfetto": [
+        "spegnevo",
+        "spegnevi",
+        "spegneva",
+        "spegnevamo",
+        "spegnevate",
+        "spegnevano"
+      ],
+      "futuro": [
+        "spegnerò",
+        "spegnerai",
+        "spegnerà",
+        "spegneremo",
+        "spegnerete",
+        "spegneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/spegnere/"
+  },
+  {
+    "id": "rompere",
+    "lemma": "rompere",
+    "translation": "łamać, tłuc",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "rompo",
+        "rompi",
+        "rompe",
+        "rompiamo",
+        "rompete",
+        "rompono"
+      ],
+      "imperfetto": [
+        "rompevo",
+        "rompevi",
+        "rompeva",
+        "rompevamo",
+        "rompevate",
+        "rompevano"
+      ],
+      "futuro": [
+        "romperò",
+        "romperai",
+        "romperà",
+        "romperemo",
+        "romperete",
+        "romperanno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/rompere/"
+  },
+  {
+    "id": "coprire",
+    "lemma": "coprire",
+    "translation": "przykrywać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "copro",
+        "copri",
+        "copre",
+        "copriamo",
+        "coprite",
+        "coprono"
+      ],
+      "imperfetto": [
+        "coprivo",
+        "coprivi",
+        "copriva",
+        "coprivamo",
+        "coprivate",
+        "coprivano"
+      ],
+      "futuro": [
+        "coprirò",
+        "coprirai",
+        "coprirà",
+        "copriremo",
+        "coprirete",
+        "copriranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/coprire/"
+  },
+  {
+    "id": "scoprire",
+    "lemma": "scoprire",
+    "translation": "odkrywać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "scopro",
+        "scopri",
+        "scopre",
+        "scopriamo",
+        "scoprite",
+        "scoprono"
+      ],
+      "imperfetto": [
+        "scoprivo",
+        "scoprivi",
+        "scopriva",
+        "scoprivamo",
+        "scoprivate",
+        "scoprivano"
+      ],
+      "futuro": [
+        "scoprirò",
+        "scoprirai",
+        "scoprirà",
+        "scopriremo",
+        "scoprirete",
+        "scopriranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/scoprire/"
+  },
+  {
+    "id": "riempire",
+    "lemma": "riempire",
+    "translation": "napełniać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "riempio",
+        "riempi",
+        "riempie",
+        "riempiamo",
+        "riempite",
+        "riempiono"
+      ],
+      "imperfetto": [
+        "riempivo",
+        "riempivi",
+        "riempiva",
+        "riempivamo",
+        "riempivate",
+        "riempivano"
+      ],
+      "futuro": [
+        "riempirò",
+        "riempirai",
+        "riempirà",
+        "riempiremo",
+        "riempirete",
+        "riempiranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/riempire/"
+  },
+  {
+    "id": "svuotare",
+    "lemma": "svuotare",
+    "translation": "opróżniać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "svuoto",
+        "svuoti",
+        "svuota",
+        "svuotiamo",
+        "svuotate",
+        "svuotano"
+      ],
+      "imperfetto": [
+        "svuotavo",
+        "svuotavi",
+        "svuotava",
+        "svuotavamo",
+        "svuotavate",
+        "svuotavano"
+      ],
+      "futuro": [
+        "svuoterò",
+        "svuoterai",
+        "svuoterà",
+        "svuoteremo",
+        "svuoterete",
+        "svuoteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/svuotare/"
+  },
+  {
+    "id": "spostare",
+    "lemma": "spostare",
+    "translation": "przesuwać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "sposto",
+        "sposti",
+        "sposta",
+        "spostiamo",
+        "spostate",
+        "spostano"
+      ],
+      "imperfetto": [
+        "spostavo",
+        "spostavi",
+        "spostava",
+        "spostavamo",
+        "spostavate",
+        "spostavano"
+      ],
+      "futuro": [
+        "sposterò",
+        "sposterai",
+        "sposterà",
+        "sposteremo",
+        "sposterete",
+        "sposteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/spostare/"
+  },
+  {
+    "id": "raccogliere",
+    "lemma": "raccogliere",
+    "translation": "zbierać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "raccolgo",
+        "raccogli",
+        "raccoglie",
+        "raccogliamo",
+        "raccogliete",
+        "raccolgono"
+      ],
+      "imperfetto": [
+        "raccoglievo",
+        "raccoglievi",
+        "raccoglieva",
+        "raccoglievamo",
+        "raccoglievate",
+        "raccoglievano"
+      ],
+      "futuro": [
+        "raccoglierò",
+        "raccoglierai",
+        "raccoglierà",
+        "raccoglieremo",
+        "raccoglierete",
+        "raccoglieranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/raccogliere/"
+  },
+  {
+    "id": "ordinare",
+    "lemma": "ordinare",
+    "translation": "zamawiać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "ordino",
+        "ordini",
+        "ordina",
+        "ordiniamo",
+        "ordinate",
+        "ordinano"
+      ],
+      "imperfetto": [
+        "ordinavo",
+        "ordinavi",
+        "ordinava",
+        "ordinavamo",
+        "ordinavate",
+        "ordinavano"
+      ],
+      "futuro": [
+        "ordinerò",
+        "ordinerai",
+        "ordinerà",
+        "ordineremo",
+        "ordinerete",
+        "ordineranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/ordinare/"
+  },
+  {
+    "id": "servire",
+    "lemma": "servire",
+    "translation": "serwować coś",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "servo",
+        "servi",
+        "serve",
+        "serviamo",
+        "servite",
+        "servono"
+      ],
+      "imperfetto": [
+        "servivo",
+        "servivi",
+        "serviva",
+        "servivamo",
+        "servivate",
+        "servivano"
+      ],
+      "futuro": [
+        "servirò",
+        "servirai",
+        "servirà",
+        "serviremo",
+        "servirete",
+        "serviranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/servire/"
+  },
+  {
+    "id": "offrire",
+    "lemma": "offrire",
+    "translation": "oferować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "offro",
+        "offri",
+        "offre",
+        "offriamo",
+        "offrite",
+        "offrono"
+      ],
+      "imperfetto": [
+        "offrivo",
+        "offrivi",
+        "offriva",
+        "offrivamo",
+        "offrivate",
+        "offrivano"
+      ],
+      "futuro": [
+        "offrirò",
+        "offrirai",
+        "offrirà",
+        "offriremo",
+        "offrirete",
+        "offriranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/offrire/"
+  },
+  {
+    "id": "accettare",
+    "lemma": "accettare",
+    "translation": "akceptować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "accetto",
+        "accetti",
+        "accetta",
+        "accettiamo",
+        "accettate",
+        "accettano"
+      ],
+      "imperfetto": [
+        "accettavo",
+        "accettavi",
+        "accettava",
+        "accettavamo",
+        "accettavate",
+        "accettavano"
+      ],
+      "futuro": [
+        "accetterò",
+        "accetterai",
+        "accetterà",
+        "accetteremo",
+        "accetterete",
+        "accetteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/accettare/"
+  },
+  {
+    "id": "rifiutare",
+    "lemma": "rifiutare",
+    "translation": "odrzucać",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "rifiuto",
+        "rifiuti",
+        "rifiuta",
+        "rifiutiamo",
+        "rifiutate",
+        "rifiutano"
+      ],
+      "imperfetto": [
+        "rifiutavo",
+        "rifiutavi",
+        "rifiutava",
+        "rifiutavamo",
+        "rifiutavate",
+        "rifiutavano"
+      ],
+      "futuro": [
+        "rifiuterò",
+        "rifiuterai",
+        "rifiuterà",
+        "rifiuteremo",
+        "rifiuterete",
+        "rifiuteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/rifiutare/"
+  },
+  {
+    "id": "rispettare",
+    "lemma": "rispettare",
+    "translation": "szanować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "rispetto",
+        "rispetti",
+        "rispetta",
+        "rispettiamo",
+        "rispettate",
+        "rispettano"
+      ],
+      "imperfetto": [
+        "rispettavo",
+        "rispettavi",
+        "rispettava",
+        "rispettavamo",
+        "rispettavate",
+        "rispettavano"
+      ],
+      "futuro": [
+        "rispetterò",
+        "rispetterai",
+        "rispetterà",
+        "rispetteremo",
+        "rispetterete",
+        "rispetteranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/rispettare/"
+  },
+  {
+    "id": "proteggere",
+    "lemma": "proteggere",
+    "translation": "chronić",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "proteggo",
+        "proteggi",
+        "protegge",
+        "proteggiamo",
+        "proteggete",
+        "proteggono"
+      ],
+      "imperfetto": [
+        "proteggevo",
+        "proteggevi",
+        "proteggeva",
+        "proteggevamo",
+        "proteggevate",
+        "proteggevano"
+      ],
+      "futuro": [
+        "proteggerò",
+        "proteggerai",
+        "proteggerà",
+        "proteggeremo",
+        "proteggerete",
+        "proteggeranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/proteggere/"
+  },
+  {
+    "id": "abbracciare",
+    "lemma": "abbracciare",
+    "translation": "obejmować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "abbraccio",
+        "abbracci",
+        "abbraccia",
+        "abbracciamo",
+        "abbracciate",
+        "abbracciano"
+      ],
+      "imperfetto": [
+        "abbracciavo",
+        "abbracciavi",
+        "abbracciava",
+        "abbracciavamo",
+        "abbracciavate",
+        "abbracciavano"
+      ],
+      "futuro": [
+        "abbraccerò",
+        "abbraccerai",
+        "abbraccerà",
+        "abbracceremo",
+        "abbraccerete",
+        "abbracceranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/abbracciare/"
+  },
+  {
+    "id": "baciare",
+    "lemma": "baciare",
+    "translation": "całować",
+    "constructions": [
+      "svo"
+    ],
+    "forms": {
+      "presente": [
+        "bacio",
+        "baci",
+        "bacia",
+        "baciamo",
+        "baciate",
+        "baciano"
+      ],
+      "imperfetto": [
+        "baciavo",
+        "baciavi",
+        "baciava",
+        "baciavamo",
+        "baciavate",
+        "baciavano"
+      ],
+      "futuro": [
+        "bacerò",
+        "bacerai",
+        "bacerà",
+        "baceremo",
+        "bacerete",
+        "baceranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/baciare/"
+  },
+  {
+    "id": "sognare",
+    "lemma": "sognare",
+    "translation": "śnić",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "sogno",
+        "sogni",
+        "sogna",
+        "sogniamo",
+        "sognate",
+        "sognano"
+      ],
+      "imperfetto": [
+        "sognavo",
+        "sognavi",
+        "sognava",
+        "sognavamo",
+        "sognavate",
+        "sognavano"
+      ],
+      "futuro": [
+        "sognerò",
+        "sognerai",
+        "sognerà",
+        "sogneremo",
+        "sognerete",
+        "sogneranno"
+      ]
+    },
+    "source": "https://github.com/unimorph/ita",
+    "usageSource": "https://www.treccani.it/vocabolario/sognare/"
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "text": "Le ragazze piccole mangiano una mela.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "ragazza",
+          "number": "pl",
+          "article": "definite",
+          "adjectiveId": "piccolo"
+        }
+      },
+      "verbId": "mangiare",
+      "construction": "svo",
+      "tense": "presente",
+      "object": {
+        "nounId": "mela",
+        "number": "sg",
+        "article": "indefinite",
+        "adjectiveId": null
+      }
+    }
+  },
+  {
+    "text": "Noi dormiamo.",
+    "state": {
+      "subject": {
+        "kind": "pronoun",
+        "pronounId": "noi"
+      },
+      "verbId": "dormire",
+      "construction": "sv",
+      "tense": "presente",
+      "object": null
+    }
+  },
+  {
+    "text": "L’amica legge un libro interessante.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "amica",
+          "number": "sg",
+          "article": "definite",
+          "adjectiveId": null
+        }
+      },
+      "verbId": "leggere",
+      "construction": "svo",
+      "tense": "presente",
+      "object": {
+        "nounId": "libro",
+        "number": "sg",
+        "article": "indefinite",
+        "adjectiveId": "interessante"
+      }
+    }
+  },
+  {
+    "text": "Io camminavo.",
+    "state": {
+      "subject": {
+        "kind": "pronoun",
+        "pronounId": "io"
+      },
+      "verbId": "camminare",
+      "construction": "sv",
+      "tense": "imperfetto",
+      "object": null
+    }
+  },
+  {
+    "text": "Gli studenti leggeranno i giornali.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "studente",
+          "number": "pl",
+          "article": "definite",
+          "adjectiveId": null
+        }
+      },
+      "verbId": "leggere",
+      "construction": "svo",
+      "tense": "futuro",
+      "object": {
+        "nounId": "giornale",
+        "number": "pl",
+        "article": "definite",
+        "adjectiveId": null
+      }
+    }
+  },
+  {
+    "text": "La nonna preparava una torta.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "nonna",
+          "number": "sg",
+          "article": "definite",
+          "adjectiveId": null
+        }
+      },
+      "verbId": "preparare",
+      "construction": "svo",
+      "tense": "imperfetto",
+      "object": {
+        "nounId": "torta",
+        "number": "sg",
+        "article": "indefinite",
+        "adjectiveId": null
+      }
+    }
+  },
+  {
+    "text": "Tu andrai.",
+    "state": {
+      "subject": {
+        "kind": "pronoun",
+        "pronounId": "tu"
+      },
+      "verbId": "andare",
+      "construction": "sv",
+      "tense": "futuro",
+      "object": null
+    }
+  },
+  {
+    "text": "I bambini cantano una canzone.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "bambino",
+          "number": "pl",
+          "article": "definite",
+          "adjectiveId": null
+        }
+      },
+      "verbId": "cantare",
+      "construction": "svo",
+      "tense": "presente",
+      "object": {
+        "nounId": "canzone",
+        "number": "sg",
+        "article": "indefinite",
+        "adjectiveId": null
+      }
+    }
+  },
+  {
+    "text": "Lei comprerà le uova fresche.",
+    "state": {
+      "subject": {
+        "kind": "pronoun",
+        "pronounId": "lei"
+      },
+      "verbId": "comprare",
+      "construction": "svo",
+      "tense": "futuro",
+      "object": {
+        "nounId": "uovo",
+        "number": "pl",
+        "article": "definite",
+        "adjectiveId": "fresco"
+      }
+    }
+  },
+  {
+    "text": "Il gatto nero dorme.",
+    "state": {
+      "subject": {
+        "kind": "noun",
+        "phrase": {
+          "nounId": "gatto",
+          "number": "sg",
+          "article": "definite",
+          "adjectiveId": "nero"
+        }
+      },
+      "verbId": "dormire",
+      "construction": "sv",
+      "tense": "presente",
+      "object": null
+    }
+  }
+]
