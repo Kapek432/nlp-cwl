@@ -19,3 +19,17 @@ Układy 1440 px i 360 px sprawdzono w ramkach o tych rzeczywistych szerokościac
 ## Ograniczenia dowodów
 
 Kompletność danych i testy przykładów nie stanowią niezależnego potwierdzenia każdej możliwej kombinacji słów. Formy rzeczowników i przymiotników sprawdzano regułowo; polskie glosy i kwalifikacja wybranego użycia czasowników nadal mogą wymagać redakcji językowej. Dalszą kontrolę ułatwiają źródła oraz skrypt odtworzenia słownika. Nie należy przedstawiać aplikacji jako pełnego korektora ani generatora dowolnych zdań języka włoskiego.
+
+## Wynik końcowy
+
+47 z 47 testów przechodzi, kompilacja produkcyjna kończy się powodzeniem, a `git diff --check` nie zgłasza błędów. Niezależny przegląd zakresu `e3577be..9956706` obejmował kod, pełne tabele czasowników, tworzenie słownika, testy, CSS i dokumentację; nie znalazł potwierdzonych defektów wymagających poprawek. Recenzent samodzielnie powtórzył testy i kompilację.
+
+Dodatkowa próba sprawdzenia tekstu powiększonego do 200% została zablokowana przez automatyczną kontrolę uprawnień narzędzia przeglądarkowego po wyczerpaniu jego limitu. Ponowienie po prośbie użytkownika o kontynuację również nie otrzymało zgody. Tego sprawdzenia nie uznajemy za wykonane; zapisane zrzuty i pomiary szerokości 360 oraz 1440 px pochodzą z wcześniejszych, udanych kontroli. Nie obchodzono blokady inną metodą sterowania przeglądarką.
+
+## Decyzje wykonawcze i granice odbioru
+
+Prace wykonano na osobnej lokalnej gałęzi `codex/kreator-zdan` w istniejącym katalogu, bez tworzenia drugiego checkoutu. Ułatwia to uruchomienie bieżącej aplikacji w tym samym projekcie; zmiany są widoczne lokalnie na tej gałęzi. Powiązane zadania wdrożenia zapisano wspólnym commitem po integracji, aby zapisana wersja miała działający punkt wejścia i wszystkie wymagane moduły. Historię cykli testów odnotowano podczas pracy.
+
+Dla form czasowników wybrano jawne dane UniMorph z udokumentowanymi zmianami i uzupełnieniami. Pozostaje ryzyko błędów źródłowych i autorskich glos; testy, kontrola tablic i opis pochodzenia ograniczają to ryzyko, lecz nie są pełną certyfikacją językową. Ocena znaczenia zdania i publikacja publicznej strony pozostają poza zatwierdzonym zakresem.
+
+Nie wykonywano audytu na fizycznym telefonie ani pełnego testu z czytnikami ekranu. Nowy przegląd kodu korzystał z zapisanych zrzutów i raportu wcześniejszych kontroli, nie był kolejną sesją przeglądarkową. Obsługę diakrytyków i kapitalizacji przejrzano w kodzie; apostrof na początku zdania ma test literalny, ale nie dodawano osobnego literalnego przypadku początkowej samogłoski akcentowanej. Te ograniczenia nie zostały przedstawione jako wykonane kontrole.
