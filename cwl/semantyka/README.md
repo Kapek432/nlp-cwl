@@ -40,3 +40,11 @@ Wykonano 12 prób. Reguła ustalona przed eksperymentem wybrała `log_l2-10x10-s
 Notebook wykonano w całości, a wykresy sprawdzono wizualnie. Testy logiki są niezależne od dużego modelu i obejmują relacje składniowe, normalizację, cache, aktualizację SOM, remisy i metryki. Statyczna interpretacja w notebooku opisuje ten zapisany eksperyment; po zmianie danych lub parametrów należy ją opracować ponownie na podstawie nowych wyników.
 
 Zastosowano osobne środowisko Python 3.12 i lokalną gałąź `codex/semantyka`. Duży model jest zablokowaną zależnością zamiast osobnego, nieutrwalonego kroku instalacji. Moduł `experiments.py` skupia wykonywanie prób i regułę wyboru wyniku; wcześniejsze etapy projektu pozostają niezależne.
+
+## Uwagi końcowego przeglądu
+
+Niezależny przegląd nie wykazał błędów blokujących i potwierdził zgodność macierzy, przypisań, metryk oraz opisów obszarów z zapisanymi artefaktami. Poprawiono wyświetlanie pełnych zdań w tabelach notebooka.
+
+Pozostała drobna luka testowa: ręcznie wyliczony przykład sprawdza pojedynczą aktualizację `update_weights`, natomiast pętla `fit_som` jest sprawdzana przez odtwarzalność i weryfikację wyników. Dodatkowy test oczekiwanych końcowych wag całej pętli byłby uzupełnieniem zabezpieczeń przed przyszłą regresją. Nie stwierdzono błędu matematycznego w obecnym uczeniu.
+
+Pełna trafność lingwistyczna parsera i zgodność interpretacji „neurony liniowe” z intencją prowadzącego pozostają poza zakresem technicznego przeglądu. Notebook opisuje obie niepewności.
