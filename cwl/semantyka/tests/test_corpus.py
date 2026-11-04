@@ -23,15 +23,31 @@ def test_cache_key_changes_with_content_model_and_rules(tmp_path):
     original = cache_key(manifest, "model", "1", "rules", "3.8", 30000)
     p.write_text("Mangio pesce.")
     assert original != cache_key(corpus_manifest(tmp_path), "model", "1", "rules", "3.8", 30000)
-    for name, version, rules in [("other", "1", "rules"), ("model", "2", "rules"), ("model", "1", "new")]:
+    for name, version, rules in [
+        ("other", "1", "rules"),
+        ("model", "2", "rules"),
+        ("model", "1", "new"),
+    ]:
         assert original != cache_key(manifest, name, version, rules, "3.8", 30000)
     assert original != cache_key(manifest, "model", "1", "rules", "3.8", 10000)
 
 
 def test_token_identity_is_local_to_document_and_sentence():
-    rows = [dict(source="x", document_id=d, sentence_id=s, token_id=0,
-                 text="acqua", lemma="acqua", pos="NOUN", dep="obj", head_id=1,
-                 sentence_text="Bevo acqua.") for d, s in [("a", 0), ("a", 1), ("b", 0)]]
+    rows = [
+        dict(
+            source="x",
+            document_id=d,
+            sentence_id=s,
+            token_id=0,
+            text="acqua",
+            lemma="acqua",
+            pos="NOUN",
+            dep="obj",
+            head_id=1,
+            sentence_text="Bevo acqua.",
+        )
+        for d, s in [("a", 0), ("a", 1), ("b", 0)]
+    ]
     table = normalize_tokens(pd.DataFrame(rows))
     assert len(table) == 3
     assert not table.duplicated(["document_id", "sentence_id", "token_id"]).any()

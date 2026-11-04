@@ -49,8 +49,9 @@ def distances_to_weights(x: np.ndarray, weights: np.ndarray) -> np.ndarray:
     flat = weights.reshape(-1, weights.shape[-1])
     if x.shape[1] != flat.shape[1]:
         raise ValueError("Niezgodna liczba cech")
-    return np.maximum((x * x).sum(axis=1)[:, None] + (flat * flat).sum(axis=1)[None, :]
-                      - 2 * x @ flat.T, 0.)
+    return np.maximum(
+        (x * x).sum(axis=1)[:, None] + (flat * flat).sum(axis=1)[None, :] - 2 * x @ flat.T, 0.0
+    )
 
 
 def assign_bmus(x: np.ndarray, weights: np.ndarray) -> np.ndarray:
@@ -59,14 +60,15 @@ def assign_bmus(x: np.ndarray, weights: np.ndarray) -> np.ndarray:
     return np.column_stack(np.unravel_index(indices, weights.shape[:2]))
 
 
-def update_weights(weights: np.ndarray, x: np.ndarray, bmu: tuple[int, int],
-                   learning_rate: float, radius: float) -> None:
+def update_weights(
+    weights: np.ndarray, x: np.ndarray, bmu: tuple[int, int], learning_rate: float, radius: float
+) -> None:
     """Wykonuje jedną aktualizację prototypów w miejscu."""
     if radius <= 0 or not 0 < learning_rate <= 1:
         raise ValueError("Nieprawidłowy promień lub tempo uczenia")
     rows, cols = np.indices(weights.shape[:2])
     squared = (rows - bmu[0]) ** 2 + (cols - bmu[1]) ** 2
-    neighborhood = np.exp(-squared / (2 * radius ** 2))
+    neighborhood = np.exp(-squared / (2 * radius**2))
     weights += learning_rate * neighborhood[..., None] * (x - weights)
 
 
@@ -81,10 +83,16 @@ def fit_som(x: np.ndarray, config: SOMConfig) -> SOMResult:
         Końcowe prototypy i historia błędu kwantyzacji.
     """
     x = _validate_x(x, require_active=True)
-    start_radius = config.radius_start if config.radius_start is not None else max(config.rows, config.cols) / 2
-    if (min(config.rows, config.cols, config.epochs) < 1
-            or not 0 < config.learning_rate_end <= config.learning_rate_start <= 1
-            or not 0 < config.radius_end <= start_radius):
+    start_radius = (
+        config.radius_start
+        if config.radius_start is not None
+        else max(config.rows, config.cols) / 2
+    )
+    if (
+        min(config.rows, config.cols, config.epochs) < 1
+        or not 0 < config.learning_rate_end <= config.learning_rate_start <= 1
+        or not 0 < config.radius_end <= start_radius
+    ):
         raise ValueError("Nieprawidłowa konfiguracja SOM")
     rng = np.random.default_rng(config.seed)
     weights = x[rng.integers(len(x), size=(config.rows, config.cols))].copy()
@@ -98,14 +106,19 @@ def fit_som(x: np.ndarray, config: SOMConfig) -> SOMResult:
     for epoch in range(config.epochs):
         for index in rng.permutation(len(x)):
             progress = step / max(total_steps - 1, 1)
-            rate = config.learning_rate_start + progress * (config.learning_rate_end - config.learning_rate_start)
+            rate = config.learning_rate_start + progress * (
+                config.learning_rate_end - config.learning_rate_start
+            )
             radius = start_radius + progress * (config.radius_end - start_radius)
             sample = x[index]
             winner = np.argmin(np.sum((flat - sample) ** 2, axis=1))
-            neighborhood = np.exp(-grid_distances[winner] / (2 * radius ** 2))
+            neighborhood = np.exp(-grid_distances[winner] / (2 * radius**2))
             flat += rate * neighborhood[:, None] * (sample - flat)
             step += 1
         error = np.sqrt(distances_to_weights(x, weights).min(axis=1)).mean()
-        history.append(dict(epoch=epoch + 1, quantization_error=float(error),
-                            learning_rate=rate, radius=radius))
+        history.append(
+            dict(
+                epoch=epoch + 1, quantization_error=float(error), learning_rate=rate, radius=radius
+            )
+        )
     return SOMResult(weights=weights, history=pd.DataFrame(history))

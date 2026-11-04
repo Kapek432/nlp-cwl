@@ -7,15 +7,38 @@ from semantyka.features import build_features, extract_pairs, transform_counts
 
 def tokens():
     rows = []
+
     def add(doc, sent, specs):
         for i, (lemma, pos, dep, head) in enumerate(specs):
-            rows.append(dict(source="test", document_id=doc, sentence_id=sent,
-                             token_id=i, text=lemma, lemma=lemma, pos=pos,
-                             dep=dep, head_id=head, sentence_text="Bevo acqua e guardo il pesce."))
-    add("a", 0, [("bere", "VERB", "ROOT", 0), ("acqua", "NOUN", "obj", 0),
-                  ("guardare", "VERB", "conj", 0), ("pesce", "NOUN", "obj", 2),
-                  ("Roma", "PROPN", "obj", 0), ("esso", "PRON", "obj", 0),
-                  ("vino", "NOUN", "conj", 1), ("gatto", "NOUN", "nsubj", 0)])
+            rows.append(
+                dict(
+                    source="test",
+                    document_id=doc,
+                    sentence_id=sent,
+                    token_id=i,
+                    text=lemma,
+                    lemma=lemma,
+                    pos=pos,
+                    dep=dep,
+                    head_id=head,
+                    sentence_text="Bevo acqua e guardo il pesce.",
+                )
+            )
+
+    add(
+        "a",
+        0,
+        [
+            ("bere", "VERB", "ROOT", 0),
+            ("acqua", "NOUN", "obj", 0),
+            ("guardare", "VERB", "conj", 0),
+            ("pesce", "NOUN", "obj", 2),
+            ("Roma", "PROPN", "obj", 0),
+            ("esso", "PRON", "obj", 0),
+            ("vino", "NOUN", "conj", 1),
+            ("gatto", "NOUN", "nsubj", 0),
+        ],
+    )
     add("b", 0, [("essere", "AUX", "ROOT", 0), ("acqua", "NOUN", "obj", 0)])
     return pd.DataFrame(rows)
 
@@ -55,3 +78,56 @@ def test_transformation_preserves_relative_log_profile():
     np.testing.assert_allclose(x[0], expected / np.linalg.norm(expected))
     with pytest.raises(ValueError):
         transform_counts(np.array([[-1, 0]]), "count_l2")
+
+
+@pytest.mark.parametrize("bad_text,bad_lemma", [(".", "."), ("s.t", "s.t"), ("p.t", "p.t"), ("p.t", "tempo"), ("acqua", "."), ("23", "numero")])
+def test_nonlexical_tokens_cannot_enter_vocabulary_or_pairs(bad_text, bad_lemma):
+    table = tokens()
+    additions = []
+    for i in range(12):
+        row = table.iloc[1].to_dict()
+        row.update(token_id=20+i, text=bad_text, lemma=bad_lemma)
+        additions.append(row)
+    table = pd.concat([table, pd.DataFrame(additions)], ignore_index=True)
+    data = build_features(table, noun_count=4, verb_count=2)
+    assert data.nouns == ["acqua", "gatto", "pesce", "vino"]
+    assert list(zip(extract_pairs(table).verb, extract_pairs(table).noun)) == [("bere", "acqua"), ("guardare", "pesce")]
+    np.testing.assert_array_equal(data.counts, [[1, 0], [0, 0], [0, 1], [0, 0]])
+
+
+def test_dotted_verbs_are_not_valid_features():
+    table = tokens()
+    table.loc[(table.document_id == "a") & (table.token_id == 0), ["text", "lemma"]] = "p.t"
+    assert extract_pairs(table).verb.tolist() == ["guardare"]
+
+
+def test_valid_accented_words_months_and_compounds_are_retained():
+    table = tokens()
+    nouns = ["regia", "maggio", "ottobre", "settembre", "aprile", "novembre", "marzo", "tè", "caffè", "caffe\u0300", "capo-stazione", "n'drangheta"]
+    additions = []
+    for i, noun in enumerate(nouns):
+        row = table.iloc[1].to_dict()
+        row.update(token_id=20+i, text=noun, lemma=noun)
+        additions.append(row)
+    table = pd.concat([table, pd.DataFrame(additions)], ignore_index=True)
+    pairs = extract_pairs(table)
+    assert set(nouns).issubset(set(pairs.noun))
+
+
+def test_rejection_report_exposes_counts_without_modifying_annotations():
+    from semantyka.features import rejected_lexemes
+    table = tokens()
+    invalid = table.iloc[[1, 1]].copy()
+    invalid["text"] = "."
+    invalid["lemma"] = "."
+    invalid["token_id"] = [20, 21]
+    table = pd.concat([table, invalid], ignore_index=True)
+    report = rejected_lexemes(table)
+    assert report.loc[report.lemma == ".", "occurrences"].sum() == 2
+    assert (table.lemma == ".").sum() == 2
+
+
+def test_single_letter_italian_inflection_with_full_lemma_is_not_punctuation():
+    from semantyka.features import rejected_lexemes
+    table = pd.DataFrame([dict(text="è", lemma="essere", pos="VERB", dep="ROOT")])
+    assert rejected_lexemes(table).empty

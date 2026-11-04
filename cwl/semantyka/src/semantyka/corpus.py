@@ -12,8 +12,18 @@ import pandas as pd
 from .config import Config
 
 logger = logging.getLogger(__name__)
-COLUMNS = ["source", "document_id", "sentence_id", "token_id", "text", "lemma",
-           "pos", "dep", "head_id", "sentence_text"]
+COLUMNS = [
+    "source",
+    "document_id",
+    "sentence_id",
+    "token_id",
+    "text",
+    "lemma",
+    "pos",
+    "dep",
+    "head_id",
+    "sentence_text",
+]
 
 
 def corpus_manifest(raw_dir: Path) -> list[dict[str, Any]]:
@@ -29,20 +39,39 @@ def corpus_manifest(raw_dir: Path) -> list[dict[str, Any]]:
         text = content.decode("utf-8")
         if not text.strip():
             continue
-        manifest.append(dict(document_id=relative.as_posix(), source=relative.parts[0],
-                             sha256=hashlib.sha256(content).hexdigest(),
-                             bytes=len(content), characters=len(text), words=len(text.split())))
+        manifest.append(
+            dict(
+                document_id=relative.as_posix(),
+                source=relative.parts[0],
+                sha256=hashlib.sha256(content).hexdigest(),
+                bytes=len(content),
+                characters=len(text),
+                words=len(text.split()),
+            )
+        )
     if not manifest:
         raise ValueError("Pusty korpus: brak niepustych plików tekstowych")
     return manifest
 
 
-def cache_key(manifest: list[dict[str, Any]], model_name: str, model_version: str,
-              rules: str, spacy_version: str, chunk_chars: int) -> str:
+def cache_key(
+    manifest: list[dict[str, Any]],
+    model_name: str,
+    model_version: str,
+    rules: str,
+    spacy_version: str,
+    chunk_chars: int,
+) -> str:
     """Wyznacza klucz zależny od danych i wszystkich ustawień anotacji."""
-    payload = dict(manifest=manifest, model=model_name, model_version=model_version,
-                   rules=rules, spacy_version=spacy_version, chunk_chars=chunk_chars,
-                   schema="sentence-local-v1")
+    payload = dict(
+        manifest=manifest,
+        model=model_name,
+        model_version=model_version,
+        rules=rules,
+        spacy_version=spacy_version,
+        chunk_chars=chunk_chars,
+        schema="sentence-local-v1",
+    )
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()
 
 
@@ -79,8 +108,7 @@ def sentence_chunks(text: str, target_chars: int) -> Iterator[str]:
         yield "".join(parts)
 
 
-def _annotate_file(path: Path, entry: dict[str, Any], nlp: Any,
-                   chunk_chars: int) -> pd.DataFrame:
+def _annotate_file(path: Path, entry: dict[str, Any], nlp: Any, chunk_chars: int) -> pd.DataFrame:
     text = path.read_text(encoding="utf-8")
     chunks = list(sentence_chunks(text, chunk_chars))
     nlp.max_length = max(nlp.max_length, max(map(len, chunks), default=0) + 1)
@@ -90,9 +118,20 @@ def _annotate_file(path: Path, entry: dict[str, Any], nlp: Any,
             raise ValueError("Model nie dostarcza wymaganych anotacji")
         for sentence in doc.sents:
             for token in sentence:
-                rows.append((entry["source"], entry["document_id"], sentence_id,
-                             token.i - sentence.start, token.text, token.lemma_, token.pos_,
-                             token.dep_, token.head.i - sentence.start, sentence.text))
+                rows.append(
+                    (
+                        entry["source"],
+                        entry["document_id"],
+                        sentence_id,
+                        token.i - sentence.start,
+                        token.text,
+                        token.lemma_,
+                        token.pos_,
+                        token.dep_,
+                        token.head.i - sentence.start,
+                        sentence.text,
+                    )
+                )
             sentence_id += 1
     return normalize_tokens(pd.DataFrame(rows, columns=COLUMNS))
 
@@ -135,7 +174,9 @@ def parse_corpus(config: Config, document_ids: set[str] | None = None) -> pd.Dat
             if nlp is None:
                 nlp = spacy.load(model_name, disable=["ner"])
             logger.info("Analiza: %s", entry["document_id"])
-            frame = _annotate_file(config.path("raw_dir") / entry["document_id"], entry, nlp, chunk_chars)
+            frame = _annotate_file(
+                config.path("raw_dir") / entry["document_id"], entry, nlp, chunk_chars
+            )
             temporary = path.with_suffix(".tmp.parquet")
             frame.to_parquet(temporary, index=False)
             temporary.replace(path)
@@ -144,10 +185,18 @@ def parse_corpus(config: Config, document_ids: set[str] | None = None) -> pd.Dat
     package = importlib.metadata.distribution(model_name)
     model_meta_path = next(p for p in package.files if str(p) == f"{model_name}/meta.json")
     model_meta = json.loads(package.locate_file(model_meta_path).read_text())
-    table.attrs = dict(manifest=manifest, cache_hits=hits,
-                       cache_key=cache_key(manifest, model_name, model_version, rules,
-                                           spacy.__version__, chunk_chars),
-                       model=dict(name=model_name, version=model_version, spacy=spacy.__version__,
-                                  license=model_meta.get("license"),
-                                  sources=model_meta.get("sources", [])))
+    table.attrs = dict(
+        manifest=manifest,
+        cache_hits=hits,
+        cache_key=cache_key(
+            manifest, model_name, model_version, rules, spacy.__version__, chunk_chars
+        ),
+        model=dict(
+            name=model_name,
+            version=model_version,
+            spacy=spacy.__version__,
+            license=model_meta.get("license"),
+            sources=model_meta.get("sources", []),
+        ),
+    )
     return table

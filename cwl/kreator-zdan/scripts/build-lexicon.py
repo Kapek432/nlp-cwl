@@ -2,6 +2,7 @@
 Usage: python3 scripts/build-lexicon.py /path/to/unimorph/ita
 The downloaded source is not part of the application runtime.
 """
+
 import csv
 import hashlib
 import json
@@ -10,8 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'src/data'
-NOUNS = '''ragazza|ragazze|f|dziewczynka
+DATA = ROOT / "src/data"
+NOUNS = """ragazza|ragazze|f|dziewczynka
 ragazzo|ragazzi|m|chłopiec
 bambino|bambini|m|dziecko, chłopiec
 bambina|bambine|f|dziewczynka, dziecko
@@ -120,9 +121,9 @@ cappello|cappelli|m|kapelusz
 valigia|valigie|f|walizka
 specchio|specchi|m|lustro
 spettacolo|spettacoli|m|przedstawienie
-sogno|sogni|m|sen'''
+sogno|sogni|m|sen"""
 # Four forms are explicit in the emitted JSON. Exceptional plurals are authored here.
-ADJECTIVES = '''piccolo|mały
+ADJECTIVES = """piccolo|mały
 grande|duży
 alto|wysoki
 basso|niski
@@ -231,8 +232,8 @@ musicale|muzyczny
 naturale|naturalny
 artificiale|sztuczny
 locale|lokalny
-internazionale|międzynarodowy'''
-VERBS = '''mangiare|jeść|svo,sv
+internazionale|międzynarodowy"""
+VERBS = """mangiare|jeść|svo,sv
 bere|pić|svo,sv
 leggere|czytać|svo,sv
 scrivere|pisać|svo,sv
@@ -341,83 +342,213 @@ rispettare|szanować|svo
 proteggere|chronić|svo
 abbracciare|obejmować|svo
 baciare|całować|svo
-sognare|śnić|sv'''
+sognare|śnić|sv"""
 
 
 def save(name, values):
-    (DATA / f'{name}.json').write_text(json.dumps(values, ensure_ascii=False, indent=2) + '\n')
+    (DATA / f"{name}.json").write_text(
+        json.dumps(values, ensure_ascii=False, indent=2) + "\n"
+    )
 
 
 def main():
-    nouns=[]
+    nouns = []
     for line in NOUNS.splitlines():
-        lemma, plural, gender, translation=line.split('|')
-        onset='vowel' if lemma[0] in 'aeiou' else 'special' if re.match(r'(s[^aeiou]|z|gn|ps|pn|x|y)',lemma) else 'normal'
-        nouns.append(dict(id=lemma,lemma=lemma,translation=translation,gender=gender,forms=dict(sg=lemma,pl=plural),onset=onset,source=f'https://www.treccani.it/vocabolario/{lemma}/'))
+        lemma, plural, gender, translation = line.split("|")
+        onset = (
+            "vowel"
+            if lemma[0] in "aeiou"
+            else "special"
+            if re.match(r"(s[^aeiou]|z|gn|ps|pn|x|y)", lemma)
+            else "normal"
+        )
+        nouns.append(
+            dict(
+                id=lemma,
+                lemma=lemma,
+                translation=translation,
+                gender=gender,
+                forms=dict(sg=lemma, pl=plural),
+                onset=onset,
+                source=f"https://www.treccani.it/vocabolario/{lemma}/",
+            )
+        )
     # uovo changes gender in the plural; make the exception explicit in the data.
-    next(n for n in nouns if n['id']=='uovo')['pluralGender']='f'
-    adjectives=[]
-    exceptions={'lungo':['lungo','lunga','lunghi','lunghe'],'bianco':['bianco','bianca','bianchi','bianche'],'ricco':['ricco','ricca','ricchi','ricche'],'simpatico':['simpatico','simpatica','simpatici','simpatiche'],'antipatico':['antipatico','antipatica','antipatici','antipatiche'],'economico':['economico','economica','economici','economiche'],'fresco':['fresco','fresca','freschi','fresche'],'secco':['secco','secca','secchi','secche'],'largo':['largo','larga','larghi','larghe'],'antico':['antico','antica','antichi','antiche'],'polacco':['polacco','polacca','polacchi','polacche'],'tedesco':['tedesco','tedesca','tedeschi','tedesche']}
+    next(n for n in nouns if n["id"] == "uovo")["pluralGender"] = "f"
+    adjectives = []
+    exceptions = {
+        "lungo": ["lungo", "lunga", "lunghi", "lunghe"],
+        "bianco": ["bianco", "bianca", "bianchi", "bianche"],
+        "ricco": ["ricco", "ricca", "ricchi", "ricche"],
+        "simpatico": ["simpatico", "simpatica", "simpatici", "simpatiche"],
+        "antipatico": ["antipatico", "antipatica", "antipatici", "antipatiche"],
+        "economico": ["economico", "economica", "economici", "economiche"],
+        "fresco": ["fresco", "fresca", "freschi", "fresche"],
+        "secco": ["secco", "secca", "secchi", "secche"],
+        "largo": ["largo", "larga", "larghi", "larghe"],
+        "antico": ["antico", "antica", "antichi", "antiche"],
+        "polacco": ["polacco", "polacca", "polacchi", "polacche"],
+        "tedesco": ["tedesco", "tedesca", "tedeschi", "tedesche"],
+    }
     for line in ADJECTIVES.splitlines():
-        lemma, translation=line.split('|')
-        forms=exceptions.get(lemma, [lemma,lemma[:-1]+'a',lemma[:-1] if lemma.endswith('io') else lemma[:-1]+'i',lemma[:-1]+'e'] if lemma.endswith('o') else [lemma,lemma,lemma[:-1]+'i',lemma[:-1]+'i'])
-        adjectives.append(dict(id=lemma,lemma=lemma,translation=translation,forms=dict(zip(['m_sg','f_sg','m_pl','f_pl'],forms)),position='after',source=f'https://www.treccani.it/vocabolario/{lemma}/'))
-    wanted={l.split('|')[0] for l in VERBS.splitlines()}
-    tables={}
-    source=Path(sys.argv[1])
-    for row in csv.reader(source.open(),delimiter='\t'):
-        if len(row)!=3:continue
-        lemma,form,tags=row
-        reflexive = lemma.endswith('si') and lemma[:-2]+'e' in wanted
+        lemma, translation = line.split("|")
+        forms = exceptions.get(
+            lemma,
+            [
+                lemma,
+                lemma[:-1] + "a",
+                lemma[:-1] if lemma.endswith("io") else lemma[:-1] + "i",
+                lemma[:-1] + "e",
+            ]
+            if lemma.endswith("o")
+            else [lemma, lemma, lemma[:-1] + "i", lemma[:-1] + "i"],
+        )
+        adjectives.append(
+            dict(
+                id=lemma,
+                lemma=lemma,
+                translation=translation,
+                forms=dict(zip(["m_sg", "f_sg", "m_pl", "f_pl"], forms)),
+                position="after",
+                source=f"https://www.treccani.it/vocabolario/{lemma}/",
+            )
+        )
+    wanted = {l.split("|")[0] for l in VERBS.splitlines()}
+    tables = {}
+    source = Path(sys.argv[1])
+    for row in csv.reader(source.open(), delimiter="\t"):
+        if len(row) != 3:
+            continue
+        lemma, form, tags = row
+        reflexive = lemma.endswith("si") and lemma[:-2] + "e" in wanted
         if reflexive:
-            lemma=lemma[:-2]+'e'
-            if form.split(' ')[0] not in ['mi','ti','si','ci','vi']:continue
-            form=form.split(' ',1)[1]
-        if lemma not in wanted:continue
-        for tense,pattern in [('presente','V;IND;PRS;'),('imperfetto','V;IND;PST;'),('futuro','V;IND;FUT;')]:
-            if not tags.startswith(pattern):continue
-            if tense=='imperfetto' and 'IPFV' not in tags:continue
-            fields=tags.split(';')
-            if fields[3] not in ['1','2','3'] or fields[4] not in ['SG','PL']:continue
-            key=(lemma,tense,int(fields[3])-1+(3 if fields[4]=='PL' else 0))
-            tables.setdefault(key,[]).append(form)
-    verbs=[]
-    missing=[]
+            lemma = lemma[:-2] + "e"
+            if form.split(" ")[0] not in ["mi", "ti", "si", "ci", "vi"]:
+                continue
+            form = form.split(" ", 1)[1]
+        if lemma not in wanted:
+            continue
+        for tense, pattern in [
+            ("presente", "V;IND;PRS;"),
+            ("imperfetto", "V;IND;PST;"),
+            ("futuro", "V;IND;FUT;"),
+        ]:
+            if not tags.startswith(pattern):
+                continue
+            if tense == "imperfetto" and "IPFV" not in tags:
+                continue
+            fields = tags.split(";")
+            if fields[3] not in ["1", "2", "3"] or fields[4] not in ["SG", "PL"]:
+                continue
+            key = (lemma, tense, int(fields[3]) - 1 + (3 if fields[4] == "PL" else 0))
+            tables.setdefault(key, []).append(form)
+    verbs = []
+    missing = []
+
     # Independent, authored paradigm expansions for entries absent from UniMorph.
     # Runtime always consumes explicit JSON forms, never these expansion rules.
     def authored(lemma, tense):
-        if lemma=='avere':
-            return {'presente':'ho hai ha abbiamo avete hanno','imperfetto':'avevo avevi aveva avevamo avevate avevano','futuro':'avrò avrai avrà avremo avrete avranno'}[tense].split()
-        if lemma=='uscire' and tense=='presente':return 'esco esci esce usciamo uscite escono'.split()
-        if lemma=='tradurre':
-            return {'presente':'traduco traduci traduce traduciamo traducete traducono','imperfetto':'traducevo traducevi traduceva traducevamo traducevate traducevano','futuro':'tradurrò tradurrai tradurrà tradurremo tradurrete tradurranno'}[tense].split()
-        root=lemma[:-3]
-        vowel=lemma[-3]
-        if tense=='imperfetto':return [root+vowel+e for e in ['vo','vi','va','vamo','vate','vano']]
-        if tense=='futuro':
-            stem=root+('e' if vowel=='a' else vowel)+'r'
-            if lemma.endswith(('ciare','giare')):stem=root[:-1]+'er'
-            if lemma.endswith(('care','gare')):stem=root+'her'
-            return [stem+e for e in ['ò','ai','à','emo','ete','anno']]
-        if lemma=='finire':return 'finisco finisci finisce finiamo finite finiscono'.split()
-        endings={'a':['o','i','a','iamo','ate','ano'],'e':['o','i','e','iamo','ete','ono'],'i':['o','i','e','iamo','ite','ono']}[vowel]
-        return [(root[:-1] if root.endswith('i') and e.startswith('i') else root)+e for e in endings]
+        if lemma == "avere":
+            return {
+                "presente": "ho hai ha abbiamo avete hanno",
+                "imperfetto": "avevo avevi aveva avevamo avevate avevano",
+                "futuro": "avrò avrai avrà avremo avrete avranno",
+            }[tense].split()
+        if lemma == "uscire" and tense == "presente":
+            return "esco esci esce usciamo uscite escono".split()
+        if lemma == "tradurre":
+            return {
+                "presente": "traduco traduci traduce traduciamo traducete traducono",
+                "imperfetto": "traducevo traducevi traduceva traducevamo traducevate traducevano",
+                "futuro": "tradurrò tradurrai tradurrà tradurremo tradurrete tradurranno",
+            }[tense].split()
+        root = lemma[:-3]
+        vowel = lemma[-3]
+        if tense == "imperfetto":
+            return [
+                root + vowel + e for e in ["vo", "vi", "va", "vamo", "vate", "vano"]
+            ]
+        if tense == "futuro":
+            stem = root + ("e" if vowel == "a" else vowel) + "r"
+            if lemma.endswith(("ciare", "giare")):
+                stem = root[:-1] + "er"
+            if lemma.endswith(("care", "gare")):
+                stem = root + "her"
+            return [stem + e for e in ["ò", "ai", "à", "emo", "ete", "anno"]]
+        if lemma == "finire":
+            return "finisco finisci finisce finiamo finite finiscono".split()
+        endings = {
+            "a": ["o", "i", "a", "iamo", "ate", "ano"],
+            "e": ["o", "i", "e", "iamo", "ete", "ono"],
+            "i": ["o", "i", "e", "iamo", "ite", "ono"],
+        }[vowel]
+        return [
+            (root[:-1] if root.endswith("i") and e.startswith("i") else root) + e
+            for e in endings
+        ]
 
     for line in VERBS.splitlines():
-        lemma,translation,constructions=line.split('|')
-        forms={}
-        for tense in ['presente','imperfetto','futuro']:
-            fs=[]
+        lemma, translation, constructions = line.split("|")
+        forms = {}
+        for tense in ["presente", "imperfetto", "futuro"]:
+            fs = []
             for i in range(6):
-                candidates=tables.get((lemma,tense,i),[])
-                if not candidates:fs.append(authored(lemma,tense)[i])
-                else:fs.append(candidates[0])
-            forms[tense]=fs
-        if lemma=='mangiare':forms['futuro']=['mangerò','mangerai','mangerà','mangeremo','mangerete','mangeranno']
-        verbs.append(dict(id=lemma,lemma=lemma,translation=translation,constructions=constructions.split(','),forms=forms,source=('https://github.com/unimorph/ita' if (lemma,'presente',0) in tables else 'https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf'),usageSource=f'https://www.treccani.it/vocabolario/{lemma}/'))
-    if missing:raise ValueError(missing)
-    save('nouns',nouns);save('adjectives',adjectives);save('verbs',verbs)
-    save('provenance',dict(verbSource='https://github.com/unimorph/ita/blob/master/ita',verbLicense='CC BY-SA 3.0',verbSourceSha256=hashlib.sha256(source.read_bytes()).hexdigest(),modifications='Selected indicative forms from direct or pronominal paradigms (clitics removed in simple tenses); supplied absent paradigms from authored rule expansions; added Polish translations and supported construction labels.',nounAdjectiveMethod='Authored lists and explicit inflections; rule-based review with Treccani. Per-entry links are lookup references, not a claim of independent dictionary certification.',counts=dict(nouns=len(nouns),adjectives=len(adjectives),verbs=len(verbs))))
-    print('Wrote',len(nouns),'nouns,',len(adjectives),'adjectives,',len(verbs),'verbs')
+                candidates = tables.get((lemma, tense, i), [])
+                if not candidates:
+                    fs.append(authored(lemma, tense)[i])
+                else:
+                    fs.append(candidates[0])
+            forms[tense] = fs
+        if lemma == "mangiare":
+            forms["futuro"] = [
+                "mangerò",
+                "mangerai",
+                "mangerà",
+                "mangeremo",
+                "mangerete",
+                "mangeranno",
+            ]
+        verbs.append(
+            dict(
+                id=lemma,
+                lemma=lemma,
+                translation=translation,
+                constructions=constructions.split(","),
+                forms=forms,
+                source=(
+                    "https://github.com/unimorph/ita"
+                    if (lemma, "presente", 0) in tables
+                    else "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf"
+                ),
+                usageSource=f"https://www.treccani.it/vocabolario/{lemma}/",
+            )
+        )
+    if missing:
+        raise ValueError(missing)
+    save("nouns", nouns)
+    save("adjectives", adjectives)
+    save("verbs", verbs)
+    save(
+        "provenance",
+        dict(
+            verbSource="https://github.com/unimorph/ita/blob/master/ita",
+            verbLicense="CC BY-SA 3.0",
+            verbSourceSha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+            modifications="Selected indicative forms from direct or pronominal paradigms (clitics removed in simple tenses); supplied absent paradigms from authored rule expansions; added Polish translations and supported construction labels.",
+            nounAdjectiveMethod="Authored lists and explicit inflections; rule-based review with Treccani. Per-entry links are lookup references, not a claim of independent dictionary certification.",
+            counts=dict(nouns=len(nouns), adjectives=len(adjectives), verbs=len(verbs)),
+        ),
+    )
+    print(
+        "Wrote",
+        len(nouns),
+        "nouns,",
+        len(adjectives),
+        "adjectives,",
+        len(verbs),
+        "verbs",
+    )
 
-if __name__=='__main__':main()
+
+if __name__ == "__main__":
+    main()

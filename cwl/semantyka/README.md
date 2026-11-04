@@ -10,8 +10,13 @@ Z katalogu `cwl/semantyka/` wykonaj:
 
 ```bash
 uv sync --python 3.12 --locked
+uv run python -m ipykernel install --user --name cwl-semantyka --display-name "CWL - semantyka (Python 3.12)"
 uv run jupyter notebook analiza_semantyczna.ipynb
 ```
+
+W edytorze notebooków wybierz kernel **CWL - semantyka (Python 3.12)**. Jeżeli edytor pokazuje listę interpreterów zamiast nazw kerneli, wybierz `cwl/semantyka/.venv/bin/python`. Po zmianie kernela uruchom komórki od początku. Rejestrację kernela wykonuje się raz na danym komputerze; po przeniesieniu repozytorium należy ją powtórzyć.
+
+Główne `.venv` repozytorium korzysta z Pythona 3.14 i nie zawiera pakietu `semantyka`. Wybranie go powoduje `ModuleNotFoundError: No module named 'semantyka'`. Ta analiza używa osobnego środowiska Python 3.12, utworzonego przez powyższe `uv sync`. Samo otwarcie pliku notebooka nie przełącza już uruchomionego kernela.
 
 Oficjalny model włoski `it_core_news_lg` jest jawną zależnością projektu, pobieraną przez `uv sync`. Nie jest pobierany podczas importowania modułów. Jego licencję i pochodzenie opisuje sekcja źródeł w notebooku.
 
@@ -31,20 +36,16 @@ Parametry znajdują się w `config.yaml`. Ścieżki są rozwiązywane względem 
 
 Rzeczowniki z zerowymi wektorami są wykazane osobno i nie uczestniczą w uczeniu. Zero oznacza brak obserwacji, nie zakaz językowy. Rozpoznajemy wyłącznie bezpośrednie relacje `obj`, bez propagowania dopełnień przez koordynację, rekonstrukcji elips i strony biernej. Grupy wymagają interpretacji; sam niski błąd mapy nie dowodzi poprawności semantycznej.
 
+## Filtr słownictwa
+
+Przed rankingiem i liczeniem par sprawdzamy zarówno formę tokenu, jak i lemat. Lemat musi zawierać co najmniej dwie litery alfabetu łacińskiego; zachowujemy akcenty, apostrofy i łączniki. Forma odmieniona może być jednoliterowa, np. `è` dla `essere`. Interpunkcja, liczby, skróty z kropkami oraz zależności `punct` są odrzucane także przy błędnym oznaczeniu `NOUN` lub `VERB`. Raport `outputs/rejected_lexemes.csv` pokazuje wykluczone kandydatury i ich częstości.
+
+Poprawne rzeczowniki `regia` oraz nazwy miesięcy pozostają w słowniku. Filtr nie korzysta z ręcznej listy niechcianych słów i nie rozstrzyga wszystkich błędów językowych parsera. Wyniki poniżej przeliczono po dodaniu filtra; wcześniejsze statystyki i mapa nie opisują już aktualnej wersji analizy.
+
 ## Wynik zapisanego eksperymentu
 
-Analizę wykonano 2026-11-04 na 11 dokumentach, obejmujących 617 721 słów według białych znaków i 793 849 tokenów parsera. Macierz 1000 × 100 zawiera 5304 obserwacje par. Uczono 860 niezerowych profili; 140 rzeczowników pozostało bez przypisania, a 493 miały tylko 1-4 obserwacje.
+Analizę wykonano 2026-11-04 na 11 dokumentach, obejmujących 617 721 słów według białych znaków i 793 849 tokenów parsera. Macierz 1000 × 100 zawiera 5297 obserwacji par. Uczono 864 niezerowe profile; 136 rzeczowników pozostało bez przypisania, a 498 miało tylko 1-4 obserwacje.
 
-Wykonano 12 prób. Reguła ustalona przed eksperymentem wybrała `log_l2-10x10-seed11`: 96 zajętych neuronów, błąd kwantyzacji 0.7351, błąd topograficzny 0.0663 i średnia stabilność sąsiedztw dla tej siatki 0.4285. Nie są to miary trafności klasyfikacji semantycznej. W notebooku omówiono trzy obszary mapy, dominację czasowników ogólnych, błędy parsera i brak podstaw do odtworzenia przykładowej grupy napojów.
+Wykonano 12 prób. Reguła ustalona przed eksperymentem wybrała `log_l2-10x10-seed23`: 93 zajęte neurony, błąd kwantyzacji 0.7395, błąd topograficzny 0.0463 i średnia stabilność sąsiedztw dla tej siatki 0.4158. Nie są to miary trafności klasyfikacji semantycznej. W notebooku omówiono trzy obszary mapy, dominację czasowników ogólnych, błędy parsera i brak podstaw do odtworzenia przykładowej grupy napojów.
 
 Notebook wykonano w całości, a wykresy sprawdzono wizualnie. Testy logiki są niezależne od dużego modelu i obejmują relacje składniowe, normalizację, cache, aktualizację SOM, remisy i metryki. Statyczna interpretacja w notebooku opisuje ten zapisany eksperyment; po zmianie danych lub parametrów należy ją opracować ponownie na podstawie nowych wyników.
-
-Zastosowano osobne środowisko Python 3.12 i lokalną gałąź `codex/semantyka`. Duży model jest zablokowaną zależnością zamiast osobnego, nieutrwalonego kroku instalacji. Moduł `experiments.py` skupia wykonywanie prób i regułę wyboru wyniku; wcześniejsze etapy projektu pozostają niezależne.
-
-## Uwagi końcowego przeglądu
-
-Niezależny przegląd nie wykazał błędów blokujących i potwierdził zgodność macierzy, przypisań, metryk oraz opisów obszarów z zapisanymi artefaktami. Poprawiono wyświetlanie pełnych zdań w tabelach notebooka.
-
-Pozostała drobna luka testowa: ręcznie wyliczony przykład sprawdza pojedynczą aktualizację `update_weights`, natomiast pętla `fit_som` jest sprawdzana przez odtwarzalność i weryfikację wyników. Dodatkowy test oczekiwanych końcowych wag całej pętli byłby uzupełnieniem zabezpieczeń przed przyszłą regresją. Nie stwierdzono błędu matematycznego w obecnym uczeniu.
-
-Pełna trafność lingwistyczna parsera i zgodność interpretacji „neurony liniowe” z intencją prowadzącego pozostają poza zakresem technicznego przeglądu. Notebook opisuje obie niepewności.
