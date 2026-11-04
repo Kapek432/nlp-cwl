@@ -1,0 +1,13 @@
+mode,rows,cols,run_a,run_b,jaccard
+count_l2,8,8,count_l2-8x8-seed11,count_l2-8x8-seed23,0.45141909659668517
+count_l2,8,8,count_l2-8x8-seed11,count_l2-8x8-seed47,0.46319131321926293
+count_l2,8,8,count_l2-8x8-seed23,count_l2-8x8-seed47,0.4832363219123625
+count_l2,10,10,count_l2-10x10-seed11,count_l2-10x10-seed23,0.42091580295699665
+count_l2,10,10,count_l2-10x10-seed11,count_l2-10x10-seed47,0.46978585605714085
+count_l2,10,10,count_l2-10x10-seed23,count_l2-10x10-seed47,0.4021631920050608
+log_l2,8,8,log_l2-8x8-seed11,log_l2-8x8-seed23,0.44627519711906544
+log_l2,8,8,log_l2-8x8-seed11,log_l2-8x8-seed47,0.41818950860434784
+log_l2,8,8,log_l2-8x8-seed23,log_l2-8x8-seed47,0.45475115647866765
+log_l2,10,10,log_l2-10x10-seed11,log_l2-10x10-seed23,0.4384969248579714
+log_l2,10,10,log_l2-10x10-seed11,log_l2-10x10-seed47,0.4180881722591389
+log_l2,10,10,log_l2-10x10-seed23,log_l2-10x10-seed47,0.3908211961725034

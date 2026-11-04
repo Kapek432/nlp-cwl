@@ -1,0 +1,5 @@
+,H [bit/symbol],Huffman L [bit/symbol],L - H,efficiency H/L %,fixed-length [bit],saving vs fixed %
+literature,4.025,4.075,0.05,98.8,6,32.1
+wikinews,4.045,4.083,0.038,99.1,6,32.0
+wikipedia,4.061,4.097,0.037,99.1,6,31.7
+ALL,4.048,4.091,0.044,98.9,6,31.8

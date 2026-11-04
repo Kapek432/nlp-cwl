@@ -1,0 +1,101 @@
+[
+  {
+    "label": "Zbliżone profile z obserwacjami",
+    "row": 0,
+    "col": 9,
+    "nouns": [
+      "secolo",
+      "notte",
+      "seguito",
+      "corso",
+      "ritorno",
+      "festa",
+      "viaggio",
+      "segretario",
+      "giro",
+      "caccia",
+      "riferimento",
+      "commissione",
+      "regina",
+      "guardia",
+      "francese",
+      "scelta",
+      "fiamma",
+      "ragazza",
+      "carico",
+      "partenza",
+      "doppietta",
+      "andata",
+      "terrore",
+      "comandamento",
+      "geografia",
+      "eccezione",
+      "responsabile",
+      "lettura",
+      "assemblea",
+      "cenno",
+      "salto"
+    ],
+    "verbs": [
+      "fare",
+      "rappresentare",
+      "effettuare",
+      "portare",
+      "tenere"
+    ]
+  },
+  {
+    "label": "Profile zróżnicowane",
+    "row": 7,
+    "col": 6,
+    "nouns": [
+      "stagione",
+      "utente",
+      "cucina",
+      "cetaceo",
+      "fuga",
+      "scheda",
+      "favore",
+      "lunedì",
+      "patria",
+      "abitazione",
+      "tono",
+      "media",
+      "medicina"
+    ],
+    "verbs": [
+      "ottenere",
+      "guardare",
+      "giocare",
+      "alzare",
+      "riconoscere"
+    ]
+  },
+  {
+    "label": "Obszar słabo poparty danymi",
+    "row": 8,
+    "col": 7,
+    "nouns": [
+      "ministro",
+      "cavallo",
+      "epoca",
+      "nota",
+      "istruzione",
+      "categoria",
+      "rosa",
+      "argomento",
+      "cibo",
+      "dottrina",
+      "spada",
+      "sciopero",
+      "cannone"
+    ],
+    "verbs": [
+      "ricevere",
+      "comprendere",
+      "toccare",
+      "sentire",
+      "chiedere"
+    ]
+  }
+]

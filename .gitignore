@@ -13,3 +13,9 @@ cwl/korpus_wloski/figures/
 cwl/semantyka/cache/
 cwl/semantyka/outputs/
 cwl/semantyka/.ipynb_checkpoints/
+# Report compilation and rendered previews
+report/build/
+
+# Local assistant working files
+.superpowers/
+docs/superpowers/

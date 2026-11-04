@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+\hypersetup{pdftitle={Analiza języka włoskiego na poziomie statystycznym, składniowym i semantycznym},pdfauthor={Kacper Lipiec i Bartosz Lech}}
+\title{Analiza języka włoskiego\\na poziomie statystycznym, składniowym i semantycznym}
+\author{Kacper Lipiec \and Bartosz Lech}
+\date{\small Przetwarzanie języka naturalnego\\w systemach sztucznej inteligencji}
+\begin{document}
+\maketitle
+\begin{abstract}
+Projekt obejmuje trzy etapy analizy języka włoskiego: \textbf{analizę statystyczną}, \textbf{analizę składniową} i \textbf{analizę semantyczną}.
+
+\textbf{Etap 1 - analiza statystyczna.} Zebrano korpus literatury, wiadomości i tekstów encyklopedycznych, a następnie przeanalizowano jego rozkłady częstości, entropię, pokrycie słownictwa, sąsiedztwa wyrazów oraz kodowanie Huffmana. Po czyszczeniu wariant z rozdzielaniem apostrofów zawiera 610\,816 tokenów i 59\,837 typów.
+
+\textbf{Etap 2 - analiza składniowa.} Zbudowano edukacyjny kreator zdań Frase, wykorzystujący po 110 haseł rzeczownikowych, czasownikowych i przymiotnikowych. Aplikacja ilustruje dobór form gramatycznych oraz budowę zdań prostych i wybranych zdań złożonych.
+
+\textbf{Etap 3 - analiza semantyczna.} Opracowano macierz kolokacji 1000 rzeczowników i 100 czasowników oraz własną implementację mapy Kohonena. Po filtracji leksykalnej uzyskano 5297 obserwacji par, a do uczenia dopuszczono 864 niezerowe profile. Porównano 12 uruchomień, analizując geometrię mapy i stabilność sąsiedztw.
+
+Wyniki potwierdzają silną nierównomierność częstości oraz zależność rezultatów od przygotowania danych. Mapa porządkuje profile czasownikowe, ale niewielkie pokrycie i błędy anotacji ograniczają interpretację jej obszarów jako kategorii znaczeniowych.
+\end{abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\input{sections/01_wstep}
+\clearpage
+\input{sections/02_korpus}
+\clearpage
+\input{sections/03_statystyka}
+\clearpage
+\input{sections/04_skladnia}
+\clearpage
+\input{sections/05_semantyka}
+\clearpage
+\input{sections/06_wnioski}
+\clearpage
+\bibliographystyle{plain}
+\bibliography{bibliografia}
+\clearpage
+\appendix
+\input{sections/07_dodatki}
+\end{document}

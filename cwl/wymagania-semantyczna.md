@@ -1,0 +1,5 @@
+- klastrowanie rzeczowniki powiazane znaczeniow: kawa, herbata, wino, woda
+- w tym celu uzyjemy sztucznych sieci neuronowych typu Kohonena - tylko neurony liniowe
+- chcemy zeby ta siec dokonala klayfikacji rzeczownikow danego jeztyka
+- czasowniki przechodnie - wybrac 100 najbardziej popularnych co najmniej, wziac korpus tektow i po kolei 1000 najbardziej popularnych rzeczownikow i rzeczowniki chcemy zapisac jako liczby, badamy kolokacja, np mam rybe, szukamy kolejnej np jesc rybe, kolejne pic rybe, i w ten sppsoob mozemy zakodowac w postaci liczb
+- znaczenie rzeczowniak jako punkt w 100 tych czasownikach przechodnich

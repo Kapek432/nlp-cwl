@@ -1,0 +1,19 @@
+\section{Dyskusja i wnioski zbiorcze}
+\subsection{Co pokazują trzy poziomy analizy}
+Analiza statystyczna ujawniła silnie nierównomierny rozkład częstości. Niewielka część słownika pokrywa połowę tokenów, natomiast osiągnięcie 90\% wymaga już 15\,999 typów. Wysoki udział hapaksów i dalszy wzrost słownika wskazują, że kolejne teksty nadal wnoszą rzadkie zapisy. Prawa Zipfa i Heapsa są użytecznymi przybliżeniami wybranych zakresów, ale parametry zależą od źródeł i tokenizacji.
+
+Podobieństwo rozkładów liter między źródłami współistnieje z wyraźnymi różnicami słownictwa. Rozkład znaków opisuje strukturę zapisu, podczas gdy słowa niosą silny ślad tematu i redakcji. W korpusie widoczne są zarówno dawna ortografia literatury, jak i terminologia sportowa, filmograficzna czy encyklopedyczna.
+
+Kreator zdań pokazał, że dla określonego zakresu można jawnie reprezentować zależności między wyborem podmiotu, konstrukcją, czasem, rodzajem i liczbą. Wynik jest przejrzysty, a objaśnienia pozwalają wiązać zmiany form z konkretną decyzją użytkownika.
+
+W semantyce udało się zbudować 100-wymiarowe profile i porównać mapy SOM, lecz wyniki pokazują ograniczenia reprezentacji opartej na niewielkiej liczbie dopełnień. Wspólny czasownik ogólny łączy różne kategorie, a liczne profile z pojedynczymi obserwacjami nie pozwalają wyciągać mocnych wniosków.
+
+\subsection{Najważniejsze zależności metodologiczne}
+Wspólną lekcją jest konieczność zdefiniowania jednostki analizy. W statystyce jednostką jest token, w słowniku aplikacji hasło z zestawem form, a w analizie semantycznej lemat rzeczownika i jego profil czasownikowy.
+
+Przygotowanie danych ma konsekwencje ilościowe i interpretacyjne. Tryb apostrofów zmienia wielkość słownika. Usunięcie granic zdań utrudnia interpretację prostych sąsiedztw. Zachowanie interpunkcji pomaga parserowi, a filtr leksykalny usuwa artefakty z rankingu słownictwa.
+
+Do oceny poszczególnych etapów zastosowano różne metody: dopasowanie rozkładów w statystyce, testy reguł i interfejsu w kreatorze oraz błędy mapy i stabilność sąsiedztw w semantyce.
+
+\subsection{Możliwe rozszerzenia}
+Dalsze prace mogłyby objąć kontrolę jakości anotacji na ręcznie opisanej próbie, zwiększenie liczby wiarygodnych kolokacji i analizę stabilności dla lepiej reprezentowanych rzeczowników. W aplikacji możliwe byłoby rozszerzenie reguł oraz ocena użytkowa z osobami uczącymi się włoskiego.

@@ -1,0 +1,25 @@
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf]
+\setmonofont{lmmono10-regular.otf}
+\usepackage[polish]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,longtable,array,tabularx,graphicx,float,placeins}
+\usepackage{enumitem,xcolor,fancyhdr,caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{microtype}
+\definecolor{accent}{HTML}{244C62}
+\setlength{\emergencystretch}{3em}
+\setlength{\parskip}{.35em}
+\linespread{1.06}
+\setlist{itemsep=2pt,topsep=4pt}
+\captionsetup{font=small,labelfont=bf}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Analiza języka włoskiego}
+\fancyhead[R]{\small Sprawozdanie z projektu}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newcommand{\rys}[4][.94]{\begin{figure}[H]\centering\includegraphics[width=#1\linewidth,height=.77\textheight,keepaspectratio]{#2}\caption{#3}\label{#4}\end{figure}}
+\newcommand{\itword}[1]{\textit{#1}}

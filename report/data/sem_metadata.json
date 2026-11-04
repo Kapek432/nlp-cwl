@@ -1,0 +1,166 @@
+{
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2",
+    "spacy": "3.8.18",
+    "it-core-news-lg": "3.8.0",
+    "python": "3.12.12"
+  },
+  "model": {
+    "name": "it_core_news_lg",
+    "version": "3.8.0",
+    "spacy": "3.8.18",
+    "license": "CC BY-NC-SA 3.0",
+    "sources": [
+      {
+        "name": "UD Italian ISDT v2.8",
+        "url": "https://github.com/UniversalDependencies/UD_Italian-ISDT",
+        "license": "CC BY-NC-SA 3.0",
+        "author": "Bosco, Cristina; Lenci, Alessandro; Montemagni, Simonetta; Simi, Maria"
+      },
+      {
+        "name": "WikiNER",
+        "url": "https://figshare.com/articles/Learning_multilingual_named_entity_recognition_from_Wikipedia/5462500",
+        "license": "CC BY 4.0",
+        "author": "Joel Nothman, Nicky Ringland, Will Radford, Tara Murphy, James R Curran"
+      },
+      {
+        "name": "Explosion fastText Vectors (cbow, OSCAR Common Crawl + Wikipedia)",
+        "url": "https://spacy.io",
+        "license": "CC0",
+        "author": "Explosion"
+      }
+    ]
+  },
+  "manifest": [
+    {
+      "document_id": "literature/22501.txt",
+      "source": "literature",
+      "sha256": "28b92f1d1ef76e64318b5160e2a5c80303921b0f13fd8b803fe88eb76225a702",
+      "bytes": 165149,
+      "characters": 164176,
+      "words": 24993
+    },
+    {
+      "document_id": "literature/25178.txt",
+      "source": "literature",
+      "sha256": "c8fdc893538e161b2cec772a179a8acbf1c0682dc901551bd700dcf9441b6815",
+      "bytes": 154287,
+      "characters": 153175,
+      "words": 24995
+    },
+    {
+      "document_id": "literature/25179.txt",
+      "source": "literature",
+      "sha256": "85dcc19e991638d35a471784f4d18300ec8e1489e8b08cffe6f1c94e8f606850",
+      "bytes": 152062,
+      "characters": 150763,
+      "words": 24998
+    },
+    {
+      "document_id": "literature/27433.txt",
+      "source": "literature",
+      "sha256": "dd8fc19ecd62a21538a0d123718b7e6583d2b474b516ec4f63805b525fbc347c",
+      "bytes": 162987,
+      "characters": 161453,
+      "words": 24994
+    },
+    {
+      "document_id": "literature/38628.txt",
+      "source": "literature",
+      "sha256": "2eb7bc758ccdf87a271ee4d693d59a62d5ef576fc5d0c9d06c6ab4d8b46f49a5",
+      "bytes": 152340,
+      "characters": 151046,
+      "words": 24995
+    },
+    {
+      "document_id": "literature/38720.txt",
+      "source": "literature",
+      "sha256": "b3a39a991c590b49a767c5f07238b411ac2a715f79630d7e4b207e371a74ef2e",
+      "bytes": 153899,
+      "characters": 152700,
+      "words": 24998
+    },
+    {
+      "document_id": "literature/44549.txt",
+      "source": "literature",
+      "sha256": "97dba96320fdc7bf016a3e8c8b91bed854cb3d89815c076dca33f13b0cf50f0f",
+      "bytes": 148598,
+      "characters": 145082,
+      "words": 24992
+    },
+    {
+      "document_id": "literature/52484.txt",
+      "source": "literature",
+      "sha256": "ec22ff64b4113602efe2ddcf170096b04c150e68da24d5edc68eaaced1ddccbf",
+      "bytes": 149449,
+      "characters": 145620,
+      "words": 24994
+    },
+    {
+      "document_id": "literature/61885.txt",
+      "source": "literature",
+      "sha256": "7b480130313a3c472ad1bcaa2db44c3080db0727bf3d9411e4cc94cc03829d64",
+      "bytes": 153213,
+      "characters": 151874,
+      "words": 24997
+    },
+    {
+      "document_id": "wikinews/wikinews_it.txt",
+      "source": "wikinews",
+      "sha256": "436bd7e74d5facd0f802d7702f5e667ee92146bef7512481a3afa64ad5720e21",
+      "bytes": 1306041,
+      "characters": 1291403,
+      "words": 200009
+    },
+    {
+      "document_id": "wikipedia/wikipedia_it.txt",
+      "source": "wikipedia",
+      "sha256": "8758ba2a2d988142d55a5dc51f40441dae3b7c4a4438db55c0ca48eedb3bc3e3",
+      "bytes": 1288245,
+      "characters": 1278375,
+      "words": 192756
+    }
+  ],
+  "config": {
+    "root": "/Users/klipiec/Desktop/nlp-cwl/cwl/semantyka",
+    "data": {
+      "raw_dir": "../korpus_wloski/raw",
+      "cache_dir": "cache",
+      "output_dir": "outputs",
+      "chunk_chars": 30000
+    },
+    "model": {
+      "name": "it_core_news_lg",
+      "extraction_version": "direct-obj-v1"
+    },
+    "features": {
+      "noun_count": 1000,
+      "verb_count": 100
+    },
+    "training": {
+      "grids": [
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "seeds": [
+        11,
+        23,
+        47
+      ],
+      "epochs": 50,
+      "learning_rate_start": 0.5,
+      "learning_rate_end": 0.05,
+      "radius_end": 1.0
+    }
+  },
+  "lexical_filter": "latin-word-v1: token min. 1 litera, lemat min. 2 litery, bez punct",
+  "annotation_cache_key": "d18be5257afd2fe9768797cdf64d547ab5ebdfd98c7ebe04fc8ce46c53d1238f"
+}

@@ -1,0 +1,5 @@
+,V (codewords),H [bit/word],Huffman L [bit/word],L - H,efficiency H/L %,fixed-length [bit],saving vs fixed %,longest codeword [bit]
+literature,26407,10.731,10.76,0.029,99.7,15,28.3,18
+wikinews,24484,11.112,11.146,0.034,99.7,15,25.7,18
+wikipedia,29125,11.385,11.422,0.037,99.7,15,23.9,18
+ALL,59837,11.549,11.573,0.024,99.8,16,27.7,19

@@ -1,0 +1,5 @@
+,N (tokens),V (types),V/N,V in random 100k tokens,hapaxes,hapaxes % of vocab,avg. word length
+literature,227713,26407,0.116,16379,14672,55.6,4.59
+wikinews,193783,24484,0.1263,17264,12187,49.8,5.18
+wikipedia,189320,29125,0.1538,20286,15783,54.2,5.31
+ALL,610816,59837,0.098,21439,30543,51.0,5.0

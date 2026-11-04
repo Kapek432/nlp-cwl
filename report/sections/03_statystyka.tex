@@ -1,0 +1,129 @@
+\section{Analiza statystyczna}
+\label{sec:stat}
+\subsection{Metoda i podstawowe charakterystyki}
+Analiza operuje na wariancie \texttt{split}. Niech $N$ oznacza liczbę tokenów, $V$ liczbę typów, a $c(w)$ częstość typu $w$. Estymator prawdopodobieństwa ma postać $\widehat p(w)=c(w)/N$. Hapaks jest typem o częstości jeden. TTR (ang. \textit{type-token ratio}) to stosunek liczby różnych typów wyrazowych $V$ do liczby wszystkich wystąpień, czyli tokenów $N$: $\mathrm{TTR}=V/N$. Na przykład tekst złożony ze 100 tokenów, w którym występuje 60 różnych typów, ma TTR równy 0,6 (60\%). Jest to wskaźnik zróżnicowania leksykalnego: większa wartość oznacza większy udział różnych form w danej próbie. TTR zazwyczaj maleje wraz z długością próby, ponieważ kolejne tokeny coraz częściej powtarzają znane już typy.
+
+Dodatkowo losowano bez zwracania 100\,000 tokenów z każdej części oraz z całości. Użyto generatora o ziarnie 42. Próba ta pozwala porównać części korpusu przy tej samej liczbie tokenów.
+
+\input{tables/basic}
+Korpus zbiorczy ma 59\,837 typów, czyli około 9,8\% liczby tokenów. Liczba 30\,543 hapaksów oznacza, że około połowa słownika pojawia się tylko raz. Jednocześnie hapaksy stanowią około 5\% wszystkich tokenów.
+
+Wikipedia ma największy słownik zarówno w całej części, jak i w próbce 100\,000 tokenów. W próbce kontrolnej otrzymano 20\,286 typów dla Wikipedii, 17\,264 dla Wikinews i 16\,379 dla literatury. Wysoka liczba typów wiąże się z obecnością specjalistycznych haseł i nazw.
+
+\subsection{Rozkład znaków i długości tokenów}
+Częstości znaków liczono po połączeniu tokenów i usunięciu apostrofów. Odnotowano 41 różnych znaków w całości. Alfabet tworzą znaki zaobserwowane w korpusie. Obejmuje także rzadkie litery wyrazów zapożyczonych i warianty diakrytyczne.
+\rys{figures/statystyka/01_litery_all.pdf}{Częstości najczęstszych znaków w całym korpusie; apostrofy pominięto.}{fig:litery}
+Największe udziały mają samogłoski \itword{e}, \itword{a}, \itword{i} i \itword{o}. Litery \itword{j}, \itword{k}, \itword{w}, \itword{x} i \itword{y} występują rzadziej, co jest zgodne z ich obecnością w zapożyczeniach i nazwach. Nierównomierny rozkład częstości umożliwia zastosowanie kodów o różnych długościach.
+\rys{figures/statystyka/02_litery_zrodla.pdf}{Porównanie udziałów znaków między źródłami.}{fig:litery-zrodla}
+Różnice między źródłami są mniejsze niż różnice między częstościami najpopularniejszych liter. Literatura ma m.in. wyższy udział \itword{v} i \itword{q}, a niższy \itword{t} niż pozostałe części. W literaturze występują też dawne zapisy, m.in. \itword{piú} i \itword{perchè}.
+
+Długość tokenu liczono z pominięciem apostrofu. Średnie wynoszą 4,59 dla literatury, 5,18 dla Wikinews, 5,31 dla Wikipedii i 5,00 dla całości. Rozkład ważony tokenami premiuje krótkie elementy funkcyjne, natomiast rozkład po typach przypisuje każdemu różnemu zapisowi tę samą wagę.
+\rys{figures/statystyka/07_dlugosc_slow.pdf}{Długości tokenów i typów. Dwa sposoby ważenia opisują inne własności korpusu.}{fig:dlugosc}
+Kontrola najdłuższych zapisów ujawnia m.in. terminy specjalistyczne i obcojęzyczne.
+\FloatBarrier
+
+\subsection{Entropia, redundancja i zależności znaków}
+Entropia rozkładu dyskretnego opisuje średnią informację związaną z wynikiem losowania symbolu \cite{shannon}. W obliczeniach przyjęto logarytm o podstawie dwa:
+\begin{equation}\label{eq:entropy}
+H(X)=-\sum_{x:p(x)>0}p(x)\log_2p(x).
+\end{equation}
+Dla liter jednostką jest bit na znak, a dla typów wyrazowych bit na token. Są to różne modele źródła. Entropia rozkładu pojedynczych liter nie uwzględnia kolejności znaków, a entropia słów nie uwzględnia kontekstu zdaniowego.
+
+Wartość maksymalna dla alfabetu $A$ wynosi $H_{\max}=\log_2|A|$ i odpowiada rozkładowi jednostajnemu. Redundancję obliczono jako
+\begin{equation}R=1-\frac{H(X)}{\log_2|A|}.\end{equation}
+Wynik zależy od definicji alfabetu. Dodanie bardzo rzadkiego znaku zmienia mianownik, chociaż może niemal nie zmienić samej entropii.
+\input{tables/entropy}
+Dla całości entropia liter wynosi 4,077 bitu na znak, a maksymalna 5,358 bitu, co daje 23,9\% redundancji. Części mają podobną entropię liter, natomiast entropia słów rośnie od 10,73 bitu w literaturze do 11,39 bitu w Wikipedii. Większa entropia słów wskazuje na mniej skoncentrowany rozkład częstości w danym modelu.
+
+Zależności sąsiednich znaków opisano przez entropię warunkową:
+\begin{equation}
+H(Y\mid X)=-\sum_{x,y}p(x,y)\log_2p(y\mid x),\qquad p(y\mid x)=\frac{c(x,y)}{\sum_z c(x,z)}.
+\end{equation}
+W każdej postaci wyrazu apostrof usuwano, a następnie dopisywano znak granicy na początku i końcu: \texttt{\_wyraz\_}. Bigramy liczono wewnątrz takiego ciągu, z wagą równą częstości typu.
+
+Entropia warunkowa dla całości wynosi 3,313 bitu na przejście. W jej modelu występuje separator granic, podczas gdy marginalna entropia liter w tabeli go nie obejmuje.
+
+\subsection{Bigramy i granice wyrazów}
+Macierz przejść przedstawia estymowane $P(Y=y\mid X=x)$. Wiersz separatora opisuje początki tokenów, a jego kolumna ich zakończenia. Każdy wiersz ma własny mianownik, dlatego intensywny kolor wskazuje duży udział warunkowy.
+\rys{figures/statystyka/03_bigramy_mapa.pdf}{Mapa warunkowych częstości przejść znakowych. Separator oznaczono symbolem podkreślenia.}{fig:bigramy}
+Najczęstsze bigramy to przejścia od \itword{e}, \itword{a}, \itword{o} i \itword{i} do granicy tokenu: odpowiednio 132\,293, 124\,017, 108\,506 i 100\,850 wystąpień. Zapisany wynik obliczenia wskazuje, że 80,1\% tokenów kończy się samogłoską. Jest to pomiar na wariancie \texttt{split}, obejmującym również fragmenty elizji.
+
+Rysunek przedstawia regularności zapisu oraz początków i zakończeń tokenów.
+\FloatBarrier
+
+\subsection{Częstości słów i pokrycie korpusu}
+Po uporządkowaniu typów malejąco według częstości, skumulowane pokrycie pierwszych $k$ pozycji wynosi
+\begin{equation}C(k)=\frac{1}{N}\sum_{r=1}^{k}c(w_r),\qquad k_q=\min\{k:C(k)\geq q\}.\end{equation}
+Próg $k_q$ jest minimalną długością prefiksu konkretnego rankingu. Remisy częstości nie zmieniają liczby potrzebnych tokenów, choć mogą zmienić tożsamość typu stojącego na granicy listy.
+\rys{figures/statystyka/04_top30_slowa.pdf}{Najczęstsze typy w korpusie. Wariant split zachowuje fragmenty elizji jako osobne tokeny.}{fig:top}
+Najczęstszy typ \itword{di} ma 20\,693 wystąpienia, czyli 3,39\% tokenów. Kolejne pozycje zajmują \itword{e}, \itword{il}, \itword{la} i \itword{che}. Dominują elementy gramatyczne.
+\begin{table}[H]\centering\caption{Liczba najczęstszych typów potrzebnych do osiągnięcia wskazanego pokrycia.}\label{tab:coverage}
+\begin{tabular}{rrr}\toprule Pokrycie tokenów & Liczba typów & Udział słownika\\\midrule
+50\%&295&0,49\%\\80\%&5661&9,46\%\\90\%&15\,999&26,74\%\\95\%&29\,297&48,96\%\\\bottomrule\end{tabular}\end{table}
+\rys{figures/statystyka/06_coverage_90pct.pdf}{Krzywa pokrycia i próg 90\%. Dalsze zwiększanie pokrycia wymaga włączania wielu rzadkich typów.}{fig:coverage}
+Przejście od 80\% do 90\% wymaga dodania 10\,338 typów, a kolejne pięć punktów procentowych aż 13\,298. To praktyczna konsekwencja długiego ogona rozkładu. Lista pokrywająca 90\% zawiera formy fleksyjne, warianty zapisu i słowa tematyczne.
+\FloatBarrier
+
+\subsection{Rdzeń według liczby różnych sąsiadów}
+Dla każdego typu $w$ zbudowano zbiór $\mathcal N(w)$ typów występujących bezpośrednio po jego lewej lub prawej stronie. Stopień $d(w)=|\mathcal N(w)|$ nie sumuje kolejnych wystąpień tego samego sąsiada. Ranking mierzy różnorodność otoczenia słowa.
+
+Obliczenie wykonano na połączonej liście tokenów. Granice dokumentów i zdań nie są w tej liście przechowywane, więc mogą powstać także połączenia na styku fragmentów.
+\rys{figures/statystyka/07_top_core_neighbors.pdf}{Trzydzieści najwyższych stopni grafu sąsiedztwa. Pełne top 100 znajduje się w dodatku.}{fig:sasiedzi}
+Typ \itword{e} ma 13\,172 różnych sąsiadów, a \itword{di} 12\,228. Na setnym miejscu znajduje się \itword{fra} ze stopniem 506. Aż 89 typów występuje jednocześnie w top 100 według częstości i według stopnia. Liczba sąsiadów jest zatem inną definicją rankingu, ale silnie zależy od liczby okazji do zaobserwowania otoczenia.
+\FloatBarrier
+
+\subsection{Prawo Zipfa}
+Zależność częstości od rangi przybliżono modelem potęgowym \cite{manning}:
+\begin{equation}f(r)\approx A r^{-\alpha},\qquad \ln f(r)\approx\ln A-\alpha\ln r.\end{equation}
+Parametr $\alpha$ opisuje nachylenie w skali log-log. W implementacji zastosowano zwykłe dopasowanie liniowe do logarytmów rang od 10 do 3000 włącznie. Współczynnik $R^2$ obliczono jako kwadrat korelacji zmiennych w tej skali.
+\input{tables/zipf}
+\rys{figures/statystyka/05_zipf.pdf}{Częstości względem rang w skali log-log. Linia pokazuje dopasowanie dla całości w zakresie 10-3000.}{fig:zipf}
+Wykładniki mieszczą się od 0,894 dla Wikipedii do 1,061 dla literatury. Dla całości otrzymano 0,954 i $R^2=0{,}9991$. Wysoka zgodność liniowa dotyczy wybranego odcinka. Początek rankingu jest zdominowany przez elementy funkcyjne, a ogon ma charakter schodkowy ze względu na całkowite częstości 1, 2 i 3.
+
+Literatura ma najbardziej strome nachylenie w analizowanym zakresie. Odpowiada to większemu udziałowi powtarzających się typów częstych.
+\FloatBarrier
+
+\subsection{Prawo Heapsa}
+Wzrost liczby typów po przeczytaniu $n$ tokenów opisano modelem \cite{manning}
+\begin{equation}V(n)\approx K n^\beta,\qquad \ln V(n)\approx\ln K+\beta\ln n.\end{equation}
+Krzywą próbkowano co 1000 tokenów. Dla części źródłowych zachowano kolejność w plikach, a dla całości wykonano tasowanie. Parametry oszacowano regresją na skali log-log. Tasowanie wygładza skoki wynikające z przechodzenia między źródłami.
+\input{tables/heaps}
+\rys{figures/statystyka/06_heaps.pdf}{Wzrost słownika w skali liniowej i log-log. Krzywa całości wykorzystuje tasowaną kolejność tokenów.}{fig:heaps}
+Wartości $\beta$ wynoszą 0,674, 0,688 i 0,718 dla literatury, Wikinews i Wikipedii oraz 0,630 dla tasowanej całości. W obserwowanym zakresie słownik nie osiąga pełnego nasycenia.
+\FloatBarrier
+
+\subsection{Porównanie źródeł}
+Do porównania rozkładów użyto dywergencji Jensena-Shannona \cite{lin}. Dla $M=(P+Q)/2$:
+\begin{align}
+D_{\mathrm{KL}}(P\Vert M)&=\sum_{x:P(x)>0}P(x)\log_2\frac{P(x)}{M(x)},\\
+\operatorname{JSD}(P,Q)&=\tfrac12D_{\mathrm{KL}}(P\Vert M)+\tfrac12D_{\mathrm{KL}}(Q\Vert M).
+\end{align}
+Dla dwóch rozkładów, równych wag i logarytmu binarnego wynik mieści się w $[0,1]$. Przestrzeń porównania stanowi suma zbiorów zaobserwowanych elementów, a brakujące częstości przyjmują wartość zero.
+\input{tables/jsd}
+Rozkłady liter są podobne: JSD wynosi najwyżej 0,00574 bitu. Dla słów różnice są znacznie większe: od 0,2541 między Wikinews a Wikipedią do 0,3785 między literaturą a Wikipedią. Źródła różnią się więc przede wszystkim słownictwem.
+
+Charakterystyczne typy wyznaczano za pomocą wygładzonego ilorazu częstości:
+\begin{equation}s_s(w)=\log_2\frac{(c_s(w)+1)/(N_s+V)}{(c_{\neg s}(w)+1)/(N_{\neg s}+V)}.\end{equation}
+Uwzględniano typy mające co najmniej 50 wystąpień w całości. Wskaźnik jest logarytmem ilorazu prawdopodobieństw. Wygładzanie o jeden umożliwia obliczenia także dla typów nieobecnych w jednej z części.
+
+Literaturę wyróżniają m.in. \itword{perchè}, \itword{piú}, \itword{figliuolo}, \itword{pinocchio} i \itword{sidrac}. W Wikinews widoczne są \itword{arbitro}, \itword{inter}, \itword{juventus} i \itword{fonti}, a w Wikipedii \itword{regia}, \itword{cortometraggio}, \itword{cetacei} i \itword{isbn}. Część tych różnic ma charakter tematyczny lub redakcyjny.
+
+\subsection{Kodowanie Huffmana}
+Kod Huffmana buduje binarne słowa kodowe o długościach dostosowanych do częstości symboli \cite{huffman}. Własna procedura umieszcza symbole w kolejce priorytetowej, łączy dwa węzły o najmniejszych wagach, a nowy węzeł ponownie wkłada do kolejki. Kolejne połączenia tworzą drzewo. Przejściom przypisuje się bity, dzięki czemu symbole odpowiadają liściom, a żaden kod nie jest prefiksem innego.
+
+Przykładowo dla częstości czterech symboli $A:4$, $B:2$, $C:1$, $D:1$ najpierw łączymy $C$ z $D$, następnie ich węzeł z $B$, a na końcu z $A$. Jednym z poprawnych kodów jest $A=0$, $B=10$, $C=110$, $D=111$. Średnia długość wynosi $(4\cdot1+2\cdot2+1\cdot3+1\cdot3)/8=1{,}75$ bitu na symbol. Różne rozstrzygnięcia remisów mogą zmienić bity, zachowując długość i koszt kodowania.
+
+Dla prawdopodobieństw $p_i$ i długości $\ell_i$ średni koszt to
+\begin{equation}L=\sum_i p_i\ell_i.\end{equation}
+Porównujemy go z entropią modelu, sprawnością $H/L$ i kosztem stałej długości $b=\lceil\log_2|A|\rceil$. Procentową oszczędność względem tego odniesienia wyznacza $100(1-L/b)$.
+
+W modelu znakowym do rozkładu liter dodano jeden separator na token, otrzymując dla całości 42 symbole. Model kodowania ma więc inny alfabet niż marginalna analiza liter bez separatora. W modelu wyrazowym każdy typ jest osobnym symbolem.
+\input{tables/huffman}
+Dla całości model znakowy daje $H=4{,}048$ i $L=4{,}091$ bitu na symbol, przy kodzie stałym długości 6 bitów. Model wyrazowy daje $H=11{,}549$ i $L=11{,}573$ bitu na token; kod stały wymagałby 16 bitów. Różnica $L-H$ jest niewielka w obu przypadkach.
+\rys{figures/statystyka/08_huffman_litery.pdf}{Długości kodów znakowych i idealne długości wynikające z częstości.}{fig:huffman}
+Po przeliczeniu na token średni koszt modelu znakowego wynosi 24,56 bitu, a wyrazowego 11,57 bitu. Oszacowane rozmiary tekstu to odpowiednio 1875,0 kB i 883,6 kB. Po dodaniu przybliżonego kosztu słownika wyrazowego 323,5 kB otrzymujemy 1207,1 kB. Jednostka kB oznacza tutaj 1000 bajtów.
+
+Oszacowanie słownika zakłada zapis każdego typu kodem znakowym i przechowanie długości kodu wyrazowego. Podane rozmiary są oszacowaniem obejmującym tekst i słownik, z pominięciem nagłówków oraz kosztu odtworzenia apostrofów.
+
+Sprawdzono odwracalność kodowania na 5000 tokenach przy dostępnych mapach kodowych. Dla tej próby otrzymano 58\,523 bity w kodzie wyrazowym i 126\,175 w znakowym. Dodatkowo suma Krafta dla kodu znakowego wyniosła jeden.
+\FloatBarrier

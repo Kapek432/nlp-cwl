@@ -1,0 +1,41 @@
+\section{Korpus i przygotowanie danych}
+\label{sec:korpus}
+\subsection{Źródła i sposób pozyskania}
+Korpus składa się z trzech części: literatury pobranej z Project Gutenberg, tekstów włoskiej Wikipedii i wiadomości z Wikinews \cite{gutenberg,wikimedia}. Dobór kilku źródeł umożliwia porównanie odmiennych odmian tekstu.
+
+Kolektor Wikipedii korzysta ze zbioru \texttt{wikimedia/wikipedia}, konfiguracji \texttt{20231101.it}, w trybie strumieniowym. Zastosowano tasowanie z ziarnem 42 i buforem 10\,000 elementów oraz minimalną długość artykułu 100 słów według białych znaków. Wiadomości pobierane są przez API włoskiego Wikinews; kolektor pomija zbyt krótkie teksty, przechowuje identyfikatory pobranych artykułów i może wznowić pobieranie. Teksty z tych źródeł zapisano w plikach zbiorczych. Pliki Wikipedii i Wikinews zawierają po wiele artykułów.
+
+W przypadku literatury przewidziano listowanie książek przez Gutendex i alternatywnie wyszukiwarkę Project Gutenberg. Procedura usuwa rozpoznane nagłówki i zakończenia serwisu oraz ogranicza fragment pojedynczej książki do około 25\,000 słów. W lokalnym korpusie znajduje się dziewięć fragmentów, a indeks książek umożliwia wskazanie ich pochodzenia.
+
+\begin{table}[H]\centering
+\caption{Rzeczywista zawartość surowych plików tekstowych wykorzystanych w analizie. Pliki techniczne pominięto.}\label{tab:raw}
+\begin{tabular}{lrrr}\toprule
+Źródło & Pliki tekstowe & Słowa wg białych znaków & Tokeny po czyszczeniu\\\midrule
+Literatura &9&224\,956&227\,713\\
+Wikinews &1&200\,009&193\,783\\
+Wikipedia &1&192\,756&189\,320\\\midrule
+Całość &11&617\,721&610\,816\\\bottomrule
+\end{tabular}\end{table}
+
+Wśród książek są m.in. \itword{Le avventure di Pinocchio}, \itword{Fino a Dogali}, \itword{Damiano}, \itword{Il libro di Sidrach} i \itword{Il Quadriregio}. Zestaw obejmuje zarówno literaturę nowszą, jak i teksty o średniowiecznym pochodzeniu. Dawne warianty ortograficzne i nazwy postaci wpływają na statystykę oraz jakość późniejszej lematyzacji.
+
+\subsection{Czyszczenie i tokenizacja}
+Czyszczenie obejmuje normalizację Unicode do NFC, ujednolicenie apostrofów, zamianę liter na małe, usunięcie adresów internetowych, e-maili i rozpoznanych znaczników oraz tokenizację wyrażeniami regularnymi. Domyślny filtr dopuszcza litery alfabetu łacińskiego i określone znaki diakrytyczne. Ciąg zawierający znaki spoza przyjętego alfabetu jest odrzucany w całości.
+
+Przetwarzanie usuwa liczby i interpunkcję z wejścia analizy statystycznej, ale nie przeprowadza klasyfikacji części mowy ani lematyzacji. Formy \itword{ragazza} i \itword{ragazze} są więc odrębnymi typami. Filtr alfabetu nie rozpoznaje języka: niemieckie i angielskie słowa zapisane dopuszczonymi literami mogą pozostać. Tak samo pozostają niektóre etykiety redakcyjne i fragmenty bibliografii.
+
+Liczba tokenów może być większa od przybliżonej liczby słów przed czyszczeniem. Wyrażenie rozdzielone apostrofem lub znakiem interpunkcyjnym może utworzyć kilka tokenów. Wyjaśnia to wzrost liczby elementów w części literackiej w tabeli~\ref{tab:raw}.
+
+\subsection{Apostrofy i definicja słowa}
+W wariancie \texttt{split}, użytym w głównych obliczeniach statystycznych, \itword{l'anno} rozdzielane jest na \itword{l'} i \itword{anno}. W wariancie \texttt{keep} pozostaje jednym tokenem. Elementy takie jak \itword{l'}, \itword{d'} i \itword{dell'} są fragmentami elizji powstałymi w tokenizacji.
+
+\begin{table}[H]\centering\caption{Wpływ trybu apostrofów na wielkość korpusu.}\label{tab:apostrof}
+\begin{tabular}{lrr}\toprule Tryb & Tokeny $N$ & Typy $V$\\\midrule
+\texttt{split}&610\,816&59\,837\\
+\texttt{keep}&594\,647&63\,969\\\bottomrule\end{tabular}\end{table}
+Rozdzielanie zwiększa liczbę tokenów o 16\,169, czyli około 2,7\%, i zmniejsza liczbę typów o 4132, czyli około 6,5\% względem \texttt{keep}. Zachowane połączenia z apostrofami tworzą wiele rzadkich wariantów. Zmiana procedury wpływa zatem nie tylko na liczbę słów, lecz także na hapaksy, entropię i parametry dopasowań.
+
+\subsection{Jednostki i dwa tory przygotowania}
+W raporcie rozróżniamy cztery jednostki: elementy oddzielone białymi znakami w surowym tekście, tokeny po czyszczeniu, typy będące różnymi zapisami tokenów oraz tokeny parsera składniowego. Parser uwzględnia również elementy interpunkcyjne i stosuje własną tokenizację. W analizie semantycznej otrzymano 793\,849 tokenów parsera. Jest to inny podział tych samych tekstów.
+
+Do parsera przekazano surowe dokumenty, ponieważ zdania i interpunkcja są potrzebne do rozpoznawania zależności. Filtrowanie kandydatów do słownika semantycznego odbywa się po anotacji.

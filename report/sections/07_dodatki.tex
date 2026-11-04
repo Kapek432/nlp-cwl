@@ -1,0 +1,7 @@
+\section{Pełny ranking sąsiedztw}
+Poniższe zestawienie obejmuje wszystkie 100 typów o największej liczbie różnych bezpośrednich sąsiadów. Częstość oznacza liczbę tokenów typu w całości korpusu, a stopień jest liczbą różnych typów w jego otoczeniu. Ranking obliczono na połączonej liście tokenów, zgodnie z metodą opisaną w rozdziale~\ref{sec:stat}.
+\input{tables/core100}
+\section{Parametry doświadczeń}
+W statystyce stosowano wariant apostrofów \texttt{split}, ziarno generatora 42, kontrolną próbę 100\,000 tokenów, zakres Zipfa 10-3000 i krok Heapsa 1000 tokenów. Sąsiedztwo wyrazowe ma okno jeden token po każdej stronie. Selekcja słów charakterystycznych wymaga co najmniej 50 wystąpień w całości i używa wygładzania o jeden.
+
+W semantyce wszystkie konfiguracje używają 50 epok, tempa uczenia 0,5 do 0,05 i końcowego promienia 1. Początkowy promień wynosi 4 dla siatki $8\times8$ i 5 dla $10\times10$. Porównano ziarna 11, 23 i 47 oraz reprezentacje \texttt{log\_l2} i \texttt{count\_l2}. Przy wyborze mapy stosowano kolejno średni błąd topograficzny, stabilność i wielkość siatki. Do prezentacji wybrano medianowe uruchomienie siatki według opisanej reguły.
