@@ -1,0 +1,18 @@
+data:
+  raw_dir: ../korpus_wloski/raw
+  cache_dir: cache
+  output_dir: outputs
+  chunk_chars: 30000
+model:
+  name: it_core_news_lg
+  extraction_version: direct-obj-v1
+features:
+  noun_count: 1000
+  verb_count: 100
+training:
+  grids: [[8, 8], [10, 10]]
+  seeds: [11, 23, 47]
+  epochs: 50
+  learning_rate_start: 0.5
+  learning_rate_end: 0.05
+  radius_end: 1.0

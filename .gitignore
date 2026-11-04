@@ -9,3 +9,7 @@ venv/
 cwl/korpus_wloski/raw/
 cwl/korpus_wloski/clean/
 cwl/korpus_wloski/figures/
+# Semantic-analysis artifacts
+cwl/semantyka/cache/
+cwl/semantyka/outputs/
+cwl/semantyka/.ipynb_checkpoints/

@@ -1,0 +1,1 @@
+"""Analiza semantyczna korpusu włoskiego."""
