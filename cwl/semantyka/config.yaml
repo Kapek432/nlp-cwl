@@ -9,8 +9,9 @@ model:
 features:
   noun_count: 1000
   verb_count: 100
+  min_observations: 2
 training:
-  grids: [[8, 8], [10, 10]]
+  grids: [[5, 10]]
   seeds: [11, 23, 47]
   epochs: 50
   learning_rate_start: 0.5

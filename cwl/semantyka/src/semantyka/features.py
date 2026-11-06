@@ -77,21 +77,30 @@ def _ranking(values: pd.Series) -> pd.DataFrame:
 
 
 def build_features(
-    tokens: pd.DataFrame, noun_count: int = 1000, verb_count: int = 100
+    tokens: pd.DataFrame, noun_count: int = 1000, verb_count: int = 100, min_observations: int = 0
 ) -> FeatureData:
-    """Buduje wymagane słownictwo i macierz bez zamiany słów pozbawionych par."""
+    """Buduje macierz z korpusowym rankingiem rzeczowników spełniających próg VO."""
+    if isinstance(min_observations, bool) or not isinstance(min_observations, int) or min_observations < 0:
+        raise ValueError("Próg obserwacji musi być nieujemną liczbą całkowitą")
     if min(noun_count, verb_count) < 1:
         raise ValueError("Liczności słownictwa muszą być dodatnie")
     tokens = tokens.loc[_lexical_mask(tokens)]
     pairs = extract_pairs(tokens)
     noun_ranking = _ranking(tokens.loc[tokens.pos == "NOUN", "lemma"])
     verb_ranking = _ranking(pairs.verb)
-    if len(noun_ranking) < noun_count:
-        raise ValueError(f"Za mało rzeczowników: {len(noun_ranking)} < {noun_count}")
     if len(verb_ranking) < verb_count:
         raise ValueError(f"Za mało czasowników: {len(verb_ranking)} < {verb_count}")
-    nouns = noun_ranking.lemma.head(noun_count).tolist()
     verbs = verb_ranking.lemma.head(verb_count).tolist()
+    if min_observations:
+        observations = pairs.loc[pairs.verb.isin(verbs)].groupby("noun").size()
+        eligible = observations.index[observations >= min_observations]
+        noun_ranking = noun_ranking.loc[noun_ranking.lemma.isin(eligible)]
+    if len(noun_ranking) < noun_count:
+        raise ValueError(
+            f"Za mało rzeczowników z co najmniej {min_observations} obserwacjami VO: "
+            f"{len(noun_ranking)} < {noun_count}"
+        )
+    nouns = noun_ranking.lemma.head(noun_count).tolist()
     noun_idx, verb_idx = {w: i for i, w in enumerate(nouns)}, {w: i for i, w in enumerate(verbs)}
     selected = pairs.loc[pairs.noun.isin(nouns) & pairs.verb.isin(verbs)].copy()
     counts = np.zeros((noun_count, verb_count), dtype=np.int64)

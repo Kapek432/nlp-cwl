@@ -131,3 +131,37 @@ def test_single_letter_italian_inflection_with_full_lemma_is_not_punctuation():
     from semantyka.features import rejected_lexemes
     table = pd.DataFrame([dict(text="è", lemma="essere", pos="VERB", dep="ROOT")])
     assert rejected_lexemes(table).empty
+
+
+def test_supported_selection_keeps_corpus_ranking_after_vo_threshold():
+    table = tokens()
+    # Najczęstszy rzeczownik bez dopełnień nie może zastąpić aktywnego profilu.
+    additional = []
+    for i in range(5):
+        row = table.iloc[7].to_dict()
+        row.update(token_id=40+i, text="gatto", lemma="gatto")
+        additional.append(row)
+    for i in range(2):
+        row = table.iloc[1].to_dict()
+        row.update(token_id=60+i)
+        additional.append(row)
+        row = table.iloc[3].to_dict()
+        row.update(token_id=80+i)
+        additional.append(row)
+    table = pd.concat([table, pd.DataFrame(additional)], ignore_index=True)
+    data = build_features(table, noun_count=2, verb_count=2, min_observations=2)
+    assert data.nouns == ["acqua", "pesce"]
+    np.testing.assert_array_equal(data.counts, [[3, 0], [0, 3]])
+    assert data.active_mask.all()
+    assert data.noun_frequencies.tolist() == [4, 3]
+
+
+def test_supported_selection_fails_rather_than_silently_reducing_vocabulary():
+    with pytest.raises(ValueError, match="co najmniej 2"):
+        build_features(tokens(), noun_count=2, verb_count=2, min_observations=2)
+
+
+def test_support_threshold_is_a_nonnegative_integer():
+    for threshold in [-1, 1.5, True]:
+        with pytest.raises(ValueError, match="Próg"):
+            build_features(tokens(), noun_count=2, verb_count=2, min_observations=threshold)

@@ -32,7 +32,7 @@ Pierwsze wykonanie analizuje korpus i zapisuje anotacje w `cache/`. Następne ko
 
 ## Parametry i ograniczenia
 
-Parametry znajdują się w `config.yaml`. Ścieżki są rozwiązywane względem tego pliku. Główna analiza wykorzystuje `log1p` zliczeń i normalizację L2, a wariant porównawczy same zliczenia z normalizacją L2. Eksperyment obejmuje siatki 8 × 8 i 10 × 10 oraz trzy ziarna losowe.
+Parametry znajdują się w `config.yaml`. Ścieżki są rozwiązywane względem tego pliku. Główna analiza wykorzystuje `log1p` zliczeń i normalizację L2, a wariant porównawczy same zliczenia z normalizacją L2. Eksperyment obejmuje siatkę 5 × 10 (50 neuronów) oraz trzy ziarna losowe.
 
 Rzeczowniki z zerowymi wektorami są wykazane osobno i nie uczestniczą w uczeniu. Zero oznacza brak obserwacji, nie zakaz językowy. Rozpoznajemy wyłącznie bezpośrednie relacje `obj`, bez propagowania dopełnień przez koordynację, rekonstrukcji elips i strony biernej. Grupy wymagają interpretacji; sam niski błąd mapy nie dowodzi poprawności semantycznej.
 
@@ -44,8 +44,8 @@ Poprawne rzeczowniki `regia` oraz nazwy miesięcy pozostają w słowniku. Filtr 
 
 ## Wynik zapisanego eksperymentu
 
-Analizę wykonano 2026-11-04 na 11 dokumentach, obejmujących 617 721 słów według białych znaków i 793 849 tokenów parsera. Macierz 1000 × 100 zawiera 5297 obserwacji par. Uczono 864 niezerowe profile; 136 rzeczowników pozostało bez przypisania, a 498 miało tylko 1-4 obserwacje.
+Analizę wykonano 2026-11-06 na 11 dokumentach, obejmujących 617 721 słów według białych znaków i 793 849 tokenów parsera. Macierz 1000 × 100 zawiera 6054 obserwacje par. Wybrano 1000 najczęstszych rzeczowników spośród 1235 kandydatów z co najmniej dwiema obserwacjami VO dla ustalonej listy czasowników. Wszystkie profile uczestniczyły w uczeniu.
 
-Wykonano 12 prób. Reguła ustalona przed eksperymentem wybrała `log_l2-10x10-seed23`: 93 zajęte neurony, błąd kwantyzacji 0.7395, błąd topograficzny 0.0463 i średnia stabilność sąsiedztw dla tej siatki 0.4158. Nie są to miary trafności klasyfikacji semantycznej. W notebooku omówiono trzy obszary mapy, dominację czasowników ogólnych, błędy parsera i brak podstaw do odtworzenia przykładowej grupy napojów.
+Wykonano sześć prób. Wybrana mapa `log_l2-5x10-seed11` ma 50 zajętych neuronów. Błąd kwantyzacji wynosi 0,7836, błąd topograficzny 0,0670, a średnia stabilność sąsiedztw 0,3931. Ocena pełnego składu klastrów wykazała 46 grup mieszanych i cztery jednowyrazowe. Zestawienie znajduje się w `cluster_assessment.csv`, a pełne przypisania w `outputs/clusters.csv`.
 
 Notebook wykonano w całości, a wykresy sprawdzono wizualnie. Testy logiki są niezależne od dużego modelu i obejmują relacje składniowe, normalizację, cache, aktualizację SOM, remisy i metryki. Statyczna interpretacja w notebooku opisuje ten zapisany eksperyment; po zmianie danych lub parametrów należy ją opracować ponownie na podstawie nowych wyników.
