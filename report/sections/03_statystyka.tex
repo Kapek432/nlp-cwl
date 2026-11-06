@@ -15,7 +15,7 @@ Częstości znaków liczono po połączeniu tokenów i usunięciu apostrofów. O
 \rys{figures/statystyka/01_litery_all.pdf}{Częstości najczęstszych znaków w całym korpusie; apostrofy pominięto.}{fig:litery}
 Największe udziały mają samogłoski \itword{e}, \itword{a}, \itword{i} i \itword{o}. Litery \itword{j}, \itword{k}, \itword{w}, \itword{x} i \itword{y} występują rzadziej, co jest zgodne z ich obecnością w zapożyczeniach i nazwach. Nierównomierny rozkład częstości umożliwia zastosowanie kodów o różnych długościach.
 \rys{figures/statystyka/02_litery_zrodla.pdf}{Porównanie udziałów znaków między źródłami.}{fig:litery-zrodla}
-Różnice między źródłami są mniejsze niż różnice między częstościami najpopularniejszych liter. Literatura ma m.in. wyższy udział \itword{v} i \itword{q}, a niższy \itword{t} niż pozostałe części. W literaturze występują też dawne zapisy, m.in. \itword{piú} i \itword{perchè}.
+Różnice między źródłami są mniejsze niż różnice między częstościami najpopularniejszych liter. Literatura ma m.in. wyższy udział \itword{v} i \itword{q}, a niższy \itword{t} niż pozostałe części. W literaturze występują też dawne zapisy, m.in. \itword{piú} (więcej) i \itword{perchè} (dlaczego lub ponieważ).
 
 Długość tokenu liczono z pominięciem apostrofu. Średnie wynoszą 4,59 dla literatury, 5,18 dla Wikinews, 5,31 dla Wikipedii i 5,00 dla całości. Rozkład ważony tokenami premiuje krótkie elementy funkcyjne, natomiast rozkład po typach przypisuje każdemu różnemu zapisowi tę samą wagę.
 \rys{figures/statystyka/07_dlugosc_slow.pdf}{Długości tokenów i typów. Dwa sposoby ważenia opisują inne własności korpusu.}{fig:dlugosc}
@@ -106,7 +106,7 @@ Charakterystyczne typy wyznaczano za pomocą wygładzonego ilorazu częstości:
 \begin{equation}s_s(w)=\log_2\frac{(c_s(w)+1)/(N_s+V)}{(c_{\neg s}(w)+1)/(N_{\neg s}+V)}.\end{equation}
 Uwzględniano typy mające co najmniej 50 wystąpień w całości. Wskaźnik jest logarytmem ilorazu prawdopodobieństw. Wygładzanie o jeden umożliwia obliczenia także dla typów nieobecnych w jednej z części.
 
-Literaturę wyróżniają m.in. \itword{perchè}, \itword{piú}, \itword{figliuolo}, \itword{pinocchio} i \itword{sidrac}. W Wikinews widoczne są \itword{arbitro}, \itword{inter}, \itword{juventus} i \itword{fonti}, a w Wikipedii \itword{regia}, \itword{cortometraggio}, \itword{cetacei} i \itword{isbn}. Część tych różnic ma charakter tematyczny lub redakcyjny.
+Literaturę wyróżniają m.in. \itword{perchè}, \itword{piú}, \itword{figliuolo} (syn), \itword{pinocchio} i \itword{sidrac}. W Wikinews widoczne są \itword{arbitro} (sędzia sportowy), \itword{inter}, \itword{juventus} i \itword{fonti} (źródła), a w Wikipedii \itword{regia} (reżyseria), \itword{cortometraggio} (film krótkometrażowy), \itword{cetacei} (walenie) i \itword{isbn}. Część tych różnic ma charakter tematyczny lub redakcyjny.
 
 \subsection{Kodowanie Huffmana}
 Kod Huffmana buduje binarne słowa kodowe o długościach dostosowanych do częstości symboli \cite{huffman}. Własna procedura umieszcza symbole w kolejce priorytetowej, łączy dwa węzły o najmniejszych wagach, a nowy węzeł ponownie wkłada do kolejki. Kolejne połączenia tworzą drzewo. Przejściom przypisuje się bity, dzięki czemu symbole odpowiadają liściom, a żaden kod nie jest prefiksem innego.

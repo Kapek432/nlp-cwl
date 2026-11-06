@@ -12,7 +12,7 @@ Kolokacja ma tu ściśle określone znaczenie: rzeczownik pospolity oznaczony ja
 
 Wykluczono nazwy własne \texttt{PROPN}, zaimkowe dopełnienia i czasowniki posiłkowe \texttt{AUX}. Nie propagowano relacji przez koordynację, nie rekonstruowano elips ani strony biernej. Zliczane są tylko bezpośrednie zależności dopełnienia.
 
-Dla \itword{Bevo acqua e guardo il pesce} oczekujemy oddzielnych relacji picia wody i oglądania ryby. W kontroli model poprawnie rozpoznał te zależności, ale pozostawił lemat \itword{Bevo} zamiast oczekiwanego \itword{bere}. Podobne pomyłki lematyzacji i mylenie podmiotu z dopełnieniem pojawiają się w korpusie.
+Dla \itword{Bevo acqua e guardo il pesce} (Piję wodę i patrzę na rybę) oczekujemy oddzielnych relacji picia wody i oglądania ryby. W kontroli model poprawnie rozpoznał te zależności, ale pozostawił lemat \itword{Bevo} (piję) zamiast oczekiwanego \itword{bere} (pić). Podobne pomyłki lematyzacji i mylenie podmiotu z dopełnieniem pojawiają się w korpusie.
 
 \subsection{Filtr leksykalny i wybór słownictwa}
 Wstępny ranking ujawnił oczywiste artefakty: parser oznaczył jako \texttt{NOUN} 567 kropek, 604 skróty \texttt{s.t} i 216 skrótów \texttt{p.t}. Skróty występowały w relacjach sportowych. Usunięto je filtrem leksykalnym.
@@ -98,11 +98,11 @@ U-matrix wykorzystuje istniejących sąsiadów, więc neurony brzegowe mają ich
 \subsection{Ocena klastrów}
 Za jednorodne pole przyjęto grupę co najmniej dwóch rzeczowników, której pełny skład można opisać konkretnym wspólnym zakresem znaczeniowym. Każdy neuron oceniono na podstawie pełnej listy przypisań, korzystając z dominujących czasowników jako wskazówek. Wykaz ocen zamieszczono w dodatku~\ref{sec:cluster-assessment}.
 
-Stwierdzono 46 grup mieszanych i cztery klastry jednowyrazowe: \itword{lettera}, \itword{voto}, \itword{piede} i \itword{musica}. Żaden neuron nie pozostał pusty. Przy przyjętym kryterium nie stwierdzono jednorodnego wielowyrazowego pola.
+Stwierdzono 46 grup mieszanych i cztery klastry jednowyrazowe: \itword{lettera} (list), \itword{voto} (głos lub ocena), \itword{piede} (stopa) i \itword{musica} (muzyka). Żaden neuron nie pozostał pusty. Przy przyjętym kryterium nie stwierdzono jednorodnego wielowyrazowego pola.
 
-Neuron (3, 7) zawiera 23 rzeczowniki. Wyróżnia się podgrupa sportowa, m.in. \itword{campionato}, \itword{torneo}, \itword{medaglia}, \itword{portiere} i \itword{marcatore}. Wśród dominujących czasowników są \itword{vincere} i \itword{conquistare}. W tym samym klastrze występują również \itword{isola} i \itword{convento}.
+Neuron (3, 7) zawiera 23 rzeczowniki. Wyróżnia się podgrupa sportowa, m.in. \itword{campionato} (mistrzostwa), \itword{torneo} (turniej), \itword{medaglia} (medal), \itword{portiere} (bramkarz) i \itword{marcatore} (strzelec). Wśród dominujących czasowników są \itword{vincere} (wygrać) i \itword{conquistare} (zdobyć). W tym samym klastrze występują również \itword{isola} (wyspa) i \itword{convento} (klasztor).
 
-W neuronie (4, 6) współwystępują terminy związane z publikacją, np. \itword{romanzo}, \itword{racconto}, \itword{articolo} i \itword{intervista}. Wśród częstych czasowników jest \itword{pubblicare}. Zbiór 29 przypisanych rzeczowników obejmuje także \itword{braccio}, \itword{monte} i \itword{chiave}.
+W neuronie (4, 6) współwystępują terminy związane z publikacją, np. \itword{romanzo} (powieść), \itword{racconto} (opowiadanie), \itword{articolo} (artykuł) i \itword{intervista} (wywiad). Wśród częstych czasowników jest \itword{pubblicare} (publikować). Zbiór 29 przypisanych rzeczowników obejmuje także \itword{braccio} (ramię), \itword{monte} (góra) i \itword{chiave} (klucz).
 
 \subsection{Ograniczenia i wnioski z etapu}
 Przeprowadzono anotację, filtrację słownictwa, budowę wektorów, własne uczenie SOM i porównanie map. Otrzymane obszary łączą rzeczowniki o podobnych profilach czasownikowych. Ich interpretację utrudniają mała liczba par, błędy anotacji, wieloznaczność lematów, dawne formy i dominacja czasowników ogólnych.

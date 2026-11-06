@@ -7,9 +7,9 @@ Frase jest aplikacją przeglądarkową do budowania prostych zdań włoskich i o
 Słownik zawiera 110 rzeczowników, 110 przymiotników i 114 czasowników. Formy osobowe pochodzą z Morph-it! oraz UniMorph Italian \cite{morphit,unimorph}. Przy każdym czasowniku zapisano formy proste, imiesłów, czasownik posiłkowy i informacje o dopuszczalnych konstrukcjach. Formy złożone powstają przez połączenie odmienionego czasownika posiłkowego z imiesłowem.
 
 \subsection{Budowa fraz i zdań}
-Generator ustala osobę, liczbę i rodzaj podmiotu, następnie dobiera formę orzeczenia i realizuje dopełnienie. Fraza rzeczownikowa uwzględnia zgodność rodzaju i liczby. Wybrane przymiotniki mogą wystąpić przed rzeczownikiem, np. \itword{la piccola amica}. Rodzajnik dobierany jest do słowa występującego bezpośrednio po nim. Aplikacja uwzględnia także formy wskazujące od \itword{questo} i dzierżawcze od \itword{mio}.
+Generator ustala osobę, liczbę i rodzaj podmiotu, następnie dobiera formę orzeczenia i realizuje dopełnienie. Fraza rzeczownikowa uwzględnia zgodność rodzaju i liczby. Wybrane przymiotniki mogą wystąpić przed rzeczownikiem, np. \itword{la piccola amica} (mała przyjaciółka). Rodzajnik dobierany jest do słowa występującego bezpośrednio po nim. Aplikacja uwzględnia także formy wskazujące od \itword{questo} (ten) i dzierżawcze od \itword{mio} (mój).
 
-W zdaniu z dopełnieniem zaimkowym zaimek zmienia pozycję zależnie od konstrukcji. W \itword{Io lo leggo} znajduje się przed czasownikiem, a w rozkazie \itword{Leggilo!} łączy się z nim. Formy zwrotne dobierają zaimek do osoby, np. \itword{io mi lavo}, \itword{tu ti lavi} i \itword{noi ci laviamo}.
+W zdaniu z dopełnieniem zaimkowym zaimek zmienia pozycję zależnie od konstrukcji. W \itword{Io lo leggo} (Czytam go) znajduje się przed czasownikiem, a w rozkazie \itword{Leggilo!} (Przeczytaj go!) łączy się z nim. Formy zwrotne dobierają zaimek do osoby, np. \itword{io mi lavo} (myję się), \itword{tu ti lavi} (myjesz się) i \itword{noi ci laviamo} (myjemy się).
 
 \subsection{Czasy, tryby i strona}
 Kreator obsługuje 15 ustawień odmiany osobowej pogrupowanych według trybu. Pytanie i przeczenie są osobnymi ustawieniami wypowiedzi. W samodzielnym congiuntivo passato aplikacja ustawia pytanie wyrażające wątpliwość. Dla strony biernej podmiot wskazuje osobę lub przedmiot poddany czynności. Generator odmienia \itword{essere} i uzgadnia imiesłów z podmiotem, np. \itword{Le lettere sono state lette}.
@@ -28,21 +28,21 @@ Imperativo & presente \\ \bottomrule
 Czasy proste dobierane są według osoby i liczby. W formach złożonych uzgodnienie imiesłowu zależy m.in. od czasownika posiłkowego i zaimka dopełnienia. Formy congiuntivo pokazano w konstrukcjach z \itword{che} lub \itword{magari}. Rozkaz dobiera formę do adresata wypowiedzi. Formy nieosobowe, takie jak bezokolicznik i imiesłów, pojawiają się jako składniki konstrukcji.
 
 \subsection{Zdania złożone}
-W trybie złożonym można połączyć dwa osobno edytowane człony w czasie presente. W każdym członie można ustawić przeczenie. Spójnik \itword{e} łączy informacje, \itword{ma} wprowadza przeciwstawienie, a \itword{perché} uzasadnienie. Kreator pokazuje oba człony i rolę spójnika.
+W trybie złożonym można połączyć dwa osobno edytowane człony w czasie presente. W każdym członie można ustawić przeczenie. Spójnik \itword{e} (i) łączy informacje, \itword{ma} (ale) wprowadza przeciwstawienie, a \itword{perché} (ponieważ) uzasadnienie. Kreator pokazuje oba człony i rolę spójnika.
 
 \subsection{Przewodnik użytkownika}
 \subsubsection{Tryb, strona i typ dopełnienia}
-W zdaniu prostym wybierz tryb w polu „Tryb czasownika”, a następnie jedną z dostępnych form. W ustawieniach zdania wybierz stronę oraz włącz pytanie lub przeczenie. Dla zaimka dopełnienia wybierz „Zaimek dopełnienia” i wskaż formę, np. \itword{lo}. Aby zbudować zdanie bierne, wybierz rzeczownik oznaczający odbiorcę czynności jako podmiot i ustaw stronę bierną. Jeśli czasownik dopuszcza obie konstrukcje, najpierw wybierz „Z dopełnieniem”. Dla podmiotu \itword{le lettere}, czasownika \itword{leggere} i czasu passato prossimo wynik to \itword{Le lettere sono state lette.}
+W zdaniu prostym wybierz tryb w polu „Tryb czasownika”, a następnie jedną z dostępnych form. W ustawieniach zdania wybierz stronę oraz włącz pytanie lub przeczenie. Dla zaimka dopełnienia wybierz „Zaimek dopełnienia” i wskaż formę, np. \itword{lo}. Aby zbudować zdanie bierne, wybierz rzeczownik oznaczający odbiorcę czynności jako podmiot i ustaw stronę bierną. Jeśli czasownik dopuszcza obie konstrukcje, najpierw wybierz „Z dopełnieniem”. Dla podmiotu \itword{le lettere}, czasownika \itword{leggere} i czasu passato prossimo wynik to \itword{Le lettere sono state lette.} (Listy zostały przeczytane.)
 
 \begin{table}[H]\centering
 \caption{Przykłady dodatkowych konstrukcji w kreatorze.}
 \begin{tabularx}{\linewidth}{lX}
 \toprule Wybór & Zdanie \\ \midrule
-Dopełnienie zaimkowe i przeczenie & \itword{Io non le ho lette.} \\
-Czasownik zwrotny i pytanie & \itword{Noi non ci siamo vestite?} \\
-Strona bierna & \itword{Le lettere sono state lette.} \\
-Rozkaz z dopełnieniem zaimkowym & \itword{Leggilo!} \\
-Tryb przypuszczający & \itword{Io leggerei il libro.} \\ \bottomrule
+Dopełnienie zaimkowe i przeczenie & \itword{Io non le ho lette.} (Nie przeczytałem ich.) \\
+Czasownik zwrotny i pytanie & \itword{Noi non ci siamo vestite?} (Czy się nie ubrałyśmy?) \\
+Strona bierna & \itword{Le lettere sono state lette.} (Listy zostały przeczytane.) \\
+Rozkaz z dopełnieniem zaimkowym & \itword{Leggilo!} (Przeczytaj go!) \\
+Tryb przypuszczający & \itword{Io leggerei il libro.} (Przeczytałbym książkę.) \\ \bottomrule
 \end{tabularx}
 \end{table}
 \rys[.72]{figures/skladnia/bierna.png}{Strona bierna w passato prossimo z objaśnieniem uzgodnienia imiesłowu.}{fig:app-passive}
@@ -53,21 +53,21 @@ Po otwarciu aplikacji wybierz tryb zdania prostego. W karcie „Kto wykonuje czy
 Następnie w karcie „Co robi?” wybierz czasownik. Jeżeli ma oba obsługiwane użycia, określ konstrukcję z dopełnieniem lub bez. W przykładzie SVO wybierz \itword{io} i \itword{mangiare}. W presente aplikacja dobierze formę \itword{mangio}.
 
 \subsubsection{Dopełnienie i podgląd SVO}
-W karcie dopełnienia wskaż \itword{mela}, liczbę pojedynczą i rodzajnik określony. Wynik powinien brzmieć \itword{Io mangio la mela.} Schemat pod zdaniem wskazuje podmiot (S), orzeczenie (V) i dopełnienie (O). Oznaczenie „Zdanie gotowe” informuje o kompletności obsługiwanej struktury.
+W karcie dopełnienia wskaż \itword{mela}, liczbę pojedynczą i rodzajnik określony. Wynik powinien brzmieć \itword{Io mangio la mela.} (Jem jabłko.) Schemat pod zdaniem wskazuje podmiot (S), orzeczenie (V) i dopełnienie (O). Oznaczenie „Zdanie gotowe” informuje o kompletności obsługiwanej struktury.
 \rys{figures/skladnia/svo.png}{Rzeczywisty widok kreatora z przykładem SVO. Zrzut przedstawia układ całej strony; szczegóły wyborów opisano w tekście.}{fig:app-svo}
 \FloatBarrier
 
 \subsubsection{Zmiana czasu i objaśnienia}
-Po wskazaniu futuro semplice dla tego samego podmiotu i dopełnienia wynik zmienia się na \itword{Io mangerò la mela.} Przycisk „Wyjaśnij formy” rozwija listę przyczyn doboru odmiany, rodzajnika i konstrukcji. Warto zmieniać pojedynczy parametr i porównywać wynik, aby oddzielić wpływ czasu od wpływu osoby lub liczby.
+Po wskazaniu futuro semplice dla tego samego podmiotu i dopełnienia wynik zmienia się na \itword{Io mangerò la mela.} (Zjem jabłko.) Przycisk „Wyjaśnij formy” rozwija listę przyczyn doboru odmiany, rodzajnika i konstrukcji. Warto zmieniać pojedynczy parametr i porównywać wynik, aby oddzielić wpływ czasu od wpływu osoby lub liczby.
 \rys[.72]{figures/skladnia/futuro.png}{Podgląd po zmianie na futuro semplice, z rozwiniętymi objaśnieniami form.}{fig:app-futuro}
 
 \subsubsection{Konstrukcja SV}
-Wybierz \itword{dormire}. W obsługiwanym użyciu znika karta dopełnienia, a zdanie w futuro semplice brzmi \itword{Io dormirò.} Podgląd schematu zawiera teraz tylko S i V. Dopełnienie jest usuwane po zmianie konstrukcji.
+Wybierz \itword{dormire}. W obsługiwanym użyciu znika karta dopełnienia, a zdanie w futuro semplice brzmi \itword{Io dormirò.} (Będę spać.) Podgląd schematu zawiera teraz tylko S i V. Dopełnienie jest usuwane po zmianie konstrukcji.
 \rys[.68]{figures/skladnia/sv_podglad.png}{Wynik konstrukcji SV. Dopełnienie nie jest wymagane i nie występuje w schemacie.}{fig:app-sv}
 \FloatBarrier
 
 \subsubsection{Łączenie dwóch zdań}
-Przełącz tryb na „Zdanie złożone”. Pierwsza część może zachować \itword{io} i \itword{dormire}, ale czas zostanie ustawiony na presente. Wybierz „Zdanie 2”, zaimek \itword{tu}, czasownik \itword{leggere} i dopełnienie \itword{il libro}. Dla spójnika \itword{e} otrzymasz \itword{Io dormo e tu leggi il libro.} Zmiana spójnika zmienia deklarowaną relację między informacjami, więc należy także ocenić sens całej wypowiedzi.
+Przełącz tryb na „Zdanie złożone”. Pierwsza część może zachować \itword{io} i \itword{dormire}, ale czas zostanie ustawiony na presente. Wybierz „Zdanie 2”, zaimek \itword{tu}, czasownik \itword{leggere} i dopełnienie \itword{il libro}. Dla spójnika \itword{e} otrzymasz \itword{Io dormo e tu leggi il libro.} (Ja śpię, a ty czytasz książkę.) Zmiana spójnika zmienia deklarowaną relację między informacjami, więc należy także ocenić sens całej wypowiedzi.
 \rys[.76]{figures/skladnia/zlozone_podglad.png}{Kompletny podgląd zdania złożonego: pierwsza część SV, druga SVO, obie w presente.}{fig:app-zlozone}
 Przycisk losowania ładuje przygotowany przykład, który można dalej edytować. Reset usuwa wybory. Odświeżenie strony rozpoczyna nowe ćwiczenie. Obsługa klawiaturą korzysta z przycisków i standardowych list wyboru.
 \FloatBarrier

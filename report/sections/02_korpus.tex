@@ -22,12 +22,12 @@ Wśród książek są m.in. \itword{Le avventure di Pinocchio}, \itword{Fino a D
 \subsection{Czyszczenie i tokenizacja}
 Czyszczenie obejmuje normalizację Unicode do NFC, ujednolicenie apostrofów, zamianę liter na małe, usunięcie adresów internetowych, e-maili i rozpoznanych znaczników oraz tokenizację wyrażeniami regularnymi. Domyślny filtr dopuszcza litery alfabetu łacińskiego i określone znaki diakrytyczne. Ciąg zawierający znaki spoza przyjętego alfabetu jest odrzucany w całości.
 
-Przetwarzanie usuwa liczby i interpunkcję z wejścia analizy statystycznej, ale nie przeprowadza klasyfikacji części mowy ani lematyzacji. Formy \itword{ragazza} i \itword{ragazze} są więc odrębnymi typami. Filtr alfabetu nie rozpoznaje języka: niemieckie i angielskie słowa zapisane dopuszczonymi literami mogą pozostać. Tak samo pozostają niektóre etykiety redakcyjne i fragmenty bibliografii.
+Przetwarzanie usuwa liczby i interpunkcję z wejścia analizy statystycznej, ale nie przeprowadza klasyfikacji części mowy ani lematyzacji. Formy \itword{ragazza} (dziewczyna) i \itword{ragazze} (dziewczyny) są więc odrębnymi typami. Filtr alfabetu nie rozpoznaje języka: niemieckie i angielskie słowa zapisane dopuszczonymi literami mogą pozostać. Tak samo pozostają niektóre etykiety redakcyjne i fragmenty bibliografii.
 
 Liczba tokenów może być większa od przybliżonej liczby słów przed czyszczeniem. Wyrażenie rozdzielone apostrofem lub znakiem interpunkcyjnym może utworzyć kilka tokenów. Wyjaśnia to wzrost liczby elementów w części literackiej w tabeli~\ref{tab:raw}.
 
 \subsection{Apostrofy i definicja słowa}
-W wariancie \texttt{split}, użytym w głównych obliczeniach statystycznych, \itword{l'anno} rozdzielane jest na \itword{l'} i \itword{anno}. W wariancie \texttt{keep} pozostaje jednym tokenem. Elementy takie jak \itword{l'}, \itword{d'} i \itword{dell'} są fragmentami elizji powstałymi w tokenizacji.
+W wariancie \texttt{split}, użytym w głównych obliczeniach statystycznych, \itword{l'anno} (rok) rozdzielane jest na \itword{l'} i \itword{anno}. W wariancie \texttt{keep} pozostaje jednym tokenem. Elementy takie jak \itword{l'}, \itword{d'} i \itword{dell'} są fragmentami elizji powstałymi w tokenizacji.
 
 \begin{table}[H]\centering\caption{Wpływ trybu apostrofów na wielkość korpusu.}\label{tab:apostrof}
 \begin{tabular}{lrr}\toprule Tryb & Tokeny $N$ & Typy $V$\\\midrule
