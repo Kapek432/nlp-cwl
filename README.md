@@ -39,4 +39,4 @@ npm run build
 npm run preview
 ```
 
-`npm run build` tworzy wersję produkcyjną w `dist/`, a `npm run preview` udostępnia ją lokalnie. Szczegóły opisano w [raporcie weryfikacji aplikacji](cwl/kreator-zdan/docs/weryfikacja.md).
+`npm run build` tworzy wersję produkcyjną w `dist/`, a `npm run preview` udostępnia ją lokalnie.

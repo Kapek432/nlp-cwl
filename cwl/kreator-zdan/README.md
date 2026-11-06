@@ -41,7 +41,6 @@ npm run preview
 
 - [Przewodnik użytkownika ze zrzutami](docs/przewodnik.md).
 - [Źródła językowe, licencje i zakres weryfikacji](docs/zrodla-jezykowe.md).
-- [Raport sprawdzenia aplikacji](docs/weryfikacja.md).
 
 ![Kreator zdań na komputerze](docs/screenshots/desktop.png)
 
