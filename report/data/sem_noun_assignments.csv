@@ -1,1001 +1,1001 @@
 noun,corpus_frequency,observations,nonzero_features,status,row,col
-anno,1133,44,12,co najmniej 5 obserwacji,0,1
-giorno,731,14,8,co najmniej 5 obserwacji,1,4
-parte,718,89,22,co najmniej 5 obserwacji,2,7
-fonti,622,4,3,1-4 obserwacje,0,8
-tempo,616,27,13,co najmniej 5 obserwacji,3,2
-uomo,568,29,16,co najmniej 5 obserwacji,1,6
-volta,548,6,6,co najmniej 5 obserwacji,4,0
-casa,547,11,7,co najmniej 5 obserwacji,2,5
-cosa,499,88,22,co najmniej 5 obserwacji,2,6
-punto,437,33,14,co najmniej 5 obserwacji,0,4
-vita,432,32,16,co najmniej 5 obserwacji,5,1
+anno,1133,44,12,co najmniej 5 obserwacji,0,0
+giorno,731,14,8,co najmniej 5 obserwacji,3,9
+parte,718,89,22,co najmniej 5 obserwacji,0,6
+fonti,622,4,3,1-4 obserwacje,0,9
+tempo,616,27,13,co najmniej 5 obserwacji,1,1
+uomo,568,29,16,co najmniej 5 obserwacji,2,9
+volta,548,6,6,co najmniej 5 obserwacji,3,0
+casa,547,11,7,co najmniej 5 obserwacji,3,9
+cosa,499,88,22,co najmniej 5 obserwacji,2,9
+punto,437,33,14,co najmniej 5 obserwacji,2,1
+vita,432,32,16,co najmniej 5 obserwacji,3,0
 mondo,428,16,12,co najmniej 5 obserwacji,0,3
-mano,427,29,14,co najmniej 5 obserwacji,6,1
-nome,379,92,26,co najmniej 5 obserwacji,4,1
-parola,375,43,17,co najmniej 5 obserwacji,4,2
-signore,371,14,10,co najmniej 5 obserwacji,2,7
-ora,348,9,6,co najmniej 5 obserwacji,9,1
+mano,427,29,14,co najmniej 5 obserwacji,0,5
+nome,379,92,26,co najmniej 5 obserwacji,0,4
+parola,375,43,17,co najmniej 5 obserwacji,2,2
+signore,371,14,10,co najmniej 5 obserwacji,0,7
+ora,348,9,6,co najmniej 5 obserwacji,4,9
 occhio,342,44,12,co najmniej 5 obserwacji,0,3
-donna,338,24,9,co najmniej 5 obserwacji,2,3
-voce,334,30,18,co najmniej 5 obserwacji,4,2
-regia,332,0,0,brak danych,,
-persona,330,25,13,co najmniej 5 obserwacji,8,3
-città,321,13,11,co najmniej 5 obserwacji,7,1
-presidente,319,6,5,co najmniej 5 obserwacji,7,5
-paese,301,14,7,co najmniej 5 obserwacji,9,2
-opera,300,17,13,co najmniej 5 obserwacji,8,1
-caso,294,7,6,co najmniej 5 obserwacji,8,9
-famiglia,291,14,10,co najmniej 5 obserwacji,4,2
-maggio,291,0,0,brak danych,,
-modo,288,19,6,co najmniej 5 obserwacji,4,1
-padre,283,12,8,co najmniej 5 obserwacji,0,4
-serie,283,18,12,co najmniej 5 obserwacji,2,5
-gruppo,280,16,12,co najmniej 5 obserwacji,5,6
-storia,275,12,7,co najmniej 5 obserwacji,2,2
-progetto,271,6,6,co najmniej 5 obserwacji,9,3
-fine,270,15,8,co najmniej 5 obserwacji,2,6
-stato,265,6,4,co najmniej 5 obserwacji,4,5
-lavoro,260,24,15,co najmniej 5 obserwacji,5,2
-morte,259,31,12,co najmniej 5 obserwacji,7,7
-capo,257,24,10,co najmniej 5 obserwacji,0,7
-libro,253,35,19,co najmniej 5 obserwacji,9,4
-mezzo,253,9,6,co najmniej 5 obserwacji,4,1
-re,249,4,4,1-4 obserwacje,1,3
+donna,338,24,9,co najmniej 5 obserwacji,1,3
+voce,334,30,18,co najmniej 5 obserwacji,2,2
+persona,330,25,13,co najmniej 5 obserwacji,4,8
+città,321,13,11,co najmniej 5 obserwacji,1,3
+presidente,319,6,5,co najmniej 5 obserwacji,4,1
+paese,301,14,7,co najmniej 5 obserwacji,4,7
+opera,300,17,13,co najmniej 5 obserwacji,3,9
+caso,294,7,6,co najmniej 5 obserwacji,0,6
+famiglia,291,14,10,co najmniej 5 obserwacji,2,2
+modo,288,19,6,co najmniej 5 obserwacji,2,1
+padre,283,12,8,co najmniej 5 obserwacji,3,9
+serie,283,18,12,co najmniej 5 obserwacji,2,8
+gruppo,280,16,12,co najmniej 5 obserwacji,4,6
+storia,275,12,7,co najmniej 5 obserwacji,0,3
+progetto,271,6,6,co najmniej 5 obserwacji,4,7
+fine,270,15,8,co najmniej 5 obserwacji,2,9
+stato,265,6,4,co najmniej 5 obserwacji,4,2
+lavoro,260,24,15,co najmniej 5 obserwacji,3,2
+morte,259,31,12,co najmniej 5 obserwacji,4,8
+capo,257,24,10,co najmniej 5 obserwacji,1,9
+libro,253,35,19,co najmniej 5 obserwacji,4,7
+mezzo,253,9,6,co najmniej 5 obserwacji,2,1
+re,249,4,4,1-4 obserwacje,1,2
 amore,248,15,13,co najmniej 5 obserwacji,0,3
-terra,246,6,6,co najmniej 5 obserwacji,3,3
-giornata,242,25,3,co najmniej 5 obserwacji,9,8
-via,242,16,8,co najmniej 5 obserwacji,9,9
-ottobre,241,0,0,brak danych,,
-repubblica,240,13,9,co najmniej 5 obserwacji,3,3
-strada,239,13,8,co najmniej 5 obserwacji,2,7
-rete,238,21,10,co najmniej 5 obserwacji,9,7
-vincitore,238,2,2,1-4 obserwacje,1,1
-momento,237,6,4,co najmniej 5 obserwacji,0,3
-arte,232,7,7,co najmniej 5 obserwacji,3,8
-forza,232,23,10,co najmniej 5 obserwacji,0,4
-scuola,232,13,11,co najmniej 5 obserwacji,2,6
-amico,230,7,6,co najmniej 5 obserwacji,1,6
-fatto,230,15,10,co najmniej 5 obserwacji,3,2
-governo,229,9,8,co najmniej 5 obserwacji,8,2
-figlio,228,30,9,co najmniej 5 obserwacji,3,0
-settembre,228,0,0,brak danych,,
-aprile,226,0,0,brak danych,,
-ragazzo,226,11,9,co najmniej 5 obserwacji,0,4
-squadra,223,10,7,co najmniej 5 obserwacji,9,2
-secolo,222,1,1,1-4 obserwacje,0,9
-madre,218,11,8,co najmniej 5 obserwacji,9,3
-acqua,217,2,2,1-4 obserwacje,8,2
-novembre,217,0,0,brak danych,,
-marzo,216,0,0,brak danych,,
-sistema,216,12,9,co najmniej 5 obserwacji,2,1
-causa,213,6,6,co najmniej 5 obserwacji,6,9
-dio,211,0,0,brak danych,,
-cuore,210,15,7,co najmniej 5 obserwacji,0,1
-febbraio,209,0,0,brak danych,,
-collegamento,206,6,6,co najmniej 5 obserwacji,6,6
-classifica,204,2,2,1-4 obserwacje,6,9
+terra,246,6,6,co najmniej 5 obserwacji,1,2
+giornata,242,25,3,co najmniej 5 obserwacji,1,5
+via,242,16,8,co najmniej 5 obserwacji,0,5
+repubblica,240,13,9,co najmniej 5 obserwacji,0,3
+strada,239,13,8,co najmniej 5 obserwacji,0,7
+rete,238,21,10,co najmniej 5 obserwacji,4,3
+vincitore,238,2,2,1-4 obserwacje,0,1
+momento,237,6,4,co najmniej 5 obserwacji,1,2
+arte,232,7,7,co najmniej 5 obserwacji,1,7
+forza,232,23,10,co najmniej 5 obserwacji,1,1
+scuola,232,13,11,co najmniej 5 obserwacji,2,8
+amico,230,7,6,co najmniej 5 obserwacji,2,2
+fatto,230,15,10,co najmniej 5 obserwacji,1,3
+governo,229,9,8,co najmniej 5 obserwacji,0,4
+figlio,228,30,9,co najmniej 5 obserwacji,2,0
+ragazzo,226,11,9,co najmniej 5 obserwacji,2,0
+squadra,223,10,7,co najmniej 5 obserwacji,0,5
+madre,218,11,8,co najmniej 5 obserwacji,4,8
+acqua,217,2,2,1-4 obserwacje,2,4
+sistema,216,12,9,co najmniej 5 obserwacji,1,2
+causa,213,6,6,co najmniej 5 obserwacji,3,7
+cuore,210,15,7,co najmniej 5 obserwacji,0,0
+collegamento,206,6,6,co najmniej 5 obserwacji,4,4
+classifica,204,2,2,1-4 obserwacje,3,7
 notte,204,3,2,1-4 obserwacje,0,9
-numero,204,25,15,co najmniej 5 obserwacji,0,4
-testa,204,17,8,co najmniej 5 obserwacji,3,4
-chiesa,202,2,2,1-4 obserwacje,7,9
-mese,201,1,1,1-4 obserwacje,0,0
-lingua,200,9,8,co najmniej 5 obserwacji,9,5
-agosto,199,0,0,brak danych,,
-forma,199,22,10,co najmniej 5 obserwacji,4,1
-esempio,198,9,5,co najmniej 5 obserwacji,0,6
-guerra,198,3,3,1-4 obserwacje,4,9
-euro,197,5,3,co najmniej 5 obserwacji,5,9
-gennaio,196,0,0,brak danych,,
-film,195,5,3,co najmniej 5 obserwacji,3,7
-diritto,192,25,6,co najmniej 5 obserwacji,2,1
-giugno,187,0,0,brak danych,,
-posto,186,25,11,co najmniej 5 obserwacji,2,6
-reti,186,0,0,brak danych,,
-luglio,183,0,0,brak danych,,
-campo,182,3,3,1-4 obserwacje,7,9
-dicembre,181,0,0,brak danych,,
-studio,181,15,13,co najmniej 5 obserwacji,8,8
-pensiero,180,13,7,co najmniej 5 obserwacji,4,0
-ministro,178,1,1,1-4 obserwacje,8,7
-calcio,177,3,3,1-4 obserwacje,6,0
-anima,174,16,15,co najmniej 5 obserwacji,8,2
-partita,174,25,10,co najmniej 5 obserwacji,0,3
+numero,204,25,15,co najmniej 5 obserwacji,3,9
+testa,204,17,8,co najmniej 5 obserwacji,0,4
+chiesa,202,2,2,1-4 obserwacje,2,6
+lingua,200,9,8,co najmniej 5 obserwacji,1,3
+forma,199,22,10,co najmniej 5 obserwacji,2,1
+esempio,198,9,5,co najmniej 5 obserwacji,1,9
+guerra,198,3,3,1-4 obserwacje,2,8
+euro,197,5,3,co najmniej 5 obserwacji,4,7
+film,195,5,3,co najmniej 5 obserwacji,1,7
+diritto,192,25,6,co najmniej 5 obserwacji,1,1
+posto,186,25,11,co najmniej 5 obserwacji,0,6
+campo,182,3,3,1-4 obserwacje,2,6
+studio,181,15,13,co najmniej 5 obserwacji,0,6
+pensiero,180,13,7,co najmniej 5 obserwacji,2,0
+calcio,177,3,3,1-4 obserwacje,4,0
+anima,174,16,15,co najmniej 5 obserwacji,4,8
+partita,174,25,10,co najmniej 5 obserwacji,1,2
 moglie,172,17,8,co najmniej 5 obserwacji,0,4
 seguito,171,4,1,1-4 obserwacje,0,9
-legge,170,11,6,co najmniej 5 obserwacji,4,0
-vittoria,164,13,9,co najmniej 5 obserwacji,8,0
-corpo,163,4,3,1-4 obserwacje,9,0
-risultato,163,27,11,co najmniej 5 obserwacji,6,2
-stella,163,4,2,1-4 obserwacje,9,0
-enciclopedia,159,12,6,co najmniej 5 obserwacji,9,5
-fratello,158,10,8,co najmniej 5 obserwacji,2,5
-società,158,6,5,co najmniej 5 obserwacji,6,1
-versione,158,13,9,co najmniej 5 obserwacji,2,3
-chilometro,156,3,3,1-4 obserwacje,2,9
-senso,155,20,5,co najmniej 5 obserwacji,4,0
-consiglio,154,18,10,co najmniej 5 obserwacji,5,0
-titolo,154,22,8,co najmniej 5 obserwacji,5,9
-servizio,153,12,7,co najmniej 5 obserwacji,4,7
-autore,152,3,2,1-4 obserwacje,8,3
-oro,152,11,4,co najmniej 5 obserwacji,5,9
-ordine,150,10,7,co najmniej 5 obserwacji,5,0
-figliuolo,149,14,10,co najmniej 5 obserwacji,2,5
-fuoco,148,25,7,co najmniej 5 obserwacji,9,9
-finale,147,8,6,co najmniej 5 obserwacji,4,5
-termine,147,6,4,co najmniej 5 obserwacji,5,7
-centro,146,5,5,co najmniej 5 obserwacji,4,9
-corso,146,1,1,1-4 obserwacje,0,9
-grazie,146,0,0,brak danych,,
-interno,146,0,0,brak danych,,
-sera,145,0,0,brak danych,,
-bambino,144,6,5,co najmniej 5 obserwacji,8,3
+legge,170,11,6,co najmniej 5 obserwacji,3,0
+vittoria,164,13,9,co najmniej 5 obserwacji,4,9
+corpo,163,4,3,1-4 obserwacje,4,9
+risultato,163,27,11,co najmniej 5 obserwacji,4,1
+stella,163,4,2,1-4 obserwacje,4,9
+enciclopedia,159,12,6,co najmniej 5 obserwacji,3,8
+fratello,158,10,8,co najmniej 5 obserwacji,2,9
+società,158,6,5,co najmniej 5 obserwacji,1,7
+versione,158,13,9,co najmniej 5 obserwacji,1,3
+chilometro,156,3,3,1-4 obserwacje,0,8
+senso,155,20,5,co najmniej 5 obserwacji,2,0
+consiglio,154,18,10,co najmniej 5 obserwacji,3,0
+titolo,154,22,8,co najmniej 5 obserwacji,0,4
+servizio,153,12,7,co najmniej 5 obserwacji,1,7
+autore,152,3,2,1-4 obserwacje,4,4
+oro,152,11,4,co najmniej 5 obserwacji,4,7
+ordine,150,10,7,co najmniej 5 obserwacji,4,0
+figliuolo,149,14,10,co najmniej 5 obserwacji,3,9
+fuoco,148,25,7,co najmniej 5 obserwacji,0,6
+finale,147,8,6,co najmniej 5 obserwacji,4,2
+termine,147,6,4,co najmniej 5 obserwacji,1,3
+centro,146,5,5,co najmniej 5 obserwacji,2,8
+bambino,144,6,5,co najmniej 5 obserwacji,4,5
 porta,141,15,5,co najmniej 5 obserwacji,0,3
-produzione,141,2,2,1-4 obserwacje,7,9
-specie,141,12,10,co najmniej 5 obserwacji,4,1
-luce,140,11,8,co najmniej 5 obserwacji,0,4
-minuto,139,3,3,1-4 obserwacje,4,5
-cielo,138,7,4,co najmniej 5 obserwacji,1,6
-base,137,5,5,co najmniej 5 obserwacji,4,2
-idea,137,26,11,co najmniej 5 obserwacji,3,0
-piano,137,7,7,co najmniej 5 obserwacji,8,1
-milione,136,14,11,co najmniej 5 obserwacji,3,4
-passo,136,20,9,co najmniej 5 obserwacji,1,8
-burattino,135,14,6,co najmniej 5 obserwacji,2,7
-campionato,134,6,4,co najmniej 5 obserwacji,5,9
-episodio,133,2,2,1-4 obserwacje,8,6
-luogo,133,14,4,co najmniej 5 obserwacji,0,1
-morto,132,12,7,co najmniej 5 obserwacji,1,5
-polizia,132,3,3,1-4 obserwacje,2,1
-sito,132,2,2,1-4 obserwacje,0,2
-gente,131,8,8,co najmniej 5 obserwacji,5,3
-inizio,131,18,5,co najmniej 5 obserwacji,4,0
-partito,130,4,3,1-4 obserwacje,3,2
-sviluppo,130,4,4,1-4 obserwacje,2,2
-attività,129,18,13,co najmniej 5 obserwacji,3,3
-tipo,128,7,6,co najmniej 5 obserwacji,5,7
-giovane,127,9,6,co najmniej 5 obserwacji,9,0
-ragione,127,33,7,co najmniej 5 obserwacji,3,0
-edizione,126,6,4,co najmniej 5 obserwacji,5,9
-memoria,126,7,5,co najmniej 5 obserwacji,1,5
-notizia,126,26,9,co najmniej 5 obserwacji,5,0
-popolo,126,1,1,1-4 obserwacje,4,7
-problema,126,12,7,co najmniej 5 obserwacji,1,0
-faccia,125,15,8,co najmniej 5 obserwacji,0,3
-programma,125,9,7,co najmniej 5 obserwacji,7,9
-area,124,2,2,1-4 obserwacje,2,0
-bocca,124,15,7,co najmniej 5 obserwacji,0,3
-turno,124,8,3,co najmniej 5 obserwacji,4,6
-album,123,6,5,co najmniej 5 obserwacji,9,7
-uso,123,9,5,co najmniej 5 obserwacji,0,7
-camera,122,6,6,co najmniej 5 obserwacji,4,2
-colpo,122,7,4,co najmniej 5 obserwacji,3,9
-compagno,122,6,6,co najmniej 5 obserwacji,8,1
-elemento,122,11,10,co najmniej 5 obserwacji,3,7
-periodo,122,3,3,1-4 obserwacje,0,3
-piede,122,9,4,co najmniej 5 obserwacji,6,3
-stagione,122,1,1,1-4 obserwacje,7,6
-gara,121,6,4,co najmniej 5 obserwacji,4,9
-braccio,120,2,2,1-4 obserwacje,8,2
+produzione,141,2,2,1-4 obserwacje,2,6
+specie,141,12,10,co najmniej 5 obserwacji,2,1
+luce,140,11,8,co najmniej 5 obserwacji,3,9
+minuto,139,3,3,1-4 obserwacje,4,2
+cielo,138,7,4,co najmniej 5 obserwacji,2,9
+base,137,5,5,co najmniej 5 obserwacji,2,2
+idea,137,26,11,co najmniej 5 obserwacji,2,0
+piano,137,7,7,co najmniej 5 obserwacji,4,9
+milione,136,14,11,co najmniej 5 obserwacji,4,2
+passo,136,20,9,co najmniej 5 obserwacji,0,8
+burattino,135,14,6,co najmniej 5 obserwacji,0,6
+campionato,134,6,4,co najmniej 5 obserwacji,3,7
+episodio,133,2,2,1-4 obserwacje,2,5
+luogo,133,14,4,co najmniej 5 obserwacji,1,0
+morto,132,12,7,co najmniej 5 obserwacji,2,8
+polizia,132,3,3,1-4 obserwacje,0,2
+sito,132,2,2,1-4 obserwacje,0,0
+gente,131,8,8,co najmniej 5 obserwacji,4,8
+inizio,131,18,5,co najmniej 5 obserwacji,2,0
+partito,130,4,3,1-4 obserwacje,2,2
+sviluppo,130,4,4,1-4 obserwacje,0,3
+attività,129,18,13,co najmniej 5 obserwacji,0,3
+tipo,128,7,6,co najmniej 5 obserwacji,4,4
+giovane,127,9,6,co najmniej 5 obserwacji,4,9
+ragione,127,33,7,co najmniej 5 obserwacji,2,0
+edizione,126,6,4,co najmniej 5 obserwacji,3,7
+memoria,126,7,5,co najmniej 5 obserwacji,2,9
+notizia,126,26,9,co najmniej 5 obserwacji,3,0
+problema,126,12,7,co najmniej 5 obserwacji,0,1
+faccia,125,15,8,co najmniej 5 obserwacji,3,9
+programma,125,9,7,co najmniej 5 obserwacji,2,8
+area,124,2,2,1-4 obserwacje,1,0
+bocca,124,15,7,co najmniej 5 obserwacji,1,1
+turno,124,8,3,co najmniej 5 obserwacji,3,6
+album,123,6,5,co najmniej 5 obserwacji,4,4
+uso,123,9,5,co najmniej 5 obserwacji,1,9
+camera,122,6,6,co najmniej 5 obserwacji,2,2
+colpo,122,7,4,co najmniej 5 obserwacji,0,8
+compagno,122,6,6,co najmniej 5 obserwacji,4,9
+elemento,122,11,10,co najmniej 5 obserwacji,4,6
+periodo,122,3,3,1-4 obserwacje,0,2
+piede,122,9,4,co najmniej 5 obserwacji,2,3
+gara,121,6,4,co najmniej 5 obserwacji,2,7
+braccio,120,2,2,1-4 obserwacje,4,6
 natura,120,2,1,1-4 obserwacje,0,0
-incontro,119,17,10,co najmniej 5 obserwacji,5,9
-posizione,119,17,8,co najmniej 5 obserwacji,4,5
-valore,119,20,7,co najmniej 5 obserwacji,3,0
-aria,118,11,5,co najmniej 5 obserwacji,3,0
-libertà,118,5,3,co najmniej 5 obserwacji,7,1
-linea,118,8,7,co najmniej 5 obserwacji,5,6
-territorio,118,6,5,co najmniej 5 obserwacji,8,1
-voto,118,29,10,co najmniej 5 obserwacji,2,5
-informazione,117,25,10,co najmniej 5 obserwacji,6,1
-isola,117,6,4,co najmniej 5 obserwacji,8,2
-pittore,117,3,3,1-4 obserwacje,3,8
-ruolo,117,29,11,co najmniej 5 obserwacji,3,1
-cortometraggio,115,3,2,1-4 obserwacje,9,7
-gioco,115,7,7,co najmniej 5 obserwacji,7,3
-segno,113,16,10,co najmniej 5 obserwacji,7,0
-grado,112,1,1,1-4 obserwacje,9,7
-italiano,112,4,4,1-4 obserwacje,9,3
+incontro,119,17,10,co najmniej 5 obserwacji,2,8
+posizione,119,17,8,co najmniej 5 obserwacji,4,2
+valore,119,20,7,co najmniej 5 obserwacji,2,0
+aria,118,11,5,co najmniej 5 obserwacji,2,0
+libertà,118,5,3,co najmniej 5 obserwacji,4,1
+linea,118,8,7,co najmniej 5 obserwacji,4,2
+territorio,118,6,5,co najmniej 5 obserwacji,4,8
+voto,118,29,10,co najmniej 5 obserwacji,1,6
+informazione,117,25,10,co najmniej 5 obserwacji,4,0
+isola,117,6,4,co najmniej 5 obserwacji,3,7
+pittore,117,3,3,1-4 obserwacje,0,7
+ruolo,117,29,11,co najmniej 5 obserwacji,2,1
+cortometraggio,115,3,2,1-4 obserwacje,3,4
+gioco,115,7,7,co najmniej 5 obserwacji,1,7
+segno,113,16,10,co najmniej 5 obserwacji,2,9
+italiano,112,4,4,1-4 obserwacje,4,7
 ritorno,112,14,2,co najmniej 5 obserwacji,0,9
-atto,111,18,8,co najmniej 5 obserwacji,2,9
-effetto,111,20,9,co najmniej 5 obserwacji,2,5
-rivoluzione,111,4,4,1-4 obserwacje,4,9
-successo,111,13,7,co najmniej 5 obserwacji,2,4
-vantaggio,111,18,7,co najmniej 5 obserwacji,4,2
-ninfa,110,5,4,co najmniej 5 obserwacji,5,3
-ricerca,110,5,3,co najmniej 5 obserwacji,0,8
-sole,110,2,2,1-4 obserwacje,9,0
-marito,109,8,7,co najmniej 5 obserwacji,0,4
-brano,108,4,3,1-4 obserwacje,9,5
-condizione,108,7,7,co najmniej 5 obserwacji,9,1
-presenza,108,5,4,co najmniej 5 obserwacji,8,0
-zona,108,3,3,1-4 obserwacje,2,3
-genere,107,3,3,1-4 obserwacje,8,4
-prete,107,4,4,1-4 obserwacje,3,8
-vittima,107,6,6,co najmniej 5 obserwacji,1,5
-religione,104,3,3,1-4 obserwacje,2,2
-testo,104,7,7,co najmniej 5 obserwacji,3,8
-figura,103,14,7,co najmniej 5 obserwacji,0,6
-fronte,103,10,5,co najmniej 5 obserwacji,0,7
-cavallo,102,2,2,1-4 obserwacje,8,7
-discorso,102,11,6,co najmniej 5 obserwacji,2,7
-elezione,102,5,3,co najmniej 5 obserwacji,4,9
+atto,111,18,8,co najmniej 5 obserwacji,0,8
+effetto,111,20,9,co najmniej 5 obserwacji,2,9
+rivoluzione,111,4,4,1-4 obserwacje,2,8
+successo,111,13,7,co najmniej 5 obserwacji,0,3
+vantaggio,111,18,7,co najmniej 5 obserwacji,2,2
+ninfa,110,5,4,co najmniej 5 obserwacji,3,3
+ricerca,110,5,3,co najmniej 5 obserwacji,0,9
+sole,110,2,2,1-4 obserwacje,4,9
+marito,109,8,7,co najmniej 5 obserwacji,3,9
+brano,108,4,3,1-4 obserwacje,2,6
+condizione,108,7,7,co najmniej 5 obserwacji,4,9
+presenza,108,5,4,co najmniej 5 obserwacji,4,9
+zona,108,3,3,1-4 obserwacje,0,2
+genere,107,3,3,1-4 obserwacje,4,4
+prete,107,4,4,1-4 obserwacje,0,7
+vittima,107,6,6,co najmniej 5 obserwacji,2,9
+religione,104,3,3,1-4 obserwacje,1,2
+testo,104,7,7,co najmniej 5 obserwacji,1,7
+figura,103,14,7,co najmniej 5 obserwacji,2,9
+fronte,103,10,5,co najmniej 5 obserwacji,1,9
+cavallo,102,2,2,1-4 obserwacje,3,5
+discorso,102,11,6,co najmniej 5 obserwacji,1,7
+elezione,102,5,3,co najmniej 5 obserwacji,3,8
 età,102,5,2,co najmniej 5 obserwacji,0,0
-lettera,102,23,9,co najmniej 5 obserwacji,9,4
-soldato,102,4,4,1-4 obserwacje,6,3
-animale,101,9,4,co najmniej 5 obserwacji,9,3
-battaglia,101,5,5,co najmniej 5 obserwacji,6,1
-immagine,101,7,6,co najmniej 5 obserwacji,6,1
-regno,101,5,5,co najmniej 5 obserwacji,4,2
-mattina,100,3,3,1-4 obserwacje,2,2
-spirito,100,6,6,co najmniej 5 obserwacji,9,1
-viso,100,12,8,co najmniej 5 obserwacji,0,4
-all,99,0,0,brak danych,,
-azione,99,6,4,co najmniej 5 obserwacji,1,9
-dolore,99,7,6,co najmniej 5 obserwacji,3,0
-mercato,99,4,4,1-4 obserwacje,4,5
-stanza,99,2,2,1-4 obserwacje,2,0
-volume,99,7,5,co najmniej 5 obserwacji,2,1
-bene,98,10,7,co najmniej 5 obserwacji,1,6
-fondo,98,5,5,co najmniej 5 obserwacji,2,2
-università,98,0,0,brak danych,,
-arbitro,97,0,0,brak danych,,
-paura,97,35,6,co najmniej 5 obserwacji,0,5
-settimana,97,5,2,co najmniej 5 obserwacji,4,5
-situazione,97,4,4,1-4 obserwacje,3,7
-occasione,96,12,3,co najmniej 5 obserwacji,1,0
-particolare,96,1,1,1-4 obserwacje,6,3
-attore,95,2,2,1-4 obserwacje,1,8
+lettera,102,23,9,co najmniej 5 obserwacji,1,4
+soldato,102,4,4,1-4 obserwacje,2,4
+animale,101,9,4,co najmniej 5 obserwacji,4,7
+battaglia,101,5,5,co najmniej 5 obserwacji,1,7
+immagine,101,7,6,co najmniej 5 obserwacji,1,5
+regno,101,5,5,co najmniej 5 obserwacji,2,2
+mattina,100,3,3,1-4 obserwacje,0,2
+spirito,100,6,6,co najmniej 5 obserwacji,4,9
+viso,100,12,8,co najmniej 5 obserwacji,2,0
+azione,99,6,4,co najmniej 5 obserwacji,0,9
+dolore,99,7,6,co najmniej 5 obserwacji,2,0
+mercato,99,4,4,1-4 obserwacje,4,2
+stanza,99,2,2,1-4 obserwacje,1,0
+volume,99,7,5,co najmniej 5 obserwacji,1,2
+bene,98,10,7,co najmniej 5 obserwacji,2,9
+fondo,98,5,5,co najmniej 5 obserwacji,1,3
+paura,97,35,6,co najmniej 5 obserwacji,1,0
+settimana,97,5,2,co najmniej 5 obserwacji,4,2
+situazione,97,4,4,1-4 obserwacje,0,6
+occasione,96,12,3,co najmniej 5 obserwacji,0,0
+attore,95,2,2,1-4 obserwacje,0,9
 fase,95,6,5,co najmniej 5 obserwacji,0,3
-mare,95,3,3,1-4 obserwacje,8,5
-onore,95,20,7,co najmniej 5 obserwacji,0,6
-spalla,95,4,3,1-4 obserwacje,1,3
-animo,94,8,6,co najmniej 5 obserwacji,0,5
-associazione,94,4,3,1-4 obserwacje,3,8
-origine,94,16,5,co najmniej 5 obserwacji,4,0
-movimento,93,5,4,co najmniej 5 obserwacji,0,6
-conto,92,42,7,co najmniej 5 obserwacji,2,6
-monte,92,3,3,1-4 obserwacje,5,6
-bibliografia,91,2,2,1-4 obserwacje,7,0
-colore,91,4,3,1-4 obserwacje,0,3
+mare,95,3,3,1-4 obserwacje,3,5
+onore,95,20,7,co najmniej 5 obserwacji,2,9
+spalla,95,4,3,1-4 obserwacje,1,2
+animo,94,8,6,co najmniej 5 obserwacji,1,1
+associazione,94,4,3,1-4 obserwacje,1,7
+origine,94,16,5,co najmniej 5 obserwacji,3,0
+movimento,93,5,4,co najmniej 5 obserwacji,1,9
+conto,92,42,7,co najmniej 5 obserwacji,2,8
+monte,92,3,3,1-4 obserwacje,4,6
+bibliografia,91,2,2,1-4 obserwacje,4,0
+colore,91,4,3,1-4 obserwacje,1,1
 letto,91,2,1,1-4 obserwacje,0,0
-scena,91,5,5,co najmniej 5 obserwacji,3,8
+scena,91,5,5,co najmniej 5 obserwacji,1,7
 festa,90,10,4,co najmniej 5 obserwacji,0,9
-oggetto,90,10,10,co najmniej 5 obserwacji,3,7
-sabato,90,0,0,brak danych,,
-pagina,89,10,8,co najmniej 5 obserwacji,5,3
-rapporto,89,6,2,co najmniej 5 obserwacji,1,0
-voci,89,0,0,brak danych,,
-pena,88,7,6,co najmniej 5 obserwacji,1,3
-romanzo,88,4,3,1-4 obserwacje,9,6
-sicurezza,88,2,2,1-4 obserwacje,6,0
-fonte,87,3,2,1-4 obserwacje,6,0
-prova,87,12,8,co najmniej 5 obserwacji,6,1
-unità,87,5,5,co najmniej 5 obserwacji,9,7
-compagnia,86,5,5,co najmniej 5 obserwacji,2,7
-cura,86,4,3,1-4 obserwacje,9,9
-dato,86,6,6,co najmniej 5 obserwacji,5,3
-nave,86,2,2,1-4 obserwacje,4,5
-regione,86,1,1,1-4 obserwacje,4,4
+oggetto,90,10,10,co najmniej 5 obserwacji,0,6
+pagina,89,10,8,co najmniej 5 obserwacji,4,8
+rapporto,89,6,2,co najmniej 5 obserwacji,0,0
+pena,88,7,6,co najmniej 5 obserwacji,0,2
+romanzo,88,4,3,1-4 obserwacje,4,6
+sicurezza,88,2,2,1-4 obserwacje,4,0
+fonte,87,3,2,1-4 obserwacje,4,0
+prova,87,12,8,co najmniej 5 obserwacji,0,7
+unità,87,5,5,co najmniej 5 obserwacji,2,5
+compagnia,86,5,5,co najmniej 5 obserwacji,1,7
+cura,86,4,3,1-4 obserwacje,0,5
+dato,86,6,6,co najmniej 5 obserwacji,3,3
+nave,86,2,2,1-4 obserwacje,4,2
 bisogno,85,36,4,co najmniej 5 obserwacji,0,0
-cinema,85,4,3,1-4 obserwacje,2,7
-concorso,85,1,1,1-4 obserwacje,5,9
-provincia,85,0,0,brak danych,,
-mente,84,3,3,1-4 obserwacje,4,0
-realtà,84,5,5,co najmniej 5 obserwacji,9,1
-azienda,83,5,4,co najmniej 5 obserwacji,8,2
-decisione,83,13,6,co najmniej 5 obserwacji,9,9
-fortuna,83,20,8,co najmniej 5 obserwacji,0,5
-maniera,83,3,3,1-4 obserwacje,4,2
-onda,83,3,3,1-4 obserwacje,6,6
-padrone,83,7,7,co najmniej 5 obserwacji,4,9
-speranza,83,15,7,co najmniej 5 obserwacji,4,0
-struttura,83,8,6,co najmniej 5 obserwacji,2,1
-accordo,82,12,6,co najmniej 5 obserwacji,4,5
-canzone,82,2,2,1-4 obserwacje,6,4
-metro,82,3,2,1-4 obserwacje,4,5
-pace,82,15,7,co najmniej 5 obserwacji,4,0
-politica,82,4,4,1-4 obserwacje,7,9
-corsa,81,4,4,1-4 obserwacje,2,8
-finestra,81,1,1,1-4 obserwacje,8,6
-prezzo,81,4,4,1-4 obserwacje,2,1
-questione,81,3,3,1-4 obserwacje,9,9
-resto,81,3,3,1-4 obserwacje,6,4
-sguardo,81,13,8,co najmniej 5 obserwacji,5,0
-tv,81,0,0,brak danych,,
-velocità,81,5,4,co najmniej 5 obserwacji,3,5
-cittadino,80,2,2,1-4 obserwacje,9,5
-interesse,80,5,5,co najmniej 5 obserwacji,0,5
-risposta,80,13,6,co najmniej 5 obserwacji,5,0
-aspetto,79,12,10,co najmniej 5 obserwacji,4,0
-coscienza,79,6,2,co najmniej 5 obserwacji,0,0
-giornale,79,9,4,co najmniej 5 obserwacji,9,9
-legno,79,0,0,brak danych,,
-vista,79,6,6,co najmniej 5 obserwacji,8,1
-differenza,78,6,5,co najmniej 5 obserwacji,2,8
-premier,78,2,2,1-4 obserwacje,7,5
-dea,77,1,1,1-4 obserwacje,0,0
-domenica,77,0,0,brak danych,,
-medico,77,2,2,1-4 obserwacje,0,2
-membro,77,2,2,1-4 obserwacje,2,1
-motivo,77,5,5,co najmniej 5 obserwacji,9,6
+cinema,85,4,3,1-4 obserwacje,1,7
+mente,84,3,3,1-4 obserwacje,3,0
+realtà,84,5,5,co najmniej 5 obserwacji,4,9
+azienda,83,5,4,co najmniej 5 obserwacji,4,7
+decisione,83,13,6,co najmniej 5 obserwacji,0,5
+fortuna,83,20,8,co najmniej 5 obserwacji,1,1
+maniera,83,3,3,1-4 obserwacje,4,9
+onda,83,3,3,1-4 obserwacje,4,5
+padrone,83,7,7,co najmniej 5 obserwacji,3,8
+speranza,83,15,7,co najmniej 5 obserwacji,2,0
+struttura,83,8,6,co najmniej 5 obserwacji,1,2
+accordo,82,12,6,co najmniej 5 obserwacji,4,2
+canzone,82,2,2,1-4 obserwacje,3,4
+metro,82,3,2,1-4 obserwacje,4,2
+pace,82,15,7,co najmniej 5 obserwacji,2,0
+politica,82,4,4,1-4 obserwacje,4,7
+corsa,81,4,4,1-4 obserwacje,0,6
+prezzo,81,4,4,1-4 obserwacje,1,2
+questione,81,3,3,1-4 obserwacje,0,5
+resto,81,3,3,1-4 obserwacje,3,6
+sguardo,81,13,8,co najmniej 5 obserwacji,3,0
+velocità,81,5,4,co najmniej 5 obserwacji,4,2
+cittadino,80,2,2,1-4 obserwacje,2,6
+interesse,80,5,5,co najmniej 5 obserwacji,2,9
+risposta,80,13,6,co najmniej 5 obserwacji,3,0
+aspetto,79,12,10,co najmniej 5 obserwacji,3,0
+coscienza,79,6,2,co najmniej 5 obserwacji,1,1
+giornale,79,9,4,co najmniej 5 obserwacji,0,5
+vista,79,6,6,co najmniej 5 obserwacji,3,9
+differenza,78,6,5,co najmniej 5 obserwacji,0,7
+premier,78,2,2,1-4 obserwacje,4,4
+medico,77,2,2,1-4 obserwacje,0,1
+membro,77,2,2,1-4 obserwacje,0,1
+motivo,77,5,5,co najmniej 5 obserwacji,4,6
 sentimento,77,4,2,1-4 obserwacje,0,0
-argento,76,5,4,co najmniej 5 obserwacji,5,9
-computer,76,4,4,1-4 obserwacje,9,7
-conoscenza,76,6,5,co najmniej 5 obserwacji,2,8
-domanda,76,5,3,co najmniej 5 obserwacji,0,7
-formazione,76,6,4,co najmniej 5 obserwacji,1,8
-metà,76,1,1,1-4 obserwacje,9,3
-personaggio,76,5,5,co najmniej 5 obserwacji,9,1
-pezzo,76,7,6,co najmniej 5 obserwacji,9,9
-arma,75,10,7,co najmniej 5 obserwacji,2,0
-disposizione,75,6,5,co najmniej 5 obserwacji,8,1
-ferito,75,1,1,1-4 obserwacje,0,0
-ospedale,75,1,1,1-4 obserwacje,8,2
-prodotto,75,5,5,co najmniej 5 obserwacji,7,3
-sangue,75,2,2,1-4 obserwacje,1,8
+argento,76,5,4,co najmniej 5 obserwacji,3,7
+computer,76,4,4,1-4 obserwacje,4,6
+conoscenza,76,6,5,co najmniej 5 obserwacji,0,8
+domanda,76,5,3,co najmniej 5 obserwacji,1,9
+formazione,76,6,4,co najmniej 5 obserwacji,0,8
+personaggio,76,5,5,co najmniej 5 obserwacji,4,9
+pezzo,76,7,6,co najmniej 5 obserwacji,0,5
+arma,75,10,7,co najmniej 5 obserwacji,0,3
+disposizione,75,6,5,co najmniej 5 obserwacji,4,9
+prodotto,75,5,5,co najmniej 5 obserwacji,2,4
+sangue,75,2,2,1-4 obserwacje,0,9
 viaggio,75,3,2,1-4 obserwacje,0,9
-attacco,74,5,4,co najmniej 5 obserwacji,9,5
-collo,74,1,1,1-4 obserwacje,7,7
-premio,74,7,4,co najmniej 5 obserwacji,5,9
-sede,74,5,3,co najmniej 5 obserwacji,0,5
-verità,74,14,6,co najmniej 5 obserwacji,6,3
-buddhismo,73,1,1,1-4 obserwacje,9,0
+attacco,74,5,4,co najmniej 5 obserwacji,2,6
+premio,74,7,4,co najmniej 5 obserwacji,1,3
+sede,74,5,3,co najmniej 5 obserwacji,1,0
+verità,74,14,6,co najmniej 5 obserwacji,2,4
 carattere,73,10,4,co najmniej 5 obserwacji,0,1
-carriera,73,5,4,co najmniej 5 obserwacji,8,9
-controllo,73,16,8,co najmniej 5 obserwacji,9,9
-difesa,73,1,1,1-4 obserwacje,4,7
-distanza,73,5,4,co najmniej 5 obserwacji,9,9
-fede,73,5,2,co najmniej 5 obserwacji,0,2
-musica,73,7,6,co najmniej 5 obserwacji,5,0
-naso,73,5,4,co najmniej 5 obserwacji,0,5
-operazione,73,2,2,1-4 obserwacje,7,9
-piazza,73,2,2,1-4 obserwacje,4,7
-protagonista,73,2,2,1-4 obserwacje,9,0
-tavola,73,2,2,1-4 obserwacje,9,7
-utente,73,1,1,1-4 obserwacje,7,6
-autorità,72,2,2,1-4 obserwacje,9,3
-epoca,72,1,1,1-4 obserwacje,8,7
-file,72,2,2,1-4 obserwacje,2,9
-possibilità,72,24,8,co najmniej 5 obserwacji,4,0
+carriera,73,5,4,co najmniej 5 obserwacji,0,5
+controllo,73,16,8,co najmniej 5 obserwacji,0,4
+distanza,73,5,4,co najmniej 5 obserwacji,0,4
+fede,73,5,2,co najmniej 5 obserwacji,0,0
+musica,73,7,6,co najmniej 5 obserwacji,3,1
+naso,73,5,4,co najmniej 5 obserwacji,1,1
+operazione,73,2,2,1-4 obserwacje,2,6
+piazza,73,2,2,1-4 obserwacje,4,6
+protagonista,73,2,2,1-4 obserwacje,4,9
+tavola,73,2,2,1-4 obserwacje,4,4
+autorità,72,2,2,1-4 obserwacje,4,7
+file,72,2,2,1-4 obserwacje,0,9
+possibilità,72,24,8,co najmniej 5 obserwacji,2,0
 scopo,72,6,2,co najmniej 5 obserwacji,0,0
-silenzio,72,3,3,1-4 obserwacje,2,8
-comune,71,2,2,1-4 obserwacje,4,3
-cucina,71,1,1,1-4 obserwacje,7,6
-cultura,71,5,5,co najmniej 5 obserwacji,2,3
-direzione,71,2,2,1-4 obserwacje,7,7
-evento,71,3,1,1-4 obserwacje,5,5
-nord,71,1,1,1-4 obserwacje,4,4
-software,71,7,6,co najmniej 5 obserwacji,7,9
-sogno,71,7,3,co najmniej 5 obserwacji,0,6
-stampa,71,2,2,1-4 obserwacje,8,5
-volto,71,6,6,co najmniej 5 obserwacji,9,2
-artista,70,3,3,1-4 obserwacje,7,9
-danno,70,15,8,co najmniej 5 obserwacji,2,6
-dimensione,70,5,2,co najmniej 5 obserwacji,0,1
-livello,70,3,1,1-4 obserwacje,4,5
-segretario,70,1,1,1-4 obserwacje,0,9
-torneo,70,3,3,1-4 obserwacje,5,9
-aiuto,69,14,7,co najmniej 5 obserwacji,5,2
-castello,69,5,5,co najmniej 5 obserwacji,9,9
+silenzio,72,3,3,1-4 obserwacje,1,8
+comune,71,2,2,1-4 obserwacje,2,6
+cultura,71,5,5,co najmniej 5 obserwacji,1,3
+direzione,71,2,2,1-4 obserwacje,3,4
+evento,71,3,1,1-4 obserwacje,2,6
+software,71,7,6,co najmniej 5 obserwacji,2,7
+sogno,71,7,3,co najmniej 5 obserwacji,1,9
+stampa,71,2,2,1-4 obserwacje,4,6
+volto,71,6,6,co najmniej 5 obserwacji,4,8
+artista,70,3,3,1-4 obserwacje,2,6
+danno,70,15,8,co najmniej 5 obserwacji,2,8
+dimensione,70,5,2,co najmniej 5 obserwacji,0,0
+livello,70,3,1,1-4 obserwacje,4,2
+torneo,70,3,3,1-4 obserwacje,3,7
+aiuto,69,14,7,co najmniej 5 obserwacji,3,2
+castello,69,5,5,co najmniej 5 obserwacji,0,5
 giro,69,4,2,1-4 obserwacje,0,9
-incidente,69,5,4,co najmniej 5 obserwacji,1,5
-necessità,69,6,4,co najmniej 5 obserwacji,0,1
-papa,69,1,1,1-4 obserwacje,8,3
-sinistra,69,1,1,1-4 obserwacje,7,5
-carta,68,6,6,co najmniej 5 obserwacji,9,3
-fiore,68,4,4,1-4 obserwacje,9,9
-muro,68,0,0,brak danych,,
-passione,68,5,5,co najmniej 5 obserwacji,2,3
-popolazione,68,2,2,1-4 obserwacje,9,9
-potere,68,5,3,co najmniej 5 obserwacji,1,0
-processo,68,9,7,co najmniej 5 obserwacji,8,9
-relazione,68,9,6,co najmniej 5 obserwacji,1,2
-tiro,68,1,1,1-4 obserwacje,9,7
-traccia,68,11,7,co najmniej 5 obserwacji,4,3
+incidente,69,5,4,co najmniej 5 obserwacji,2,9
+necessità,69,6,4,co najmniej 5 obserwacji,0,0
+carta,68,6,6,co najmniej 5 obserwacji,4,7
+fiore,68,4,4,1-4 obserwacje,0,5
+passione,68,5,5,co najmniej 5 obserwacji,1,3
+popolazione,68,2,2,1-4 obserwacje,0,5
+potere,68,5,3,co najmniej 5 obserwacji,0,0
+processo,68,9,7,co najmniej 5 obserwacji,1,5
+relazione,68,9,6,co najmniej 5 obserwacji,0,2
+traccia,68,11,7,co najmniej 5 obserwacji,3,3
 caccia,67,3,1,1-4 obserwacje,0,9
-cane,67,4,3,1-4 obserwacje,1,8
-comunità,67,2,2,1-4 obserwacje,9,0
-destra,67,0,0,brak danych,,
-piacere,67,12,5,co najmniej 5 obserwacji,0,7
-professore,67,1,1,1-4 obserwacje,7,5
-tappa,67,8,4,co najmniej 5 obserwacji,4,9
-canto,66,2,2,1-4 obserwacje,6,6
-errore,66,1,1,1-4 obserwacje,6,4
-generale,66,5,5,co najmniej 5 obserwacji,1,6
-intervista,66,5,3,co najmniej 5 obserwacji,9,7
-lista,66,5,4,co najmniej 5 obserwacji,9,7
-manifestazione,66,1,1,1-4 obserwacje,6,0
-motore,66,4,4,1-4 obserwacje,2,7
-ricordo,66,2,2,1-4 obserwacje,8,2
-scontro,66,3,2,1-4 obserwacje,7,7
-stazione,66,4,4,1-4 obserwacje,4,5
-capello,65,8,6,co najmniej 5 obserwacji,0,4
-collegamenti,65,0,0,brak danych,,
-corte,65,2,2,1-4 obserwacje,1,9
-gamba,65,7,5,co najmniej 5 obserwacji,0,6
-maestro,65,2,2,1-4 obserwacje,0,6
-proprietà,65,7,3,co najmniej 5 obserwacji,1,0
-risultati,65,0,0,brak danych,,
-scienza,65,0,0,brak danych,,
-moto,64,7,4,co najmniej 5 obserwacji,0,5
-organizzazione,64,2,2,1-4 obserwacje,6,5
+cane,67,4,3,1-4 obserwacje,0,9
+comunità,67,2,2,1-4 obserwacje,4,9
+piacere,67,12,5,co najmniej 5 obserwacji,1,9
+tappa,67,8,4,co najmniej 5 obserwacji,2,8
+canto,66,2,2,1-4 obserwacje,4,5
+generale,66,5,5,co najmniej 5 obserwacji,2,9
+intervista,66,5,3,co najmniej 5 obserwacji,4,6
+lista,66,5,4,co najmniej 5 obserwacji,3,6
+motore,66,4,4,1-4 obserwacje,3,9
+ricordo,66,2,2,1-4 obserwacje,3,7
+scontro,66,3,2,1-4 obserwacje,4,4
+stazione,66,4,4,1-4 obserwacje,4,2
+capello,65,8,6,co najmniej 5 obserwacji,0,3
+corte,65,2,2,1-4 obserwacje,0,8
+gamba,65,7,5,co najmniej 5 obserwacji,2,9
+maestro,65,2,2,1-4 obserwacje,1,9
+proprietà,65,7,3,co najmniej 5 obserwacji,0,0
+moto,64,7,4,co najmniej 5 obserwacji,2,0
+organizzazione,64,2,2,1-4 obserwacje,3,5
 amante,63,8,3,co najmniej 5 obserwacji,0,0
-campagna,63,1,1,1-4 obserwacje,6,6
-campione,63,2,2,1-4 obserwacje,9,9
-dama,63,2,2,1-4 obserwacje,9,5
-lunghezza,63,7,4,co najmniej 5 obserwacji,3,4
-attentato,62,3,3,1-4 obserwacje,8,6
-chitarra,62,1,1,1-4 obserwacje,5,7
-crisi,62,8,7,co najmniej 5 obserwacji,7,9
-denaro,62,7,5,co najmniej 5 obserwacji,3,0
-economia,62,3,3,1-4 obserwacje,2,1
-modello,62,6,3,co najmniej 5 obserwacji,9,7
-sala,62,1,1,1-4 obserwacje,8,5
-sconfitta,62,8,5,co najmniej 5 obserwacji,5,3
-settore,62,2,2,1-4 obserwacje,7,3
-sorella,62,0,0,brak danych,,
-spazio,62,8,5,co najmniej 5 obserwacji,2,7
-divisione,61,1,1,1-4 obserwacje,7,7
-medaglia,61,15,4,co najmniej 5 obserwacji,5,9
-violenza,61,2,2,1-4 obserwacje,7,7
-bit,60,2,2,1-4 obserwacje,5,7
-confronto,60,0,0,brak danych,,
-edificio,60,3,3,1-4 obserwacje,2,8
-indagine,60,2,2,1-4 obserwacje,6,3
-principio,60,2,2,1-4 obserwacje,9,0
-richiesta,60,6,6,co najmniej 5 obserwacji,5,1
-sorriso,60,4,3,1-4 obserwacje,1,1
-video,60,2,2,1-4 obserwacje,1,9
-amiga,59,2,2,1-4 obserwacje,9,5
-arco,59,4,4,1-4 obserwacje,6,0
-diavolo,59,2,2,1-4 obserwacje,9,0
-esercito,59,1,1,1-4 obserwacje,8,2
-gol,59,3,1,1-4 obserwacje,9,7
-nazione,59,1,1,1-4 obserwacje,6,7
-pericolo,59,1,1,1-4 obserwacje,7,7
-pubblico,59,0,0,brak danych,,
-scrittore,59,1,1,1-4 obserwacje,0,0
-sud,59,1,1,1-4 obserwacje,6,6
-suono,59,3,1,1-4 obserwacje,6,5
-vicenda,59,3,3,1-4 obserwacje,9,0
-amor,58,1,1,1-4 obserwacje,0,0
-classe,58,1,1,1-4 obserwacje,9,0
-gioia,58,3,3,1-4 obserwacje,6,0
-girone,58,1,1,1-4 obserwacje,5,9
-lato,58,0,0,brak danych,,
-male,58,6,5,co najmniej 5 obserwacji,8,0
-montagna,58,2,2,1-4 obserwacje,7,7
-nota,58,1,1,1-4 obserwacje,8,7
-tratto,58,3,3,1-4 obserwacje,2,9
-zio,58,1,1,1-4 obserwacje,5,3
-capitale,57,3,2,1-4 obserwacje,6,3
+campione,63,2,2,1-4 obserwacje,0,5
+dama,63,2,2,1-4 obserwacje,2,4
+lunghezza,63,7,4,co najmniej 5 obserwacji,4,2
+attentato,62,3,3,1-4 obserwacje,3,6
+crisi,62,8,7,co najmniej 5 obserwacji,3,6
+denaro,62,7,5,co najmniej 5 obserwacji,2,0
+economia,62,3,3,1-4 obserwacje,0,2
+modello,62,6,3,co najmniej 5 obserwacji,2,4
+sconfitta,62,8,5,co najmniej 5 obserwacji,3,3
+settore,62,2,2,1-4 obserwacje,4,3
+spazio,62,8,5,co najmniej 5 obserwacji,0,8
+medaglia,61,15,4,co najmniej 5 obserwacji,3,7
+violenza,61,2,2,1-4 obserwacje,3,6
+bit,60,2,2,1-4 obserwacje,4,5
+edificio,60,3,3,1-4 obserwacje,1,8
+indagine,60,2,2,1-4 obserwacje,2,4
+principio,60,2,2,1-4 obserwacje,4,9
+richiesta,60,6,6,co najmniej 5 obserwacji,3,0
+sorriso,60,4,3,1-4 obserwacje,0,0
+video,60,2,2,1-4 obserwacje,0,8
+amiga,59,2,2,1-4 obserwacje,4,4
+arco,59,4,4,1-4 obserwacje,4,0
+diavolo,59,2,2,1-4 obserwacje,4,9
+gol,59,3,1,1-4 obserwacje,4,3
+suono,59,3,1,1-4 obserwacje,3,4
+vicenda,59,3,3,1-4 obserwacje,4,9
+gioia,58,3,3,1-4 obserwacje,4,0
+male,58,6,5,co najmniej 5 obserwacji,4,9
+montagna,58,2,2,1-4 obserwacje,3,5
+tratto,58,3,3,1-4 obserwacje,1,8
+capitale,57,3,2,1-4 obserwacje,2,4
 fatica,57,4,2,1-4 obserwacje,0,0
-funzione,57,13,7,co najmniej 5 obserwacji,2,2
-pane,57,8,3,co najmniej 5 obserwacji,4,0
-quadro,57,8,7,co najmniej 5 obserwacji,1,5
-racconto,57,2,1,1-4 obserwacje,9,6
+funzione,57,13,7,co najmniej 5 obserwacji,1,1
+pane,57,8,3,co najmniej 5 obserwacji,3,0
+quadro,57,8,7,co najmniej 5 obserwacji,2,8
+racconto,57,2,1,1-4 obserwacje,4,6
 riferimento,57,8,2,co najmniej 5 obserwacji,0,9
-arrivo,56,1,1,1-4 obserwacje,9,0
-conte,56,0,0,brak danych,,
-costruzione,56,0,0,brak danych,,
-desiderio,56,7,5,co najmniej 5 obserwacji,2,3
-grazia,56,7,5,co najmniej 5 obserwacji,1,8
-leader,56,1,1,1-4 obserwacje,7,5
-attenzione,55,7,6,co najmniej 5 obserwacji,6,1
-bordo,55,0,0,brak danych,,
-caratteristica,55,5,4,co najmniej 5 obserwacji,2,0
+desiderio,56,7,5,co najmniej 5 obserwacji,1,3
+grazia,56,7,5,co najmniej 5 obserwacji,0,8
+attenzione,55,7,6,co najmniej 5 obserwacji,1,7
+caratteristica,55,5,4,co najmniej 5 obserwacji,1,1
 commissione,55,2,1,1-4 obserwacje,0,9
-coraggio,55,12,6,co najmniej 5 obserwacji,0,1
-misura,55,6,6,co najmniej 5 obserwacji,2,7
-moneta,55,7,6,co najmniej 5 obserwacji,9,3
-peso,55,4,3,1-4 obserwacje,3,4
-proposta,55,9,7,co najmniej 5 obserwacji,3,9
-protesta,55,1,1,1-4 obserwacje,7,7
-regina,55,1,1,1-4 obserwacje,0,9
-treno,55,1,1,1-4 obserwacje,9,9
-articolo,54,2,2,1-4 obserwacje,9,6
-carcere,54,0,0,brak danych,,
-foro,54,4,3,1-4 obserwacje,0,3
-giocatore,54,0,0,brak danych,,
-regista,54,2,2,1-4 obserwacje,8,3
-uscio,54,6,3,co najmniej 5 obserwacji,4,2
-vescovo,54,0,0,brak danych,,
-accelerazione,53,5,4,co najmniej 5 obserwacji,9,5
-ambiente,53,1,1,1-4 obserwacje,8,4
-cappello,53,6,4,co najmniej 5 obserwacji,0,2
-cetaceo,53,1,1,1-4 obserwacje,7,6
+coraggio,55,12,6,co najmniej 5 obserwacji,1,0
+misura,55,6,6,co najmniej 5 obserwacji,0,6
+moneta,55,7,6,co najmniej 5 obserwacji,0,4
+peso,55,4,3,1-4 obserwacje,3,2
+proposta,55,9,7,co najmniej 5 obserwacji,0,7
+articolo,54,2,2,1-4 obserwacje,4,6
+foro,54,4,3,1-4 obserwacje,0,2
+regista,54,2,2,1-4 obserwacje,4,6
+uscio,54,6,3,co najmniej 5 obserwacji,2,2
+accelerazione,53,5,4,co najmniej 5 obserwacji,2,5
+cappello,53,6,4,co najmniej 5 obserwacji,0,0
 corr,53,3,1,1-4 obserwacje,0,0
-dollaro,53,2,2,1-4 obserwacje,6,3
-fuga,53,2,2,1-4 obserwacje,7,6
+dollaro,53,2,2,1-4 obserwacje,2,4
+fuga,53,2,2,1-4 obserwacje,3,5
 guardia,53,3,2,1-4 obserwacje,0,9
-illustrazione,53,1,1,1-4 obserwacje,6,4
-loco,53,1,1,1-4 obserwacje,9,9
-metodo,53,5,2,co najmniej 5 obserwacji,5,7
-ministero,53,0,0,brak danych,,
-missione,53,0,0,brak danych,,
-nemico,53,4,4,1-4 obserwacje,5,9
-omicidio,53,2,1,1-4 obserwacje,8,6
-pianeta,53,0,0,brak danych,,
-scheda,53,2,2,1-4 obserwacje,7,6
-tema,53,2,2,1-4 obserwacje,7,4
-tentativo,53,2,2,1-4 obserwacje,2,9
-tradizione,53,2,2,1-4 obserwacje,0,1
-virtù,53,3,2,1-4 obserwacje,5,0
-volo,53,6,4,co najmniej 5 obserwacji,9,9
-angolo,52,2,2,1-4 obserwacje,4,5
-aumento,52,8,7,co najmniej 5 obserwacji,2,2
-cantante,52,0,0,brak danych,,
-colpa,52,2,2,1-4 obserwacje,0,6
-costa,52,4,3,1-4 obserwacje,9,9
-descrizione,52,4,4,1-4 obserwacje,6,1
-francese,52,1,1,1-4 obserwacje,0,9
-giudice,52,0,0,brak danych,,
-gloria,52,1,1,1-4 obserwacje,8,2
-intervento,52,2,1,1-4 obserwacje,6,6
-petto,52,0,0,brak danych,,
-strumento,52,6,5,co najmniej 5 obserwacji,0,6
+metodo,53,5,2,co najmniej 5 obserwacji,4,5
+nemico,53,4,4,1-4 obserwacje,3,7
+omicidio,53,2,1,1-4 obserwacje,3,6
+scheda,53,2,2,1-4 obserwacje,2,5
+tema,53,2,2,1-4 obserwacje,3,4
+tentativo,53,2,2,1-4 obserwacje,0,8
+tradizione,53,2,2,1-4 obserwacje,0,0
+virtù,53,3,2,1-4 obserwacje,3,0
+volo,53,6,4,co najmniej 5 obserwacji,0,5
+angolo,52,2,2,1-4 obserwacje,4,2
+aumento,52,8,7,co najmniej 5 obserwacji,0,2
+colpa,52,2,2,1-4 obserwacje,1,9
+costa,52,4,3,1-4 obserwacje,0,5
+descrizione,52,4,4,1-4 obserwacje,0,7
+intervento,52,2,1,1-4 obserwacje,4,4
+strumento,52,6,5,co najmniej 5 obserwacji,1,9
 vento,52,2,2,1-4 obserwacje,0,8
-capacità,51,8,5,co najmniej 5 obserwacji,1,2
-carica,51,6,5,co najmniej 5 obserwacji,2,1
-favore,51,1,1,1-4 obserwacje,7,6
-frase,51,5,4,co najmniej 5 obserwacji,2,3
-giallo,51,0,0,brak danych,,
-giornalista,51,1,1,1-4 obserwacje,7,5
-lunedì,51,1,1,1-4 obserwacje,7,6
-materiale,51,4,4,1-4 obserwacje,6,3
-merito,51,3,3,1-4 obserwacje,2,3
-passato,51,1,1,1-4 obserwacje,0,0
-piattaforma,51,3,3,1-4 obserwacje,5,3
-ritratto,51,7,5,co najmniej 5 obserwacji,2,8
-rivista,51,2,2,1-4 obserwacje,2,9
-scambio,51,2,2,1-4 obserwacje,6,6
-soldo,51,9,4,co najmniej 5 obserwacji,4,0
-uscita,51,5,4,co najmniej 5 obserwacji,2,7
+capacità,51,8,5,co najmniej 5 obserwacji,0,1
+carica,51,6,5,co najmniej 5 obserwacji,0,1
+frase,51,5,4,co najmniej 5 obserwacji,1,3
+materiale,51,4,4,1-4 obserwacje,2,4
+merito,51,3,3,1-4 obserwacje,1,1
+piattaforma,51,3,3,1-4 obserwacje,3,3
+ritratto,51,7,5,co najmniej 5 obserwacji,0,7
+rivista,51,2,2,1-4 obserwacje,0,8
+scambio,51,2,2,1-4 obserwacje,4,4
+soldo,51,9,4,co najmniej 5 obserwacji,3,0
+uscita,51,5,4,co najmniej 5 obserwacji,3,9
 ala,50,3,2,1-4 obserwacje,0,0
-bandiera,50,1,1,1-4 obserwacje,6,6
-canale,50,2,2,1-4 obserwacje,6,7
-macchina,50,2,2,1-4 obserwacje,1,8
-passaggio,50,9,8,co najmniej 5 obserwacji,9,6
-pesce,50,3,3,1-4 obserwacje,9,0
-punta,50,2,2,1-4 obserwacje,1,9
-redazione,50,0,0,brak danych,,
-stile,50,4,4,1-4 obserwacje,6,7
-ambito,49,0,0,brak danych,,
-assassino,49,2,2,1-4 obserwacje,5,3
-contenuto,49,3,3,1-4 obserwacje,2,1
-legame,49,6,5,co najmniej 5 obserwacji,0,5
-lezione,49,8,5,co najmniej 5 obserwacji,5,0
-maggioranza,49,6,4,co najmniej 5 obserwacji,2,2
-quota,49,3,2,1-4 obserwacje,4,5
+canale,50,2,2,1-4 obserwacje,4,6
+macchina,50,2,2,1-4 obserwacje,0,8
+passaggio,50,9,8,co najmniej 5 obserwacji,4,4
+pesce,50,3,3,1-4 obserwacje,4,9
+punta,50,2,2,1-4 obserwacje,0,9
+stile,50,4,4,1-4 obserwacje,4,6
+assassino,49,2,2,1-4 obserwacje,3,3
+contenuto,49,3,3,1-4 obserwacje,0,2
+legame,49,6,5,co najmniej 5 obserwacji,1,1
+lezione,49,8,5,co najmniej 5 obserwacji,4,0
+maggioranza,49,6,4,co najmniej 5 obserwacji,0,2
+quota,49,3,2,1-4 obserwacje,4,2
 scelta,49,5,2,co najmniej 5 obserwacji,0,9
-sport,49,0,0,brak danych,,
-teoria,49,3,3,1-4 obserwacje,6,3
-vecchio,49,1,1,1-4 obserwacje,9,5
-accusa,48,4,3,1-4 obserwacje,3,8
-articoli,48,0,0,brak danych,,
-bellezza,48,5,3,co najmniej 5 obserwacji,1,3
-bronzo,48,1,1,1-4 obserwacje,5,9
-carità,48,3,2,1-4 obserwacje,0,6
-dito,48,2,2,1-4 obserwacje,7,9
-fiamma,48,1,1,1-4 obserwacje,0,9
-mamma,48,5,3,co najmniej 5 obserwacji,0,6
-obiettivo,48,6,5,co najmniej 5 obserwacji,4,4
-quantità,48,8,6,co najmniej 5 obserwacji,6,4
-scala,48,3,3,1-4 obserwacje,2,8
-speziale,48,1,1,1-4 obserwacje,9,5
-tecnica,48,6,5,co najmniej 5 obserwacji,2,3
-vergogna,48,5,2,co najmniej 5 obserwacji,0,1
-visita,48,9,5,co najmniej 5 obserwacji,1,9
-aereo,47,0,0,brak danych,,
-babbo,47,3,2,1-4 obserwacje,3,8
-capitolo,47,5,4,co najmniej 5 obserwacji,6,1
-competizione,47,1,1,1-4 obserwacje,6,4
-confine,47,3,3,1-4 obserwacje,4,6
-fila,47,0,0,brak danych,,
-iniziativa,47,2,2,1-4 obserwacje,9,9
-materia,47,0,0,brak danych,,
-ombra,47,5,4,co najmniej 5 obserwacji,0,5
-pomeriggio,47,0,0,brak danych,,
-rigore,47,2,2,1-4 obserwacje,9,0
-soluzione,47,10,5,co najmniej 5 obserwacji,5,3
-ultimo,47,3,3,1-4 obserwacje,4,5
-volontà,47,8,6,co najmniej 5 obserwacji,1,4
-calendario,46,18,1,co najmniej 5 obserwacji,9,0
-club,46,2,2,1-4 obserwacje,9,3
-coppia,46,1,1,1-4 obserwacje,6,6
-pareggio,46,5,4,co najmniej 5 obserwacji,8,0
-poliziotto,46,1,1,1-4 obserwacje,5,6
-ragazza,46,1,1,1-4 obserwacje,0,9
-raggio,46,7,7,co najmniej 5 obserwacji,1,5
-sforzo,46,8,4,co najmniej 5 obserwacji,2,9
-sindaco,46,3,2,1-4 obserwacje,7,5
+teoria,49,3,3,1-4 obserwacje,2,4
+accusa,48,4,3,1-4 obserwacje,1,7
+bellezza,48,5,3,co najmniej 5 obserwacji,0,2
+carità,48,3,2,1-4 obserwacje,1,9
+dito,48,2,2,1-4 obserwacje,2,6
+mamma,48,5,3,co najmniej 5 obserwacji,2,9
+obiettivo,48,6,5,co najmniej 5 obserwacji,3,2
+quantità,48,8,6,co najmniej 5 obserwacji,2,4
+scala,48,3,3,1-4 obserwacje,0,6
+tecnica,48,6,5,co najmniej 5 obserwacji,1,3
+vergogna,48,5,2,co najmniej 5 obserwacji,0,0
+visita,48,9,5,co najmniej 5 obserwacji,0,9
+babbo,47,3,2,1-4 obserwacje,0,7
+capitolo,47,5,4,co najmniej 5 obserwacji,4,1
+confine,47,3,3,1-4 obserwacje,4,3
+iniziativa,47,2,2,1-4 obserwacje,0,5
+ombra,47,5,4,co najmniej 5 obserwacji,1,0
+rigore,47,2,2,1-4 obserwacje,4,9
+soluzione,47,10,5,co najmniej 5 obserwacji,3,3
+ultimo,47,3,3,1-4 obserwacje,4,2
+volontà,47,8,6,co najmniej 5 obserwacji,1,2
+calendario,46,18,1,co najmniej 5 obserwacji,4,9
+club,46,2,2,1-4 obserwacje,4,7
+pareggio,46,5,4,co najmniej 5 obserwacji,4,9
+raggio,46,7,7,co najmniej 5 obserwacji,2,9
+sforzo,46,8,4,co najmniej 5 obserwacji,0,8
+sindaco,46,3,2,1-4 obserwacje,4,3
 ufficio,46,6,5,co najmniej 5 obserwacji,0,2
-carne,45,1,1,1-4 obserwacje,6,6
-costituzione,45,2,2,1-4 obserwacje,1,1
-costo,45,0,0,brak danych,,
-disco,45,4,3,1-4 obserwacje,9,9
+costituzione,45,2,2,1-4 obserwacje,0,0
+disco,45,4,3,1-4 obserwacje,0,5
 fame,45,6,3,co najmniej 5 obserwacji,0,0
-inglese,45,1,1,1-4 obserwacje,7,9
-malattia,45,1,1,1-4 obserwacje,6,0
-nascita,45,0,0,brak danych,,
-nazionale,45,2,2,1-4 obserwacje,9,3
+nazionale,45,2,2,1-4 obserwacje,4,7
 parente,45,3,2,1-4 obserwacje,0,0
-ricchezza,45,1,1,1-4 obserwacje,8,5
-tasca,45,0,0,brak danych,,
-tecnologia,45,2,2,1-4 obserwacje,5,7
-tensione,45,2,2,1-4 obserwacje,6,7
-tribunale,45,0,0,brak danych,,
-venerdì,45,0,0,brak danych,,
-codice,44,1,1,1-4 obserwacje,6,7
-energia,44,5,4,co najmniej 5 obserwacji,4,2
-giardino,44,1,1,1-4 obserwacje,0,0
-parlamento,44,0,0,brak danych,,
-potenza,44,3,3,1-4 obserwacje,1,2
-salute,44,3,3,1-4 obserwacje,3,3
-spesa,44,11,5,co najmniej 5 obserwacji,0,7
-stadio,44,0,0,brak danych,,
+tecnologia,45,2,2,1-4 obserwacje,4,5
+tensione,45,2,2,1-4 obserwacje,3,6
+energia,44,5,4,co najmniej 5 obserwacji,2,2
+potenza,44,3,3,1-4 obserwacje,0,2
+salute,44,3,3,1-4 obserwacje,1,1
+spesa,44,11,5,co najmniej 5 obserwacji,1,9
 studente,44,2,1,1-4 obserwacje,0,0
-teatro,44,3,3,1-4 obserwacje,9,0
-traduzione,44,1,1,1-4 obserwacje,6,4
-abito,43,5,5,co najmniej 5 obserwacji,6,3
-amministrazione,43,0,0,brak danych,,
-arresto,43,1,1,1-4 obserwacje,6,5
-auto,43,2,1,1-4 obserwacje,4,4
-bottega,43,4,4,1-4 obserwacje,0,3
+teatro,44,3,3,1-4 obserwacje,4,9
+abito,43,5,5,co najmniej 5 obserwacji,2,5
+auto,43,2,1,1-4 obserwacje,3,6
+bottega,43,4,4,1-4 obserwacje,0,2
 carico,43,2,1,1-4 obserwacje,0,9
-chiave,43,9,5,co najmniej 5 obserwacji,5,7
-conferenza,43,3,3,1-4 obserwacje,2,7
-critica,43,8,8,co najmniej 5 obserwacji,2,5
-direttore,43,2,2,1-4 obserwacje,5,3
-estero,43,0,0,brak danych,,
-giustizia,43,4,2,1-4 obserwacje,9,5
-istruzione,43,2,2,1-4 obserwacje,8,7
-letteratura,43,0,0,brak danych,,
-molecola,43,6,4,co najmniej 5 obserwacji,2,3
-pp,43,0,0,brak danych,,
-qualità,43,6,6,co najmniej 5 obserwacji,3,3
-reazione,43,5,4,co najmniej 5 obserwacji,2,4
-regola,43,1,1,1-4 obserwacje,0,0
-riforma,43,4,4,1-4 obserwacje,7,9
-sentenza,43,7,5,co najmniej 5 obserwacji,3,0
-sostanza,43,5,4,co najmniej 5 obserwacji,6,0
-uovo,43,3,3,1-4 obserwacje,5,7
-voglia,43,12,4,co najmniej 5 obserwacji,0,0
-albero,42,2,2,1-4 obserwacje,7,3
-angelo,42,1,1,1-4 obserwacje,8,5
-candidato,42,1,1,1-4 obserwacje,5,9
-componente,42,1,1,1-4 obserwacje,9,7
-croce,42,4,4,1-4 obserwacje,0,5
-gesto,42,8,7,co najmniej 5 obserwacji,1,6
-individuo,42,2,2,1-4 obserwacje,9,3
-lavoratore,42,0,0,brak danych,,
-licenza,42,8,4,co najmniej 5 obserwacji,4,0
-segreto,42,7,7,co najmniej 5 obserwacji,4,2
-semifinale,42,2,2,1-4 obserwacje,4,5
-sorte,42,4,4,1-4 obserwacje,9,1
-utilizzo,42,5,3,co najmniej 5 obserwacji,6,6
-agente,41,2,2,1-4 obserwacje,9,9
-comando,41,4,4,1-4 obserwacje,9,9
-concetto,41,4,4,1-4 obserwacje,2,3
+chiave,43,9,5,co najmniej 5 obserwacji,4,6
+conferenza,43,3,3,1-4 obserwacje,0,7
+critica,43,8,8,co najmniej 5 obserwacji,2,9
+direttore,43,2,2,1-4 obserwacje,3,3
+giustizia,43,4,2,1-4 obserwacje,2,6
+istruzione,43,2,2,1-4 obserwacje,2,4
+molecola,43,6,4,co najmniej 5 obserwacji,1,3
+qualità,43,6,6,co najmniej 5 obserwacji,0,4
+reazione,43,5,4,co najmniej 5 obserwacji,0,3
+riforma,43,4,4,1-4 obserwacje,2,6
+sentenza,43,7,5,co najmniej 5 obserwacji,2,0
+sostanza,43,5,4,co najmniej 5 obserwacji,4,0
+uovo,43,3,3,1-4 obserwacje,4,5
+voglia,43,12,4,co najmniej 5 obserwacji,1,0
+albero,42,2,2,1-4 obserwacje,4,4
+croce,42,4,4,1-4 obserwacje,2,9
+gesto,42,8,7,co najmniej 5 obserwacji,2,9
+individuo,42,2,2,1-4 obserwacje,4,7
+licenza,42,8,4,co najmniej 5 obserwacji,2,0
+segreto,42,7,7,co najmniej 5 obserwacji,2,2
+semifinale,42,2,2,1-4 obserwacje,4,2
+sorte,42,4,4,1-4 obserwacje,4,9
+utilizzo,42,5,3,co najmniej 5 obserwacji,4,4
+agente,41,2,2,1-4 obserwacje,0,5
+comando,41,4,4,1-4 obserwacje,0,5
+concetto,41,4,4,1-4 obserwacje,0,3
 conseguenza,41,3,2,1-4 obserwacje,0,0
 difficoltà,41,4,2,1-4 obserwacje,0,0
-disegno,41,5,5,co najmniej 5 obserwacji,4,0
-ferro,41,1,1,1-4 obserwacje,6,3
-fianco,41,0,0,brak danych,,
-latino,41,1,1,1-4 obserwacje,7,3
-matrimonio,41,1,1,1-4 obserwacje,0,0
-ospite,41,1,1,1-4 obserwacje,9,3
-partecipazione,41,4,2,1-4 obserwacje,9,0
-partenza,41,1,1,1-4 obserwacje,0,9
-peccato,41,4,3,1-4 obserwacje,0,6
-ripresa,41,2,2,1-4 obserwacje,7,8
-santo,41,1,1,1-4 obserwacje,7,5
-solito,41,2,2,1-4 obserwacje,2,8
-villaggio,41,5,3,co najmniej 5 obserwacji,9,9
-accesso,40,13,8,co najmniej 5 obserwacji,3,0
-agenzia,40,1,1,1-4 obserwacje,9,9
-biblioteca,40,1,1,1-4 obserwacje,0,0
-bosco,40,1,1,1-4 obserwacje,0,0
-categoria,40,2,2,1-4 obserwacje,8,7
-coda,40,2,2,1-4 obserwacje,4,4
-commercio,40,0,0,brak danych,,
-comunicazione,40,3,3,1-4 obserwacje,4,0
-dubbio,40,6,4,co najmniej 5 obserwacji,0,1
-esperienza,40,3,3,1-4 obserwacje,9,9
-espressione,40,5,5,co najmniej 5 obserwacji,4,0
-figlia,40,4,3,1-4 obserwacje,1,1
-frattempo,40,0,0,brak danych,,
-gazzetta,40,2,2,1-4 obserwacje,5,9
-genitore,40,1,1,1-4 obserwacje,4,3
-impegno,40,1,1,1-4 obserwacje,6,4
-impresa,40,1,1,1-4 obserwacje,9,5
-istituzione,40,2,2,1-4 obserwacje,6,7
-labbro,40,0,0,brak danych,,
-maglia,40,3,3,1-4 obserwacje,6,6
-nipote,40,3,3,1-4 obserwacje,0,3
-offerta,40,8,6,co najmniej 5 obserwacji,2,7
-pietà,40,9,4,co najmniej 5 obserwacji,0,4
-pubblicazione,40,4,2,1-4 obserwacje,2,2
-regolamento,40,0,0,brak danych,,
-rosa,40,1,1,1-4 obserwacje,8,7
-singolo,40,0,0,brak danych,,
-trasporto,40,1,1,1-4 obserwacje,7,8
-argomento,39,2,2,1-4 obserwacje,8,7
-atomo,39,1,1,1-4 obserwacje,6,4
-cibo,39,2,2,1-4 obserwacje,8,7
-dardo,39,4,4,1-4 obserwacje,1,3
-dente,39,7,4,co najmniej 5 obserwacji,2,0
-dottrina,39,2,2,1-4 obserwacje,8,7
+disegno,41,5,5,co najmniej 5 obserwacji,3,0
+partecipazione,41,4,2,1-4 obserwacje,4,9
+peccato,41,4,3,1-4 obserwacje,1,9
+ripresa,41,2,2,1-4 obserwacje,2,5
+solito,41,2,2,1-4 obserwacje,0,6
+villaggio,41,5,3,co najmniej 5 obserwacji,0,5
+accesso,40,13,8,co najmniej 5 obserwacji,2,0
+categoria,40,2,2,1-4 obserwacje,2,5
+coda,40,2,2,1-4 obserwacje,3,6
+comunicazione,40,3,3,1-4 obserwacje,3,0
+dubbio,40,6,4,co najmniej 5 obserwacji,0,0
+esperienza,40,3,3,1-4 obserwacje,0,5
+espressione,40,5,5,co najmniej 5 obserwacji,3,0
+figlia,40,4,3,1-4 obserwacje,0,0
+gazzetta,40,2,2,1-4 obserwacje,3,7
+istituzione,40,2,2,1-4 obserwacje,3,6
+maglia,40,3,3,1-4 obserwacje,4,5
+nipote,40,3,3,1-4 obserwacje,4,9
+offerta,40,8,6,co najmniej 5 obserwacji,0,7
+pietà,40,9,4,co najmniej 5 obserwacji,1,1
+pubblicazione,40,4,2,1-4 obserwacje,0,2
+argomento,39,2,2,1-4 obserwacje,2,5
+cibo,39,2,2,1-4 obserwacje,3,6
+dardo,39,4,4,1-4 obserwacje,0,2
+dente,39,7,4,co najmniej 5 obserwacji,1,2
+dottrina,39,2,2,1-4 obserwacje,2,5
 frequenza,39,2,1,1-4 obserwacje,0,0
-insegnamento,39,2,2,1-4 obserwacje,6,0
-intenzione,39,9,5,co najmniej 5 obserwacji,0,1
-istituto,39,1,1,1-4 obserwacje,5,5
-modalità,39,4,4,1-4 obserwacje,5,3
-patria,39,1,1,1-4 obserwacje,7,6
-pianta,39,2,2,1-4 obserwacje,2,0
-quartiere,39,1,1,1-4 obserwacje,8,5
-server,39,2,2,1-4 obserwacje,0,3
-sonno,39,1,1,1-4 obserwacje,0,0
-superficie,39,2,2,1-4 obserwacje,4,5
+insegnamento,39,2,2,1-4 obserwacje,4,0
+intenzione,39,9,5,co najmniej 5 obserwacji,0,0
+modalità,39,4,4,1-4 obserwacje,2,4
+pianta,39,2,2,1-4 obserwacje,1,1
+server,39,2,2,1-4 obserwacje,0,1
+superficie,39,2,2,1-4 obserwacje,4,2
 altare,38,3,2,1-4 obserwacje,0,0
-avversario,38,3,3,1-4 obserwacje,3,7
-chip,38,1,1,1-4 obserwacje,9,7
-dialetto,38,2,2,1-4 obserwacje,9,4
-fenomeno,38,2,2,1-4 obserwacje,6,7
-inchiesta,38,3,1,1-4 obserwacje,5,6
-opinione,38,5,4,co najmniej 5 obserwacji,2,4
-truppa,38,0,0,brak danych,,
-votazione,38,0,0,brak danych,,
-band,37,3,3,1-4 obserwacje,8,2
-bilancio,37,2,2,1-4 obserwacje,1,9
-carro,37,2,2,1-4 obserwacje,9,0
-collaborazione,37,4,4,1-4 obserwacje,8,2
-dipinto,37,2,2,1-4 obserwacje,6,0
-doppietta,37,1,1,1-4 obserwacje,0,9
-folla,37,1,1,1-4 obserwacje,0,0
-impero,37,1,1,1-4 obserwacje,6,5
-proposito,37,0,0,brak danych,,
-rig,37,0,0,brak danych,,
-rischio,37,5,3,co najmniej 5 obserwacji,2,2
-saggio,37,4,4,1-4 obserwacje,1,2
+avversario,38,3,3,1-4 obserwacje,0,7
+dialetto,38,2,2,1-4 obserwacje,4,6
+fenomeno,38,2,2,1-4 obserwacje,4,4
+inchiesta,38,3,1,1-4 obserwacje,4,6
+opinione,38,5,4,co najmniej 5 obserwacji,0,3
+band,37,3,3,1-4 obserwacje,3,5
+bilancio,37,2,2,1-4 obserwacje,0,8
+carro,37,2,2,1-4 obserwacje,4,9
+collaborazione,37,4,4,1-4 obserwacje,3,6
+dipinto,37,2,2,1-4 obserwacje,4,0
+rischio,37,5,3,co najmniej 5 obserwacji,0,3
+saggio,37,4,4,1-4 obserwacje,0,2
 significato,37,9,4,co najmniej 5 obserwacji,0,0
-soccorso,37,4,3,1-4 obserwacje,1,3
-vigore,37,0,0,brak danych,,
-abitazione,36,1,1,1-4 obserwacje,7,6
-andata,36,1,1,1-4 obserwacje,0,9
-cavaliere,36,2,2,1-4 obserwacje,5,9
-clero,36,0,0,brak danych,,
-colonna,36,1,1,1-4 obserwacje,6,4
-comportamento,36,4,4,1-4 obserwacje,9,1
-condivisione,36,1,1,1-4 obserwacje,9,5
+soccorso,37,4,3,1-4 obserwacje,0,3
+cavaliere,36,2,2,1-4 obserwacje,3,7
+comportamento,36,4,4,1-4 obserwacje,4,8
 diffusione,36,5,3,co najmniej 5 obserwacji,0,0
-fata,36,1,1,1-4 obserwacje,9,5
 formula,36,6,3,co najmniej 5 obserwacji,0,0
-futuro,36,1,1,1-4 obserwacje,9,0
-lotta,36,1,1,1-4 obserwacje,7,7
-minaccia,36,4,4,1-4 obserwacje,2,2
-pratica,36,2,2,1-4 obserwacje,1,1
-promessa,36,5,4,co najmniej 5 obserwacji,2,7
-quotidiano,36,0,0,brak danych,,
-rappresentante,36,2,2,1-4 obserwacje,9,5
-sezione,36,1,1,1-4 obserwacje,0,0
-terrore,36,1,1,1-4 obserwacje,0,9
-centinaio,35,2,2,1-4 obserwacje,1,1
-contatto,35,5,5,co najmniej 5 obserwacji,3,3
-curiosità,35,2,2,1-4 obserwacje,2,1
-fama,35,5,2,co najmniej 5 obserwacji,3,5
-foresta,35,0,0,brak danych,,
-meta,35,2,2,1-4 obserwacje,9,7
-opposizione,35,2,2,1-4 obserwacje,5,3
-pilota,35,0,0,brak danych,,
-porto,35,1,1,1-4 obserwacje,9,9
-povero,35,1,1,1-4 obserwacje,8,4
-proprietario,35,1,1,1-4 obserwacje,9,0
-resistenza,35,7,5,co najmniej 5 obserwacji,1,8
-capitano,34,0,0,brak danych,,
-carabiniere,34,1,1,1-4 obserwacje,4,7
+minaccia,36,4,4,1-4 obserwacje,0,4
+pratica,36,2,2,1-4 obserwacje,0,0
+promessa,36,5,4,co najmniej 5 obserwacji,0,8
+rappresentante,36,2,2,1-4 obserwacje,2,5
+centinaio,35,2,2,1-4 obserwacje,0,1
+contatto,35,5,5,co najmniej 5 obserwacji,0,4
+curiosità,35,2,2,1-4 obserwacje,0,1
+fama,35,5,2,co najmniej 5 obserwacji,4,2
+meta,35,2,2,1-4 obserwacje,4,4
+opposizione,35,2,2,1-4 obserwacje,3,3
+resistenza,35,7,5,co najmniej 5 obserwacji,0,8
 comandamento,34,7,1,co najmniej 5 obserwacji,0,9
-compito,34,13,5,co najmniej 5 obserwacji,1,0
-composizione,34,3,3,1-4 obserwacje,2,1
-dovere,34,7,5,co najmniej 5 obserwacji,0,5
-esplosione,34,2,2,1-4 obserwacje,7,7
-fotocamera,34,0,0,brak danych,,
-importanza,34,11,5,co najmniej 5 obserwacji,4,0
-isomero,34,2,2,1-4 obserwacje,6,5
-mercoledì,34,1,1,1-4 obserwacje,7,8
-migliaio,34,3,3,1-4 obserwacje,7,0
-organo,34,2,2,1-4 obserwacje,2,1
-panno,34,2,2,1-4 obserwacje,3,2
-pietra,34,0,0,brak danych,,
-portiere,34,2,2,1-4 obserwacje,4,6
-produttore,34,1,1,1-4 obserwacje,8,4
-raccolta,34,1,1,1-4 obserwacje,9,5
-record,34,9,5,co najmniej 5 obserwacji,4,5
-serata,34,2,2,1-4 obserwacje,5,9
-sfida,34,4,3,1-4 obserwacje,5,9
-spettacolo,34,2,2,1-4 obserwacje,6,0
-supporto,34,4,4,1-4 obserwacje,4,0
-temperatura,34,2,2,1-4 obserwacje,4,3
-valle,34,0,0,brak danych,,
-abbazia,33,0,0,brak danych,,
-annuncio,33,1,1,1-4 obserwacje,7,8
-cambio,33,1,1,1-4 obserwacje,7,9
-canone,33,0,0,brak danych,,
-dimissione,33,7,3,co najmniej 5 obserwacji,9,7
-fiume,33,3,3,1-4 obserwacje,7,3
-foto,33,0,0,brak danych,,
-fotografia,33,2,1,1-4 obserwacje,6,5
-galleria,33,0,0,brak danych,,
-ira,33,0,0,brak danych,,
-limite,33,1,1,1-4 obserwacje,4,6
-luna,33,0,0,brak danych,,
-massa,33,3,3,1-4 obserwacje,0,3
-miracolo,33,4,2,1-4 obserwacje,2,9
-mistero,33,2,2,1-4 obserwacje,0,6
-mostra,33,4,3,1-4 obserwacje,3,8
-partite,33,0,0,brak danych,,
-poesia,33,4,4,1-4 obserwacje,9,4
-ponte,33,1,1,1-4 obserwacje,4,6
-risoluzione,33,5,4,co najmniej 5 obserwacji,9,9
-rispetto,33,2,2,1-4 obserwacje,3,2
+compito,34,13,5,co najmniej 5 obserwacji,0,0
+composizione,34,3,3,1-4 obserwacje,1,2
+dovere,34,7,5,co najmniej 5 obserwacji,1,0
+esplosione,34,2,2,1-4 obserwacje,2,5
+importanza,34,11,5,co najmniej 5 obserwacji,2,0
+isomero,34,2,2,1-4 obserwacje,3,4
+migliaio,34,3,3,1-4 obserwacje,4,0
+organo,34,2,2,1-4 obserwacje,0,1
+panno,34,2,2,1-4 obserwacje,1,1
+portiere,34,2,2,1-4 obserwacje,3,7
+record,34,9,5,co najmniej 5 obserwacji,4,2
+serata,34,2,2,1-4 obserwacje,3,7
+sfida,34,4,3,1-4 obserwacje,3,7
+spettacolo,34,2,2,1-4 obserwacje,4,0
+supporto,34,4,4,1-4 obserwacje,3,0
+temperatura,34,2,2,1-4 obserwacje,3,6
+dimissione,33,7,3,co najmniej 5 obserwacji,4,4
+fiume,33,3,3,1-4 obserwacje,3,4
+fotografia,33,2,1,1-4 obserwacje,3,4
+massa,33,3,3,1-4 obserwacje,4,9
+miracolo,33,4,2,1-4 obserwacje,0,8
+mistero,33,2,2,1-4 obserwacje,1,9
+mostra,33,4,3,1-4 obserwacje,1,7
+poesia,33,4,4,1-4 obserwacje,4,7
+risoluzione,33,5,4,co najmniej 5 obserwacji,0,5
+rispetto,33,2,2,1-4 obserwacje,1,1
 secondo,33,3,1,1-4 obserwacje,0,0
-senatore,33,1,1,1-4 obserwacje,9,0
-totale,33,2,2,1-4 obserwacje,6,0
-anello,32,6,5,co najmniej 5 obserwacji,3,3
-banco,32,2,2,1-4 obserwacje,6,0
-batteria,32,1,1,1-4 obserwacje,7,5
-core,32,0,0,brak danych,,
-data,32,1,1,1-4 obserwacje,0,0
-emittente,32,1,1,1-4 obserwacje,8,2
-erba,32,0,0,brak danych,,
-esistenza,32,3,3,1-4 obserwacje,8,4
-frutto,32,8,5,co najmniej 5 obserwacji,6,1
-gestione,32,0,0,brak danych,,
-gola,32,0,0,brak danych,,
-ingresso,32,4,4,1-4 obserwacje,3,9
-lume,32,3,2,1-4 obserwacje,9,9
-orbita,32,0,0,brak danych,,
-palazzo,32,2,2,1-4 obserwacje,0,6
-paradiso,32,3,2,1-4 obserwacje,7,0
-parete,32,2,2,1-4 obserwacje,1,1
-pelle,32,3,3,1-4 obserwacje,5,0
-pressi,32,0,0,brak danych,,
-protezione,32,2,2,1-4 obserwacje,1,1
-radio,32,0,0,brak danych,,
-registrazione,32,1,1,1-4 obserwacje,5,7
-saetta,32,5,4,co najmniej 5 obserwacji,2,9
-simbolo,32,0,0,brak danych,,
-spada,32,3,2,1-4 obserwacje,8,7
-affetto,31,0,0,brak danych,,
-catena,31,2,2,1-4 obserwacje,0,2
-circuito,31,0,0,brak danych,,
-comitato,31,0,0,brak danych,,
-contributo,31,10,5,co najmniej 5 obserwacji,6,0
-cp,31,0,0,brak danych,,
-delitto,31,4,2,1-4 obserwacje,2,9
-dichiarazione,31,2,2,1-4 obserwacje,7,9
-distribuzione,31,1,1,1-4 obserwacje,0,0
-foco,31,2,2,1-4 obserwacje,7,3
-gas,31,2,2,1-4 obserwacje,5,7
-geografia,31,1,1,1-4 obserwacje,0,9
-ginocchio,31,1,1,1-4 obserwacje,6,6
-inverno,31,0,0,brak danych,,
+totale,33,2,2,1-4 obserwacje,4,0
+anello,32,6,5,co najmniej 5 obserwacji,2,2
+banco,32,2,2,1-4 obserwacje,4,0
+esistenza,32,3,3,1-4 obserwacje,3,4
+frutto,32,8,5,co najmniej 5 obserwacji,4,0
+ingresso,32,4,4,1-4 obserwacje,1,7
+lume,32,3,2,1-4 obserwacje,0,5
+palazzo,32,2,2,1-4 obserwacje,1,9
+paradiso,32,3,2,1-4 obserwacje,4,0
+parete,32,2,2,1-4 obserwacje,0,0
+pelle,32,3,3,1-4 obserwacje,3,0
+protezione,32,2,2,1-4 obserwacje,0,0
+saetta,32,5,4,co najmniej 5 obserwacji,0,7
+spada,32,3,2,1-4 obserwacje,2,4
+catena,31,2,2,1-4 obserwacje,0,0
+contributo,31,10,5,co najmniej 5 obserwacji,4,0
+delitto,31,4,2,1-4 obserwacje,1,7
+dichiarazione,31,2,2,1-4 obserwacje,2,6
+foco,31,2,2,1-4 obserwacje,2,4
+gas,31,2,2,1-4 obserwacje,4,4
 miliardo,31,3,2,1-4 obserwacje,0,0
-mostro,31,2,2,1-4 obserwacje,9,5
-riduzione,31,2,2,1-4 obserwacje,1,1
-rumore,31,5,3,co najmniej 5 obserwacji,1,9
-senato,31,0,0,brak danych,,
-socio,31,2,2,1-4 obserwacje,0,2
-spedizione,31,3,3,1-4 obserwacje,9,3
-terreno,31,4,2,1-4 obserwacje,4,3
-torre,31,2,1,1-4 obserwacje,6,5
-affare,30,0,0,brak danych,,
-assalto,30,3,3,1-4 obserwacje,5,9
-balena,30,3,3,1-4 obserwacje,9,3
-cammino,30,3,3,1-4 obserwacje,9,9
-cardinale,30,0,0,brak danych,,
-cattolicismo,30,0,0,brak danych,,
-corona,30,3,3,1-4 obserwacje,0,5
-creazione,30,2,1,1-4 obserwacje,6,6
-dizionario,30,1,1,1-4 obserwacje,9,6
+mostro,31,2,2,1-4 obserwacje,2,4
+riduzione,31,2,2,1-4 obserwacje,0,0
+rumore,31,5,3,co najmniej 5 obserwacji,0,9
+socio,31,2,2,1-4 obserwacje,0,0
+spedizione,31,3,3,1-4 obserwacje,4,7
+terreno,31,4,2,1-4 obserwacje,3,3
+torre,31,2,1,1-4 obserwacje,3,5
+assalto,30,3,3,1-4 obserwacje,3,7
+balena,30,3,3,1-4 obserwacje,4,7
+cammino,30,3,3,1-4 obserwacje,0,5
+corona,30,3,3,1-4 obserwacje,2,9
+creazione,30,2,1,1-4 obserwacje,4,4
 eccezione,30,4,2,1-4 obserwacje,0,9
-foglia,30,1,1,1-4 obserwacje,4,3
-grandezza,30,2,2,1-4 obserwacje,1,8
-guida,30,1,1,1-4 obserwacje,7,8
-influenza,30,6,3,co najmniej 5 obserwacji,1,1
-ingegno,30,3,3,1-4 obserwacje,5,7
-martedì,30,1,1,1-4 obserwacje,8,3
-orecchio,30,0,0,brak danych,,
-patto,30,4,3,1-4 obserwacje,3,9
-pittura,30,0,0,brak danych,,
-realizzazione,30,1,1,1-4 obserwacje,7,3
-responsabile,30,1,1,1-4 obserwacje,0,9
-scoperta,30,1,1,1-4 obserwacje,8,4
-tela,30,0,0,brak danych,,
-tono,30,1,1,1-4 obserwacje,7,6
-trattato,30,1,1,1-4 obserwacje,0,0
-trionfo,30,1,1,1-4 obserwacje,9,3
-vergine,30,2,2,1-4 obserwacje,4,0
-verso,30,4,3,1-4 obserwacje,1,3
-web,30,1,1,1-4 obserwacje,5,7
-amicizia,29,3,3,1-4 obserwacje,8,4
-apertura,29,5,4,co najmniej 5 obserwacji,9,7
-architettura,29,1,1,1-4 obserwacje,5,7
-arcivescovo,29,0,0,brak danych,,
-attesa,29,1,1,1-4 obserwacje,4,6
-banca,29,0,0,brak danych,,
-banda,29,2,2,1-4 obserwacje,1,1
-caduta,29,1,1,1-4 obserwacje,7,7
-carbonio,29,3,3,1-4 obserwacje,2,1
-cattura,29,0,0,brak danych,,
-cerimonia,29,0,0,brak danych,,
-cervello,29,2,2,1-4 obserwacje,4,5
-commento,29,3,3,1-4 obserwacje,6,0
-decreto,29,0,0,brak danych,,
-delfino,29,1,1,1-4 obserwacje,6,6
-educazione,29,3,3,1-4 obserwacje,7,9
-eroe,29,1,1,1-4 obserwacje,7,7
-frazione,29,2,2,1-4 obserwacje,5,9
-furia,29,1,1,1-4 obserwacje,0,0
-gadolinio,29,1,1,1-4 obserwacje,9,5
-gatto,29,1,1,1-4 obserwacje,9,0
+grandezza,30,2,2,1-4 obserwacje,0,8
+influenza,30,6,3,co najmniej 5 obserwacji,0,0
+ingegno,30,3,3,1-4 obserwacje,4,5
+patto,30,4,3,1-4 obserwacje,1,7
+vergine,30,2,2,1-4 obserwacje,3,0
+verso,30,4,3,1-4 obserwacje,1,2
+amicizia,29,3,3,1-4 obserwacje,3,6
+apertura,29,5,4,co najmniej 5 obserwacji,1,7
+banda,29,2,2,1-4 obserwacje,0,1
+carbonio,29,3,3,1-4 obserwacje,0,2
+cervello,29,2,2,1-4 obserwacje,4,2
+commento,29,3,3,1-4 obserwacje,4,0
+educazione,29,3,3,1-4 obserwacje,4,5
+frazione,29,2,2,1-4 obserwacje,3,7
 giudizio,29,3,2,1-4 obserwacje,0,0
-imperatore,29,1,1,1-4 obserwacje,5,9
-lettura,29,1,1,1-4 obserwacje,0,9
-lira,29,4,4,1-4 obserwacje,6,0
-media,29,1,1,1-4 obserwacje,7,6
-medicina,29,1,1,1-4 obserwacje,7,6
-pellicola,29,1,1,1-4 obserwacje,9,0
-punteggio,29,3,2,1-4 obserwacje,9,3
-retrocessione,29,1,1,1-4 obserwacje,7,7
-scienziato,29,0,0,brak danych,,
-trasmissione,29,0,0,brak danych,,
-aeroporto,28,2,1,1-4 obserwacje,9,9
-archivio,28,2,2,1-4 obserwacje,6,7
-assemblea,28,1,1,1-4 obserwacje,0,9
-cambiamento,28,4,4,1-4 obserwacje,3,9
+lira,29,4,4,1-4 obserwacje,0,7
+punteggio,29,3,2,1-4 obserwacje,4,7
+aeroporto,28,2,1,1-4 obserwacje,0,5
+archivio,28,2,2,1-4 obserwacje,4,6
+cambiamento,28,4,4,1-4 obserwacje,1,7
 cenno,28,8,1,co najmniej 5 obserwacji,0,9
-collega,28,3,3,1-4 obserwacje,2,7
-compassione,28,6,2,co najmniej 5 obserwacji,0,5
-conflitto,28,2,2,1-4 obserwacje,7,8
-crescita,28,2,1,1-4 obserwacje,9,0
-definizione,28,2,2,1-4 obserwacje,5,3
-discussione,28,0,0,brak danych,,
-documento,28,2,2,1-4 obserwacje,0,2
-dì,28,2,2,1-4 obserwacje,9,5
-emergenza,28,0,0,brak danych,,
-esponente,28,2,2,1-4 obserwacje,8,3
-fantasia,28,3,2,1-4 obserwacje,3,0
-generazione,28,0,0,brak danych,,
-giovedì,28,0,0,brak danych,,
-indipendenza,28,4,3,1-4 obserwacje,6,5
-inferno,28,0,0,brak danych,,
-lega,28,0,0,brak danych,,
-lettore,28,0,0,brak danych,,
-mestiere,28,6,3,co najmniej 5 obserwacji,0,7
-militare,28,0,0,brak danych,,
-palco,28,1,1,1-4 obserwacje,5,3
-palo,28,1,1,1-4 obserwacje,4,4
-passeggero,28,0,0,brak danych,,
-percorso,28,3,3,1-4 obserwacje,6,7
-pioggia,28,1,1,1-4 obserwacje,9,3
-preghiera,28,6,3,co najmniej 5 obserwacji,0,7
-prigione,28,0,0,brak danych,,
-protocollo,28,2,1,1-4 obserwacje,5,7
-rappresentazione,28,1,1,1-4 obserwacje,9,6
+collega,28,3,3,1-4 obserwacje,3,9
+compassione,28,6,2,co najmniej 5 obserwacji,1,0
+conflitto,28,2,2,1-4 obserwacje,4,4
+crescita,28,2,1,1-4 obserwacje,4,9
+definizione,28,2,2,1-4 obserwacje,3,3
+documento,28,2,2,1-4 obserwacje,0,1
+dì,28,2,2,1-4 obserwacje,2,5
+esponente,28,2,2,1-4 obserwacje,4,7
+fantasia,28,3,2,1-4 obserwacje,2,0
+indipendenza,28,4,3,1-4 obserwacje,2,5
+mestiere,28,6,3,co najmniej 5 obserwacji,1,9
+percorso,28,3,3,1-4 obserwacje,4,6
+preghiera,28,6,3,co najmniej 5 obserwacji,1,9
+protocollo,28,2,1,1-4 obserwacje,4,5
 salto,28,8,3,co najmniej 5 obserwacji,0,9
-sciopero,28,1,1,1-4 obserwacje,8,7
-segnale,28,1,1,1-4 obserwacje,6,0
-soggetto,28,0,0,brak danych,,
-terremoto,28,0,0,brak danych,,
-tetto,28,1,1,1-4 obserwacje,0,0
-vendita,28,1,1,1-4 obserwacje,0,0
-altezza,27,2,2,1-4 obserwacje,4,5
-avventura,27,2,2,1-4 obserwacje,9,5
-bimbo,27,0,0,brak danych,,
-cannone,27,1,1,1-4 obserwacje,8,7
-collezione,27,4,3,1-4 obserwacje,6,4
-commissario,27,1,1,1-4 obserwacje,6,3
-conquista,27,0,0,brak danych,,
-corrente,27,1,1,1-4 obserwacje,4,4
-curva,27,1,1,1-4 obserwacje,4,6
+altezza,27,2,2,1-4 obserwacje,4,2
+avventura,27,2,2,1-4 obserwacje,2,6
+collezione,27,4,3,1-4 obserwacje,2,6
+dettaglio,27,3,3,1-4 obserwacje,4,0
+esposizione,27,3,3,1-4 obserwacje,2,5
+inganno,27,3,3,1-4 obserwacje,0,7
+interpretazione,27,2,2,1-4 obserwacje,4,0
+mancanza,27,3,2,1-4 obserwacje,0,1
+messaggio,27,2,2,1-4 obserwacje,2,4
+occhiata,27,5,2,co najmniej 5 obserwacji,4,0
+respiro,27,2,2,1-4 obserwacje,4,0
+sfera,27,2,2,1-4 obserwacje,4,9
+somma,27,5,3,co najmniej 5 obserwacji,0,5
+visione,27,3,3,1-4 obserwacje,1,2
+abitudine,26,4,2,1-4 obserwacje,0,4
+assenza,26,2,1,1-4 obserwacje,4,9
+bomba,26,2,1,1-4 obserwacje,4,3
+contratto,26,2,2,1-4 obserwacje,0,0
+debito,26,7,3,co najmniej 5 obserwacji,2,0
+imprenditore,26,2,2,1-4 obserwacje,0,5
+museo,26,3,3,1-4 obserwacje,0,5
+pazienza,26,5,2,co najmniej 5 obserwacji,1,1
+pianto,26,2,2,1-4 obserwacje,4,0
+traffico,26,2,2,1-4 obserwacje,3,6
+vendetta,26,4,1,1-4 obserwacje,0,9
+appello,25,6,2,co najmniej 5 obserwacji,0,9
+calore,25,2,2,1-4 obserwacje,0,9
+commedia,25,2,2,1-4 obserwacje,2,5
+pallone,25,7,5,co najmniej 5 obserwacji,2,4
+pinna,25,5,3,co najmniej 5 obserwacji,4,5
+sanzione,25,5,3,co najmniej 5 obserwacji,3,6
+vetro,25,2,2,1-4 obserwacje,0,5
+vizio,25,3,2,1-4 obserwacje,0,0
+applicazione,24,4,2,1-4 obserwacje,2,2
+arcipelago,24,2,1,1-4 obserwacje,4,7
+bontà,24,2,2,1-4 obserwacje,0,1
+buca,24,2,1,1-4 obserwacje,0,9
+condanna,24,3,3,1-4 obserwacje,2,6
+conforto,24,4,3,1-4 obserwacje,2,0
+disciplina,24,4,4,1-4 obserwacje,2,5
+elenco,24,4,4,1-4 obserwacje,0,7
+figliuola,24,2,2,1-4 obserwacje,4,0
+hardware,24,2,2,1-4 obserwacje,3,4
+messa,24,2,2,1-4 obserwacje,2,4
+paio,24,3,3,1-4 obserwacje,1,2
+rilievo,24,3,3,1-4 obserwacje,1,1
+scusa,24,7,6,co najmniej 5 obserwacji,0,4
+traguardo,24,3,1,1-4 obserwacje,4,2
+vertice,24,2,2,1-4 obserwacje,3,5
+allarme,23,5,2,co najmniej 5 obserwacji,4,1
+analisi,23,2,1,1-4 obserwacje,0,9
+cadavere,23,3,3,1-4 obserwacje,3,3
+circolo,23,2,2,1-4 obserwacje,4,6
+connessione,23,2,2,1-4 obserwacje,4,4
+esame,23,3,2,1-4 obserwacje,0,9
+illusione,23,2,2,1-4 obserwacje,0,0
+impressione,23,6,3,co najmniej 5 obserwacji,3,0
+incarico,23,11,7,co najmniej 5 obserwacji,4,1
+mandato,23,2,2,1-4 obserwacje,4,7
+match,23,3,3,1-4 obserwacje,0,5
+modifica,23,6,5,co najmniej 5 obserwacji,1,8
+obbligo,23,3,1,1-4 obserwacje,0,0
+patrimonio,23,2,2,1-4 obserwacje,1,9
+provvedimento,23,5,3,co najmniej 5 obserwacji,0,5
+set,23,5,3,co najmniej 5 obserwacji,3,7
+stomaco,23,3,2,1-4 obserwacje,0,0
+strage,23,3,1,1-4 obserwacje,0,9
+bus,22,3,2,1-4 obserwacje,1,2
+cerchio,22,2,2,1-4 obserwacje,4,9
+decina,22,2,2,1-4 obserwacje,3,6
+difensore,22,3,2,1-4 obserwacje,3,7
+dolcezza,22,2,2,1-4 obserwacje,0,0
+dominio,22,3,3,1-4 obserwacje,2,5
+filosofia,22,4,3,1-4 obserwacje,0,8
+ironia,22,3,3,1-4 obserwacje,4,5
+lancio,22,2,2,1-4 obserwacje,4,4
+noia,22,4,1,1-4 obserwacje,4,0
+possesso,22,6,3,co najmniej 5 obserwacji,0,5
+povertà,22,2,2,1-4 obserwacje,4,7
+ricorso,22,10,3,co najmniej 5 obserwacji,1,9
+riproduzione,22,2,2,1-4 obserwacje,4,4
+ritiro,22,3,2,1-4 obserwacje,4,4
+rivolta,22,3,3,1-4 obserwacje,1,2
+roba,22,4,3,1-4 obserwacje,4,7
+scrittura,22,2,2,1-4 obserwacje,3,0
+variazione,22,3,3,1-4 obserwacje,4,4
+aggiornamento,21,2,2,1-4 obserwacje,4,6
+carrozza,21,2,2,1-4 obserwacje,4,4
+configurazione,21,3,1,1-4 obserwacje,0,0
+conformazione,21,4,4,1-4 obserwacje,3,4
+dipartimento,21,3,2,1-4 obserwacje,4,4
+filo,21,2,2,1-4 obserwacje,4,0
+infanzia,21,2,2,1-4 obserwacje,4,4
+marcatore,21,2,2,1-4 obserwacje,3,7
+matematica,21,2,2,1-4 obserwacje,4,1
+osservazione,21,5,5,co najmniej 5 obserwacji,1,7
+palla,21,3,3,1-4 obserwacje,4,7
+posta,21,2,2,1-4 obserwacje,3,7
+probabilità,21,4,1,1-4 obserwacje,0,0
+scandalo,21,2,2,1-4 obserwacje,0,9
+stima,21,6,3,co najmniej 5 obserwacji,0,0
+tedesco,21,2,2,1-4 obserwacje,4,7
+tesoro,21,5,5,co najmniej 5 obserwacji,2,9
+certezza,20,2,2,1-4 obserwacje,0,1
+comizio,20,2,2,1-4 obserwacje,4,5
+cuor,20,4,1,1-4 obserwacje,0,0
+destino,20,2,2,1-4 obserwacje,0,1
+esito,20,5,4,co najmniej 5 obserwacji,3,0
+facoltà,20,2,1,1-4 obserwacje,0,0
+grido,20,5,5,co najmniej 5 obserwacji,4,1
+insieme,20,3,3,1-4 obserwacje,4,0
+perdita,20,4,4,1-4 obserwacje,1,2
+pressione,20,4,2,1-4 obserwacje,0,9
+profumo,20,4,4,1-4 obserwacje,4,0
+pugno,20,4,4,1-4 obserwacje,4,1
+rock,20,2,2,1-4 obserwacje,0,8
+rotazione,20,3,3,1-4 obserwacje,4,4
+spiegazione,20,7,5,co najmniej 5 obserwacji,1,1
+bicchiere,19,7,5,co najmniej 5 obserwacji,0,5
+confusione,19,2,2,1-4 obserwacje,4,6
+cortesia,19,2,1,1-4 obserwacje,4,6
+elicottero,19,2,2,1-4 obserwacje,4,9
+foglio,19,3,3,1-4 obserwacje,0,4
+impatto,19,4,2,1-4 obserwacje,0,0
+invito,19,3,2,1-4 obserwacje,2,4
+negozio,19,2,2,1-4 obserwacje,2,6
+parere,19,5,4,co najmniej 5 obserwacji,1,9
+preferenza,19,7,5,co najmniej 5 obserwacji,4,0
+rifugio,19,4,4,1-4 obserwacje,4,2
+riserva,19,4,4,1-4 obserwacje,1,3
+simpatia,19,2,2,1-4 obserwacje,4,9
+sire,19,3,3,1-4 obserwacje,0,7
+sorpresa,19,2,2,1-4 obserwacje,2,2
+suolo,19,2,2,1-4 obserwacje,4,3
+tasso,19,3,2,1-4 obserwacje,1,2
+zecchino,19,4,4,1-4 obserwacje,3,3
+acido,18,2,1,1-4 obserwacje,4,3
+avvio,18,5,2,co najmniej 5 obserwacji,4,0
+beneficio,18,3,3,1-4 obserwacje,0,3
+concorrente,18,2,2,1-4 obserwacje,0,1
+convento,18,2,2,1-4 obserwacje,3,7
+eredità,18,2,2,1-4 obserwacje,4,7
+fumo,18,2,2,1-4 obserwacje,2,5
+meglio,18,3,2,1-4 obserwacje,2,0
+mossa,18,4,2,1-4 obserwacje,0,6
+rappresentanza,18,2,2,1-4 obserwacje,2,2
+reparto,18,2,2,1-4 obserwacje,4,2
+sacrificio,18,3,1,1-4 obserwacje,0,9
+solidarietà,18,3,3,1-4 obserwacje,4,7
+vicinanza,18,2,2,1-4 obserwacje,4,5
+atterraggio,17,2,2,1-4 obserwacje,2,5
+caffè,17,2,2,1-4 obserwacje,0,6
+civile,17,2,2,1-4 obserwacje,4,5
+compenso,17,5,5,co najmniej 5 obserwacji,1,3
+credenza,17,2,2,1-4 obserwacje,4,5
+dignità,17,2,2,1-4 obserwacje,0,1
+esperimento,17,2,1,1-4 obserwacje,0,9
+faccenda,17,2,2,1-4 obserwacje,0,0
+firma,17,3,1,1-4 obserwacje,4,7
+freddo,17,2,1,1-4 obserwacje,2,5
+processore,17,3,3,1-4 obserwacje,1,2
+radice,17,4,2,1-4 obserwacje,0,0
+registro,17,2,2,1-4 obserwacje,3,4
+responsabilità,17,2,2,1-4 obserwacje,1,0
+riconoscimento,17,2,2,1-4 obserwacje,2,6
+rotta,17,4,4,1-4 obserwacje,0,7
+sacco,17,4,3,1-4 obserwacje,1,9
+sembianza,17,3,3,1-4 obserwacje,0,4
+soddisfazione,17,4,3,1-4 obserwacje,3,0
+sostegno,17,5,4,co najmniej 5 obserwacji,2,0
+torto,17,10,4,co najmniej 5 obserwacji,2,0
+tradimento,17,3,3,1-4 obserwacje,1,8
+velo,17,3,3,1-4 obserwacje,4,6
+ammirazione,16,2,1,1-4 obserwacje,4,5
+apparizione,16,3,1,1-4 obserwacje,0,9
+borsa,16,4,3,1-4 obserwacje,1,0
+buono,16,3,3,1-4 obserwacje,0,2
+candidatura,16,6,5,co najmniej 5 obserwacji,1,3
+centesimo,16,4,2,1-4 obserwacje,0,0
+concentrazione,16,4,3,1-4 obserwacje,1,2
+credito,16,2,2,1-4 obserwacje,2,6
+difetto,16,5,3,co najmniej 5 obserwacji,0,0
+disagio,16,6,3,co najmniej 5 obserwacji,1,3
+duello,16,2,1,1-4 obserwacje,0,0
+farmaco,16,3,2,1-4 obserwacje,3,4
+fiato,16,6,2,co najmniej 5 obserwacji,0,0
+gusto,16,2,2,1-4 obserwacje,1,1
+mazzo,16,2,2,1-4 obserwacje,0,2
+nuvola,16,4,4,1-4 obserwacje,4,5
+parrucca,16,3,3,1-4 obserwacje,2,2
+presidenza,16,4,2,1-4 obserwacje,3,4
+salvezza,16,2,2,1-4 obserwacje,3,3
+seggio,16,2,2,1-4 obserwacje,2,6
+sospiro,16,2,2,1-4 obserwacje,2,4
+status,16,6,6,co najmniej 5 obserwacji,1,3
+tipologia,16,2,2,1-4 obserwacje,0,0
+tormento,16,2,2,1-4 obserwacje,0,0
+trasferimento,16,2,2,1-4 obserwacje,0,2
+abilità,15,2,2,1-4 obserwacje,1,0
+angoscia,15,2,2,1-4 obserwacje,3,6
+appoggio,15,4,2,1-4 obserwacje,4,0
+biglietto,15,5,5,co najmniej 5 obserwacji,1,3
+capriccio,15,2,2,1-4 obserwacje,0,1
+cifra,15,5,5,co najmniej 5 obserwacji,4,1
+condotta,15,2,2,1-4 obserwacje,0,4
+custodia,15,2,2,1-4 obserwacje,3,5
+denominazione,15,4,2,1-4 obserwacje,3,4
+disastro,15,2,2,1-4 obserwacje,2,6
+disponibilità,15,5,4,co najmniej 5 obserwacji,2,2
+equilibrio,15,3,3,1-4 obserwacje,4,2
+gomma,15,2,1,1-4 obserwacje,3,4
+immersione,15,3,2,1-4 obserwacje,4,4
+indirizzo,15,2,2,1-4 obserwacje,3,4
+innovazione,15,3,3,1-4 obserwacje,2,4
+isotope,15,3,3,1-4 obserwacje,1,2
+meccanismo,15,3,3,1-4 obserwacje,4,6
+modulo,15,2,2,1-4 obserwacje,1,1
+novità,15,2,2,1-4 obserwacje,4,6
+orecchia,15,2,1,1-4 obserwacje,0,0
+pigione,15,4,4,1-4 obserwacje,1,2
+presa,15,2,2,1-4 obserwacje,3,7
+quarto,15,2,2,1-4 obserwacje,0,1
+rimonta,15,4,3,1-4 obserwacje,3,6
+saluto,15,2,2,1-4 obserwacje,0,9
+sasso,15,2,2,1-4 obserwacje,4,3
+sceneggiatura,15,2,1,1-4 obserwacje,4,6
+serpente,15,2,2,1-4 obserwacje,4,9
+sospensione,15,2,2,1-4 obserwacje,2,5
+spostamento,15,4,4,1-4 obserwacje,4,9
+statistica,15,2,1,1-4 obserwacje,0,9
+tendenza,15,2,2,1-4 obserwacje,0,1
+valutazione,15,3,3,1-4 obserwacje,3,4
+vero,15,2,1,1-4 obserwacje,2,4
+avvenire,14,2,2,1-4 obserwacje,4,9
+blog,14,2,2,1-4 obserwacje,0,1
+bugia,14,5,1,co najmniej 5 obserwacji,2,4
+ducato,14,2,1,1-4 obserwacje,4,5
+elemosina,14,3,1,1-4 obserwacje,2,5
+fondamento,14,3,3,1-4 obserwacje,1,7
+fosforo,14,3,2,1-4 obserwacje,4,9
+guasto,14,3,1,1-4 obserwacje,0,0
+imbarcazione,14,2,2,1-4 obserwacje,4,2
+immaginazione,14,2,2,1-4 obserwacje,2,4
+invidia,14,2,2,1-4 obserwacje,0,8
+manifestante,14,2,2,1-4 obserwacje,4,7
+mar,14,2,2,1-4 obserwacje,0,9
+margine,14,2,2,1-4 obserwacje,0,5
+nomina,14,2,2,1-4 obserwacje,3,6
+particella,14,2,2,1-4 obserwacje,2,6
+procuratore,14,2,2,1-4 obserwacje,4,9
+rimedio,14,4,3,1-4 obserwacje,1,1
+rovina,14,2,1,1-4 obserwacje,4,9
+satellite,14,2,2,1-4 obserwacje,4,3
+stabilità,14,2,2,1-4 obserwacje,4,0
+veste,14,3,2,1-4 obserwacje,0,0
+asilo,13,4,3,1-4 obserwacje,3,3
+bando,13,2,2,1-4 obserwacje,3,6
+campana,13,2,2,1-4 obserwacje,0,5
+colazione,13,4,2,1-4 obserwacje,0,9
+concorrenza,13,2,2,1-4 obserwacje,3,3
+conferma,13,2,1,1-4 obserwacje,0,0
+decorazione,13,3,2,1-4 obserwacje,2,4
+deviazione,13,4,4,1-4 obserwacje,1,2
+dialogo,13,2,2,1-4 obserwacje,3,3
+distinzione,13,2,1,1-4 obserwacje,0,9
+duo,13,2,2,1-4 obserwacje,0,1
+eccesso,13,3,3,1-4 obserwacje,0,2
+massimo,13,2,2,1-4 obserwacje,0,0
+odore,13,3,2,1-4 obserwacje,2,5
+priorità,13,3,1,1-4 obserwacje,0,0
+retta,13,6,1,co najmniej 5 obserwacji,4,0
+ripetizione,13,3,3,1-4 obserwacje,1,8
+riverenza,13,5,1,co najmniej 5 obserwacji,0,9
+rubrica,13,3,3,1-4 obserwacje,0,7
+sensazione,13,2,2,1-4 obserwacje,1,0
+sensibilità,13,3,3,1-4 obserwacje,3,4
+specchio,13,3,3,1-4 obserwacje,1,2
+terrorismo,13,2,2,1-4 obserwacje,0,8
+timore,13,2,2,1-4 obserwacje,1,0
+ascolto,12,3,2,1-4 obserwacje,4,0
+eco,12,5,2,co najmniej 5 obserwacji,1,9
+emozione,12,2,2,1-4 obserwacje,4,6
+eutanasia,12,2,2,1-4 obserwacje,4,3
+facciata,12,2,2,1-4 obserwacje,3,6
+ferita,12,2,2,1-4 obserwacje,0,8
+finanziere,12,2,2,1-4 obserwacje,4,7
+fondaco,12,2,1,1-4 obserwacje,4,5
+freno,12,3,3,1-4 obserwacje,4,0
+garanzia,12,2,2,1-4 obserwacje,2,5
+laurea,12,3,2,1-4 obserwacje,0,5
+nucleo,12,2,2,1-4 obserwacje,4,5
+ostacolo,12,3,3,1-4 obserwacje,4,7
+passeggiata,12,3,2,1-4 obserwacje,0,9
+procedimento,12,2,2,1-4 obserwacje,2,6
+progresso,12,3,3,1-4 obserwacje,1,8
+prototipo,12,2,2,1-4 obserwacje,0,1
+rado,12,2,2,1-4 obserwacje,0,8
+rendita,12,2,2,1-4 obserwacje,0,1
+rialzo,12,2,1,1-4 obserwacje,4,4
+riflesso,12,3,1,1-4 obserwacje,0,0
+traversa,12,3,1,1-4 obserwacje,3,6
+uccisione,12,3,3,1-4 obserwacje,4,9
+acquisizione,11,3,3,1-4 obserwacje,4,7
+adattamento,11,2,2,1-4 obserwacje,3,3
+aggiunta,11,2,2,1-4 obserwacje,3,6
+brivido,11,2,2,1-4 obserwacje,2,4
+concessione,11,2,1,1-4 obserwacje,2,5

@@ -17,7 +17,7 @@ npm run dev
 
 Otwórz adres wyświetlony w terminalu, domyślnie **http://127.0.0.1:5173/**. Terminal powinien pozostać otwarty podczas korzystania z aplikacji; `Ctrl+C` zatrzymuje serwer. Jeśli port jest zajęty, aplikacja uruchomi się na kolejnym wolnym porcie.
 
-Słownik jest dołączony do aplikacji. Do jej uruchomienia nie trzeba instalować Pythona, pobierać korpusu ani modelu językowego. Aplikacja pozwala budować zdania SVO i SV, wybierać czas oraz łączyć dwie części zdania spójnikami. [Przewodnik użytkownika](cwl/kreator-zdan/docs/przewodnik.md) opisuje kolejne kroki.
+Słownik jest dołączony do aplikacji. Do jej uruchomienia nie trzeba instalować Pythona, pobierać korpusu ani modelu językowego. Aplikacja pozwala budować zdania SVO i SV, wybierać czas i tryb, ćwiczyć stronę bierną, pytania, przeczenia oraz łączyć dwa człony spójnikami. [Przewodnik użytkownika](cwl/kreator-zdan/docs/przewodnik.md) opisuje kolejne kroki.
 
 ## Sprawozdanie i części projektu
 

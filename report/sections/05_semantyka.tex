@@ -21,33 +21,31 @@ Przed wyborem słownictwa i ekstrakcją par zastosowano jednakową kontrolę for
 
 Poprawne rzeczowniki, np. \itword{regia} i nazwy miesięcy, pozostają w słownictwie. Filtr opiera się na budowie tokenu i lematu.
 
-Ranking rzeczowników oparto na wszystkich wystąpieniach lematów \texttt{NOUN} po filtracji. Wybrano 1000 najczęstszych. Ranking czasowników powstał z liczby bezpośrednich użyć z rzeczownikowym dopełnieniem w całym korpusie, przed ograniczeniem rzeczowników do docelowej listy. Wybrano 100 czasowników; remisy rozstrzygano alfabetycznie.
+Wybrano 100 czasowników według liczby bezpośrednich użyć z rzeczownikowym dopełnieniem. Dla tych czasowników wyznaczono listę rzeczowników z co najmniej dwiema obserwacjami VO. Warunek spełniło 1235 kandydatów. Spośród nich wybrano 1000 najczęstszych lematów rzeczownikowych według wszystkich wystąpień w korpusie. Remisy rozstrzygano alfabetycznie. Regułę ustalono przed uczeniem mapy.
 
 \subsection{Macierz i pokrycie}
 Dla rzeczownika $n_i$ i czasownika $v_j$ zdefiniowano
 \begin{equation}C_{ij}=\#\{\text{rozpoznane wystąpienia } n_i \text{ jako obj czasownika }v_j\}.\end{equation}
-Macierz ma 1000 wierszy i 100 kolumn. Zawiera 5297 obserwacji par. Powtarzające się użycia zwiększają licznik tej samej komórki.
+Macierz ma 1000 wierszy i 100 kolumn. Zawiera 6054 obserwacji par. Powtarzające się użycia zwiększają licznik tej samej komórki.
 \begin{table}[H]\centering\caption{Pokrycie macierzy po filtracji leksykalnej.}\label{tab:sem-coverage}
 \begin{tabular}{lr}\toprule Właściwość & Wartość\\\midrule
 Liczba rzeczowników &1000\\Liczba czasowników &100\\
-Suma obserwacji par &5297\\Rzeczowniki z niezerowym profilem &864\\
-Rzeczowniki bez obserwacji par &136\\Rzeczowniki z 1-4 obserwacjami &498\\
-Rzeczowniki z co najmniej 5 obserwacjami &366\\\bottomrule\end{tabular}\end{table}
+Suma obserwacji par &6054\\Rzeczowniki z niezerowym profilem &1000\\
+Rzeczowniki bez obserwacji par &0\\Rzeczowniki z 2-4 obserwacjami &592\\
+Rzeczowniki z co najmniej 5 obserwacjami &408\\\bottomrule\end{tabular}\end{table}
 \rys{figures/semantyka/coverage.png}{Pokrycie rzeczowników i rozkład liczby obserwacji po filtracji.}{fig:sem-coverage}
-Wszystkie 1000 słów pozostają w macierzy i raporcie, natomiast do uczenia trafiają 864 wiersze niezerowe. Wiersze zerowe nie otrzymują współrzędnych ani kategorii. Zero oznacza brak zaobserwowanej pary.
-
-Aż 498 słów ma od jednej do czterech obserwacji, czyli ponad połowa wszystkich aktywnych profili. Pojedyncze zdanie może silnie zmienić taki wektor.
+Do uczenia użyto wszystkich 1000 profili. Spośród nich 592 mają od dwóch do czterech obserwacji.
 \FloatBarrier
 
 \subsection{Transformacja i normalizacja}
 Surowe częstości zależą od popularności słów. Reprezentacja główna zmniejsza dominację dużych liczników przez transformację logarytmiczną:
 \begin{equation}z_{ij}=\ln(1+C_{ij}),\qquad x_i=\frac{z_i}{\|z_i\|_2}.\end{equation}
-Wariant bazowy normalizuje bezpośrednio zliczenia: $x_i^{\mathrm{base}}=C_i/\|C_i\|_2$. Dla wierszy zerowych nie wykonuje się dzielenia i pozostawia zera, a następnie wyłącza je z uczenia. Normalizacja ustala długość niezerowego wektora na jeden i pozwala porównywać rozkład współrzędnych.
+Wariant bazowy normalizuje bezpośrednio zliczenia: $x_i^{\mathrm{base}}=C_i/\|C_i\|_2$. Normalizacja ustala długość niezerowego wektora na jeden i pozwala porównywać rozkład współrzędnych.
 
-Logarytm osłabia różnicę między np. 1 i 20 obserwacjami. Po normalizacji słowa mające po jednym użyciu tego samego czasownika otrzymują identyczne wektory.
+Logarytm osłabia różnicę między np. 1 i 20 obserwacjami. Po normalizacji słowa mające obserwacje wyłącznie dla tego samego czasownika otrzymują identyczne wektory.
 
 \subsection{Własna implementacja SOM}
-Mapa składa się z prostokątnej siatki prototypów. Każdy neuron $r$ ma współrzędne $p_r$ na siatce i wektor wag $w_r\in\mathbb R^{100}$. Po przedstawieniu próbki wybierany jest neuron zwycięski (BMU):
+Mapa składa się z $5\times10$ prototypów, czyli dokładnie 50 neuronów. Każdy neuron $r$ ma współrzędne $p_r$ na siatce i wektor wag $w_r\in\mathbb R^{100}$. Po przedstawieniu próbki wybierany jest neuron zwycięski (BMU):
 \begin{equation}b(x)=\operatorname*{arg\,min}_r\|x-w_r\|_2.\end{equation}
 Przy remisie wybór jest deterministyczny według kolejności wierszowej. Siatka nie zawija się na brzegach. Inicjalizacja losuje ze zwracaniem wektory wejściowe, a przed każdą epoką próbki są tasowane przy ustalonym ziarnie generatora.
 
@@ -62,7 +60,7 @@ Zastosowano 50 epok. Tempo uczenia maleje liniowo od 0,5 do 0,05, a promień od 
 
 \begin{enumerate}
 \item Zainicjalizuj wagi przez losowanie wektorów danych z ustalonym ziarnem.
-\item Dla każdej epoki wylosuj kolejność 864 aktywnych próbek.
+\item Dla każdej epoki wylosuj kolejność 1000 aktywnych próbek.
 \item Dla próbki oblicz odległości do prototypów i wybierz BMU.
 \item Wyznacz aktualne tempo uczenia, promień oraz wpływ sąsiedztwa.
 \item Zaktualizuj wektory wag według podanego wzoru.
@@ -71,7 +69,7 @@ Zastosowano 50 epok. Tempo uczenia maleje liniowo od 0,5 do 0,05, a promień od 
 Implementacja wykorzystuje obliczenia tablicowe NumPy, bez gotowej biblioteki SOM. Sprawdzono m.in. wybór BMU, pojedynczą aktualizację porównaną z ręcznym obliczeniem, odtwarzalność, odrzucanie zerowych i niepoprawnych wejść oraz metryki mapy. Wykonano także próbę na małych sztucznych danych o dwóch skupieniach.
 
 \subsection{Eksperyment i definicje metryk}
-Porównano dwie reprezentacje, siatki $8\times8$ i $10\times10$ oraz ziarna 11, 23 i 47. Daje to 12 uruchomień z tymi samymi pozostałymi parametrami. Mapy uczono na całej liście aktywnych rzeczowników.
+Porównano dwie reprezentacje, siatkę $5\times10$ oraz ziarna 11, 23 i 47. Daje to 6 uruchomień z tymi samymi pozostałymi parametrami. Mapy uczono na całej liście aktywnych rzeczowników.
 
 Błąd kwantyzacji to średnia odległość próbki do prototypu zwycięskiego:
 \begin{equation}E_Q=\frac{1}{n}\sum_{i=1}^n\|x_i-w_{b(x_i)}\|_2.\end{equation}
@@ -86,26 +84,25 @@ Następnie uśrednia się wynik po trzech parach ziaren dla tej samej siatki i r
 \input{tables/experiments}
 Błędy kwantyzacji porównujemy w obrębie tej samej reprezentacji. Porównanie trzech ziaren pokazuje zmienność wyników między uruchomieniami.
 
-Dla głównej reprezentacji wybierano siatkę o najmniejszym średnim błędzie topograficznym, następnie większej stabilności i mniejszym rozmiarze. Spośród trzech uruchomień tej siatki pokazano to z medianowym błędem topograficznym; remisy rozstrzygały błąd kwantyzacji i ziarno.
+Dla głównej reprezentacji wybrano uruchomienie z medianowym błędem topograficznym. Remisy rozstrzygały błąd kwantyzacji i ziarno.
 
 \subsection{Wynik i wizualizacja mapy}
-Wybrano \texttt{log\_l2-10x10-seed23}. Błąd kwantyzacji wyniósł 0,7395, topograficzny 0,0463, a zajętych było 93 ze 100 neuronów. Średnia stabilność sąsiedztw dla tej siatki i reprezentacji wyniosła 0,4158.
+Wybrano \texttt{log\_l2-5x10-seed11}. Błąd kwantyzacji wyniósł 0,7836, topograficzny 0,0670, a średnia stabilność sąsiedztw 0,3931. Wszystkie 50 neuronów otrzymało przypisania.
 \rys{figures/semantyka/training.png}{Historia błędu kwantyzacji wybranego uruchomienia.}{fig:training}
 \rys[.84]{figures/semantyka/u_matrix.png}{U-matrix: średnia odległość prototypu do sąsiadów współdzielących krawędź.}{fig:umatrix}
 U-matrix wykorzystuje istniejących sąsiadów, więc neurony brzegowe mają ich mniej. Wyższe wartości wskazują większe różnice między sąsiednimi profilami.
-\rys[.84]{figures/semantyka/occupancy.png}{Obsadzenie neuronów w wybranym uruchomieniu. Puste neurony są częścią mapy, a zerowe profile rzeczowników pozostają poza nią.}{fig:occupancy}
+\rys[.84]{figures/semantyka/occupancy.png}{Obsadzenie neuronów w wybranym uruchomieniu.}{fig:occupancy}
 \rys{figures/semantyka/representatives.png}{Przykładowi reprezentanci zajętych neuronów.}{fig:representatives}
 \FloatBarrier
 
-\subsection{Interpretacja trzech obszarów}
-\paragraph{Neuron (0, 9): wspólny czasownik ogólny.}
-Obszar zawiera 31 rzeczowników i 103 obserwacje. Aż 90 dotyczy \itword{fare}. Konstrukcje z \itword{viaggio}, \itword{scelta}, \itword{riferimento} i \itword{eccezione} mają wspólny czasownik, ale \itword{regina}, \itword{segretario} i \itword{notte} należą do różnych kategorii znaczeniowych. Ponadto 24 słowa mają mniej niż pięć obserwacji. Grupę łączy użycie czasownika ogólnego, przy zróżnicowanej tematyce rzeczowników.
+\subsection{Ocena klastrów}
+Za jednorodne pole przyjęto grupę co najmniej dwóch rzeczowników, której pełny skład można opisać konkretnym wspólnym zakresem znaczeniowym. Każdy neuron oceniono na podstawie pełnej listy przypisań, korzystając z dominujących czasowników jako wskazówek. Wykaz ocen zamieszczono w dodatku~\ref{sec:cluster-assessment}.
 
-\paragraph{Neuron (7, 6): profile zróżnicowane.}
-W grupie występuje 13 rzeczowników, m.in. \itword{stagione}, \itword{utente}, \itword{cucina} i \itword{cetaceo}. Całość opiera się na 15 obserwacjach, a każde słowo ma najwyżej cztery. Wśród czasowników są \itword{ottenere}, \itword{guardare} i \itword{giocare}. Grupa ma zróżnicowane słownictwo i niewielką liczbę obserwacji.
+Stwierdzono 46 grup mieszanych i cztery klastry jednowyrazowe: \itword{lettera}, \itword{voto}, \itword{piede} i \itword{musica}. Żaden neuron nie pozostał pusty. Przy przyjętym kryterium nie stwierdzono jednorodnego wielowyrazowego pola.
 
-\paragraph{Neuron (8, 7): słabe pokrycie.}
-Obszar obejmuje 13 rzeczowników i 21 obserwacji. Zawiera m.in. \itword{ministro}, \itword{cavallo}, \itword{cibo} i \itword{spada}. Najczęstsze czasowniki \itword{ricevere}, \itword{comprendere} i \itword{toccare} mają po trzy wystąpienia. Wszystkie słowa są słabo reprezentowane. Przy tak małych licznikach dodanie lub błędne rozpoznanie pojedynczego zdania może istotnie zmienić położenie słowa.
+Neuron (3, 7) zawiera 23 rzeczowniki. Wyróżnia się podgrupa sportowa, m.in. \itword{campionato}, \itword{torneo}, \itword{medaglia}, \itword{portiere} i \itword{marcatore}. Wśród dominujących czasowników są \itword{vincere} i \itword{conquistare}. W tym samym klastrze występują również \itword{isola} i \itword{convento}.
+
+W neuronie (4, 6) współwystępują terminy związane z publikacją, np. \itword{romanzo}, \itword{racconto}, \itword{articolo} i \itword{intervista}. Wśród częstych czasowników jest \itword{pubblicare}. Zbiór 29 przypisanych rzeczowników obejmuje także \itword{braccio}, \itword{monte} i \itword{chiave}.
 
 \subsection{Ograniczenia i wnioski z etapu}
 Przeprowadzono anotację, filtrację słownictwa, budowę wektorów, własne uczenie SOM i porównanie map. Otrzymane obszary łączą rzeczowniki o podobnych profilach czasownikowych. Ich interpretację utrudniają mała liczba par, błędy anotacji, wieloznaczność lematów, dawne formy i dominacja czasowników ogólnych.

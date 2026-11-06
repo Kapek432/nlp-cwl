@@ -4,4 +4,61 @@ Poniższe zestawienie obejmuje wszystkie 100 typów o największej liczbie róż
 \section{Parametry doświadczeń}
 W statystyce stosowano wariant apostrofów \texttt{split}, ziarno generatora 42, kontrolną próbę 100\,000 tokenów, zakres Zipfa 10-3000 i krok Heapsa 1000 tokenów. Sąsiedztwo wyrazowe ma okno jeden token po każdej stronie. Selekcja słów charakterystycznych wymaga co najmniej 50 wystąpień w całości i używa wygładzania o jeden.
 
-W semantyce wszystkie konfiguracje używają 50 epok, tempa uczenia 0,5 do 0,05 i końcowego promienia 1. Początkowy promień wynosi 4 dla siatki $8\times8$ i 5 dla $10\times10$. Porównano ziarna 11, 23 i 47 oraz reprezentacje \texttt{log\_l2} i \texttt{count\_l2}. Przy wyborze mapy stosowano kolejno średni błąd topograficzny, stabilność i wielkość siatki. Do prezentacji wybrano medianowe uruchomienie siatki według opisanej reguły.
+W semantyce zastosowano siatkę $5\times10$, 50 epok, tempo uczenia od 0,5 do 0,05 i promień sąsiedztwa od 5 do 1. Porównano ziarna 11, 23 i 47 oraz reprezentacje \texttt{log\_l2} i \texttt{count\_l2}. Pokazano uruchomienie głównej reprezentacji o medianowym błędzie topograficznym.
+
+\section{Ocena wszystkich neuronów}
+\label{sec:cluster-assessment}
+\begin{longtable}{rrr>{\raggedright\arraybackslash}p{.65\linewidth}}
+\toprule Wiersz & Kolumna & Słowa & Ocena i przykłady \\ \midrule \endhead
+0 & 0 & 76 & Grupa mieszana. Potrzeby i uczucia: bisogno, fame, vergogna obok przedmiotów i pojęć. \\
+0 & 1 & 26 & Grupa mieszana. Cechy i zdolności: carattere, capacità, dignità obok osób i przedmiotów. \\
+0 & 2 & 23 & Grupa mieszana. Instytucje i miejsca: polizia, ufficio, bottega obok pojęć i materiałów. \\
+0 & 3 & 18 & Grupa mieszana. Działania i ich wyniki: sviluppo, attività, successo obok części ciała i przedmiotów. \\
+0 & 4 & 16 & Grupa mieszana. Pozycja i władza: governo, titolo, controllo obok osób i przedmiotów. \\
+0 & 5 & 36 & Grupa mieszana. Decyzje i inicjatywy: decisione, iniziativa, provvedimento obok przedmiotów i miejsc. \\
+0 & 6 & 14 & Grupa mieszana. Wyrażenia z fare, m.in. fare parte i fare posto. Rzeczowniki mają różne znaczenia. \\
+0 & 7 & 20 & Grupa mieszana. Komunikacja: proposta, descrizione, conferenza obok osób i przedmiotów. \\
+0 & 8 & 26 & Grupa mieszana. Działania: atto, tentativo, sforzo obok mediów i zjawisk. \\
+0 & 9 & 45 & Grupa mieszana. Czynności i wydarzenia: viaggio, visita, passeggiata obok osób i zwierząt. \\
+1 & 0 & 15 & Grupa mieszana. Miejsca: luogo, area, stanza, sede obok uczuć i obowiązków. \\
+1 & 1 & 24 & Grupa mieszana. Cechy i zdolności: forza, caratteristica obok części ciała i przedmiotów. \\
+1 & 2 & 26 & Grupa mieszana. Miary i ilości: prezzo, tasso, concentrazione obok części ciała i przedmiotów. \\
+1 & 3 & 20 & Grupa mieszana. Komunikacja i kultura: lingua, frase, cultura obok osób i przedmiotów. \\
+1 & 4 & 1 & Pojedyncze słowo. lettera. \\
+1 & 5 & 3 & Grupa mieszana. Czas, obraz i proces: giornata, immagine, processo. \\
+1 & 6 & 1 & Pojedyncze słowo. voto. \\
+1 & 7 & 22 & Grupa mieszana. Sztuka i media: arte, film, cinema obok pojęć prawnych i społecznych. \\
+1 & 8 & 7 & Grupa mieszana. Zmiany: modifica, ripetizione, progresso obok budynku i zdarzeń. \\
+1 & 9 & 23 & Grupa mieszana. Pojęcia i działania: esempio, uso, domanda obok osób i przedmiotów. \\
+2 & 0 & 26 & Grupa mieszana. Myślenie i wartości: pensiero, idea, ragione obok osób i pojęć prawnych. \\
+2 & 1 & 6 & Grupa mieszana. Sposoby i funkcje: modo, mezzo, ruolo obok punktu i gatunku. \\
+2 & 2 & 18 & Grupa mieszana. Ludzie i relacje: famiglia, amico obok przedmiotów i instytucji. \\
+2 & 3 & 1 & Pojedyncze słowo. piede. \\
+2 & 4 & 28 & Grupa mieszana. Komunikacja: messaggio, invito, bugia obok osób, materiałów i przedmiotów. \\
+2 & 5 & 25 & Grupa mieszana. Zjawiska i stany: esplosione, fumo, freddo obok dokumentów i instytucji. \\
+2 & 6 & 24 & Grupa mieszana. Prawo i administracja: giustizia, riforma, condanna obok miejsc i przedmiotów. \\
+2 & 7 & 2 & Grupa mieszana. Wydarzenie sportowe i oprogramowanie: gara, software. \\
+2 & 8 & 12 & Grupa mieszana. Wydarzenia i instytucje: guerra, incontro, scuola obok przedmiotów. \\
+2 & 9 & 23 & Grupa mieszana. Skutki i zdarzenia: effetto, incidente obok osób, części ciała i przedmiotów. \\
+3 & 0 & 24 & Grupa mieszana. Komunikacja: consiglio, notizia, risposta obok prawa, przedmiotów i jedzenia. \\
+3 & 1 & 1 & Pojedyncze słowo. musica. \\
+3 & 2 & 4 & Grupa mieszana. Praca i pomoc: lavoro, aiuto, obiettivo; także peso. \\
+3 & 3 & 18 & Grupa mieszana. Sprawy publiczne: opposizione, concorrenza, asilo obok osób i przedmiotów. \\
+3 & 4 & 19 & Grupa mieszana. Media: cortometraggio, canzone, fotografia obok terminów chemicznych i technicznych. \\
+3 & 5 & 9 & Grupa mieszana. Miejsca i krajobraz: mare, montagna, torre obok organizacji i zwierzęcia. \\
+3 & 6 & 25 & Grupa mieszana. Przemoc: attentato, violenza, omicidio obok transportu i relacji społecznych. \\
+3 & 7 & 23 & Grupa mieszana. Sport: campionato, torneo, medaglia, portiere, marcatore obok miejsc i pojęć prawnych. \\
+3 & 8 & 3 & Grupa mieszana. Publikacja, wybory i osoba: enciclopedia, elezione, padrone. \\
+3 & 9 & 13 & Grupa mieszana. Rodzina: padre, figliuolo, marito obok miejsc, czasu i przedmiotów. \\
+4 & 0 & 37 & Grupa mieszana. Przekaz i twórczość: informazione, bibliografia, commento obok emocji i przedmiotów. \\
+4 & 1 & 10 & Grupa mieszana. Wyniki i funkcje: risultato, incarico obok komunikatów i pojęć. \\
+4 & 2 & 29 & Grupa mieszana. Miary i cele: velocità, lunghezza, quota, traguardo obok pojazdów i miejsc. \\
+4 & 3 & 11 & Grupa mieszana. Sport: rete, gol obok urzędu, materiałów i zjawisk. \\
+4 & 4 & 31 & Grupa mieszana. Procesy i zmiany: connessione, variazione, rotazione obok osób i przedmiotów. \\
+4 & 5 & 22 & Grupa mieszana. Technika: bit, tecnologia, protocollo obok przyrody i pojęć społecznych. \\
+4 & 6 & 29 & Grupa mieszana. Publikacje i media: romanzo, racconto, articolo, intervista obok obiektów i pojęć. \\
+4 & 7 & 32 & Grupa mieszana. Sport: club, nazionale, punteggio obok polityki, przyrody i publikacji. \\
+4 & 8 & 9 & Grupa mieszana. Osoby i krzywda: persona, madre, morte obok miejsc i przedmiotów. \\
+4 & 9 & 44 & Grupa mieszana. Sport: vittoria, rigore, pareggio obok osób, przyrody i pojęć. \\
+\bottomrule
+\end{longtable}

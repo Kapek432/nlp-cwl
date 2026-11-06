@@ -1,13 +1,13 @@
 {
-  "run_id":"log_l2-10x10-seed23",
+  "run_id":"log_l2-5x10-seed11",
   "mode":"log_l2",
-  "rows":10,
+  "rows":5,
   "cols":10,
-  "seed":23,
-  "quantization_error":0.7394927366,
-  "topographic_error":0.0462962963,
-  "occupied":93,
-  "seconds":1.395545417,
-  "stability":0.4158020978,
+  "seed":11,
+  "quantization_error":0.7835795702,
+  "topographic_error":0.067,
+  "occupied":50,
+  "seconds":1.013972125,
+  "stability":0.3931414191,
   "median_distance":0.0
 }

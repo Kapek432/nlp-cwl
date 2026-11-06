@@ -137,16 +137,13 @@
     },
     "features": {
       "noun_count": 1000,
-      "verb_count": 100
+      "verb_count": 100,
+      "min_observations": 2
     },
     "training": {
       "grids": [
         [
-          8,
-          8
-        ],
-        [
-          10,
+          5,
           10
         ]
       ],

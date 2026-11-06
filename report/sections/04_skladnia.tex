@@ -1,73 +1,53 @@
 \section{Analiza składniowa i kreator zdań Frase}
 \label{sec:skladnia}
-\subsection{Cel edukacyjny i zakres}
-Frase jest aplikacją przeglądarkową wspierającą naukę wybranych konstrukcji włoskich. Użytkownik wybiera elementy wypowiedzi, a program dobiera jawnie zdefiniowane formy i pokazuje wynik oraz objaśnienia. Przyjęto kontrolowany słownik i ograniczony zestaw struktur, dzięki czemu można prześledzić, z jakich decyzji powstaje zdanie.
+\subsection{Zakres kreatora}
+Frase jest aplikacją przeglądarkową do budowania prostych zdań włoskich i obserwowania ich odmiany. Podmiot może być frazą rzeczownikową lub zaimkiem osobowym. Czasownik przechodni tworzy konstrukcję z dopełnieniem, a nieprzechodni i zwrotny mogą tworzyć zdanie bez dopełnienia. Dla dopełnienia dostępna jest fraza rzeczownikowa lub zaimek osobowy w formie klityki.
 
-Aplikacja została napisana w React i TypeScript. Reguły budowania zdań oddzielono od interfejsu aplikacji. Wynik jest wyliczany z aktualnych wyborów. Formy są dobierane z danych słownika według jawnych reguł.
+\subsection{Słownik i źródła form}
+Słownik zawiera 110 rzeczowników, 110 przymiotników i 114 czasowników. Formy osobowe pochodzą z Morph-it! oraz UniMorph Italian \cite{morphit,unimorph}. Przy każdym czasowniku zapisano formy proste, imiesłów, czasownik posiłkowy i informacje o dopuszczalnych konstrukcjach. Formy złożone powstają przez połączenie odmienionego czasownika posiłkowego z imiesłowem.
 
-W trybie prostym dostępne są zdania twierdzące w stronie czynnej, w konstrukcji SVO albo SV. W trybie złożonym można połączyć dokładnie dwa edytowalne zdania w presente. Brakuje m.in. pytań, negacji, czasów złożonych i ogólnej obsługi rekcji.
+\subsection{Budowa fraz i zdań}
+Generator ustala osobę, liczbę i rodzaj podmiotu, następnie dobiera formę orzeczenia i realizuje dopełnienie. Fraza rzeczownikowa uwzględnia zgodność rodzaju i liczby. Wybrane przymiotniki mogą wystąpić przed rzeczownikiem, np. \itword{la piccola amica}. Rodzajnik dobierany jest do słowa występującego bezpośrednio po nim. Aplikacja uwzględnia także formy wskazujące od \itword{questo} i dzierżawcze od \itword{mio}.
 
-\subsection{Słownik i pochodzenie form}
-Słownik zawiera po 110 haseł rzeczownikowych, czasownikowych i przymiotnikowych, czyli 330 haseł. Rzeczowniki mają jawny rodzaj i formy liczby, przymiotniki warianty potrzebne do uzgodnień, a czasowniki formy sześciu osób w trzech obsługiwanych czasach oraz informacje o konstrukcjach.
+W zdaniu z dopełnieniem zaimkowym zaimek zmienia pozycję zależnie od konstrukcji. W \itword{Io lo leggo} znajduje się przed czasownikiem, a w rozkazie \itword{Leggilo!} łączy się z nim. Formy zwrotne dobierają zaimek do osoby, np. \itword{io mi lavo}, \itword{tu ti lavi} i \itword{noi ci laviamo}.
 
-Podstawą tabel czasownikowych są dane UniMorph Italian \cite{unimorph}. Wybrano odpowiednie formy i dodano informacje potrzebne w aplikacji, w tym polskie tłumaczenia i oznaczenia konstrukcji. Część brakujących form uzupełniono regułowo. Pochodzenie, licencję CC BY-SA 3.0 i skrót pliku źródłowego utrwalono w metadanych.
+\subsection{Czasy, tryby i strona}
+Kreator obsługuje 15 ustawień odmiany osobowej pogrupowanych według trybu. Pytanie i przeczenie są osobnymi ustawieniami wypowiedzi. Dla strony biernej podmiot wskazuje osobę lub przedmiot poddany czynności. Generator odmienia \itword{essere} i uzgadnia imiesłów z podmiotem, np. \itword{Le lettere sono state lette}.
 
-Listy rzeczowników i przymiotników opracowano na potrzeby ćwiczenia, z odwołaniami językowymi m.in. do Treccani. Tłumaczenie hasła odnosi się do wybranego znaczenia.
+\begin{table}[H]\centering\small
+\caption{Czasy i tryby osobowe dostępne w kreatorze.}
+\begin{tabularx}{\linewidth}{lX}
+\toprule Tryb & Czasy \\ \midrule
+Indicativo & presente, passato prossimo, imperfetto, trapassato prossimo, passato remoto, trapassato remoto, futuro semplice, futuro anteriore \\
+Congiuntivo & presente, passato, imperfetto, trapassato \\
+Condizionale & presente, passato \\
+Imperativo & presente \\ \bottomrule
+\end{tabularx}
+\end{table}
 
-\subsection{Reprezentacja zdania i algorytm budowy}
-Przyjęto dwa podstawowe schematy:
-\begin{align}
-S_{\mathrm{SVO}}&\longrightarrow NP_{\mathrm{podmiot}}\;VP\;NP_{\mathrm{dopełnienie}},\\
-S_{\mathrm{SV}}&\longrightarrow NP_{\mathrm{podmiot}}\;VP,\\
-NP&\longrightarrow\text{rodzajnik}\;\text{rzeczownik}\;[\text{przymiotnik}].
-\end{align}
-Podmiot może być także zaimkiem osobowym. Nawias kwadratowy oznacza opcjonalny składnik. W ćwiczeniu przymiotnik znajduje się po rzeczowniku.
-
-Generator najpierw sprawdza kompletność wyborów. Następnie ustala osobę i liczbę podmiotu, tworzy frazy rzeczownikowe, pobiera formę czasownika dla danej osoby i czasu oraz łączy składniki zgodnie z wybraną konstrukcją. Dopiero kompletny wynik otrzymuje końcową kropkę. Do wyniku dołączane są komunikaty wyjaśniające dobór form i ewentualne ograniczenia.
-
-\begin{enumerate}
-\item Odczytaj typ podmiotu: zaimek albo fraza rzeczownikowa.
-\item Wyznacz osobę i liczbę; podmiot rzeczownikowy wybiera trzecią osobę.
-\item Dobierz rodzajniki i formy przymiotników do każdej wymaganej frazy.
-\item Wybierz formę czasownika na podstawie osoby, liczby i czasu.
-\item Sprawdź, czy konstrukcja wymaga dopełnienia, a następnie połącz składniki.
-\item Zwróć wynik, listę brakujących wyborów oraz objaśnienia reguł.
-\end{enumerate}
-Reguły nie są powielane w poszczególnych polach interfejsu. Zmiana wyboru powoduje ponowne wyznaczenie wyniku z danych stanu, co ogranicza ryzyko pozostawienia nieaktualnej formy w podglądzie.
-
-\subsection{Uzgodnienia i rodzajniki}
-Dla zaimków zdefiniowano tabelę osoby i liczby: \itword{io}, \itword{tu}, \itword{lui/lei}, \itword{noi}, \itword{voi}, \itword{loro}. Jawne podawanie zaimków ma funkcję edukacyjną, chociaż włoski często dopuszcza ich opuszczanie. Dla frazy rzeczownikowej rodzaj pochodzi z hasła, a liczbę wybiera użytkownik.
-
-Forma przymiotnika zależy od rodzaju i liczby rzeczownika. Przykład \itword{la ragazza piccola} zmienia się w liczbie mnogiej na \itword{le ragazze piccole}. Rodzajnik uwzględnia także początek wyrazu, w tym samogłoskę i szczególne grupy spółgłosek. W słowniku i regułach uwzględniono również wybrane wyjątki, np. przejście \itword{uovo} do żeńskiej liczby mnogiej \itword{le uova fresche}.
-
-\begin{table}[H]\centering\caption{Przykłady zależności form w obsługiwanym zakresie.}
-\begin{tabularx}{\linewidth}{lXX}\toprule Zmiana & Przykład wyjściowy & Wynik\\\midrule
-Liczba frazy &\itword{la ragazza piccola}&\itword{le ragazze piccole}\\
-Osoba &\itword{io mangio}&\itword{noi mangiamo}\\
-Czas &\itword{io mangio}&\itword{io mangerò}\\
-Wyjątek rzeczownika &\itword{l'uovo fresco}&\itword{le uova fresche}\\\bottomrule\end{tabularx}\end{table}
-Rodzajnik nieokreślony w aplikacji jest dostępny wyłącznie w liczbie pojedynczej. Przejście na mnogą zmienia wybór na rodzajnik określony i pokazuje informację.
-
-\subsection{Przechodniość i czasy}
-Czasownik może obsługiwać SVO, SV albo oba warianty. W konstrukcji SVO wymagane jest rzeczownikowe dopełnienie bliższe. Dla SV karta dopełnienia znika, a poprzedni wybór zostaje usunięty z wyniku i stanu. Dzięki temu obiekt wybrany wcześniej dla innego czasownika nie pozostaje przypadkowo w nowym zdaniu.
-
-W zdaniu prostym obsługiwane są presente, imperfetto i futuro semplice. Forma jest pobierana z tabeli czasownika. Przykładowo dla podmiotu \itword{io} i \itword{mangiare} otrzymujemy \itword{mangio}, \itword{mangiavo} i \itword{mangerò}.
-
-Dane słownika opisują użycia czasowników w konstrukcjach SVO i SV.
+Czasy proste dobierane są według osoby i liczby. W formach złożonych uzgodnienie imiesłowu zależy m.in. od czasownika posiłkowego i zaimka dopełnienia. Formy congiuntivo pokazano w konstrukcjach z \itword{che} lub \itword{magari}. Rozkaz dobiera formę do adresata wypowiedzi. Formy nieosobowe, takie jak bezokolicznik i imiesłów, pojawiają się jako składniki konstrukcji.
 
 \subsection{Zdania złożone}
-Tryb złożony utrzymuje dwa niezależne stany zdań. Użytkownik wybiera, którą część edytuje, a wspólny podgląd łączy wyniki przez \itword{e}, \itword{ma} albo przyczynowe \itword{perché}. Relacje spójników opisano z odwołaniem do materiałów gramatycznych \cite{treccani}.
-
-\begin{table}[H]\centering\caption{Trzy relacje dostępne w trybie złożonym.}
-\begin{tabularx}{\linewidth}{llX}\toprule Spójnik & Znaczenie & Funkcja w ćwiczeniu\\\midrule
-\itword{e}&i&dodanie drugiej informacji\\
-\itword{ma}&ale&przeciwstawienie\\
-\itword{perché}&ponieważ&wyjaśnienie przyczyny\\\bottomrule\end{tabularx}\end{table}
-Obie części są ograniczone do presente. Po przełączeniu z trybu prostego czas jest dostosowywany, a interfejs informuje o ograniczeniu. Wynik drugiej części zaczyna się małą literą, a cała wypowiedź kończy jedną kropką. Przed \itword{ma} program stosuje przecinek jako przyjęty schemat redakcyjny.
-
-Kompletność wymaga uzupełnienia obu zdań. W trakcie sprawdzenia aplikacji uzyskano \itword{Io dormo e tu leggi il libro.} Każda część może mieć inną konstrukcję: w tym przykładzie pierwsza jest SV, a druga SVO. Program objaśnia relację wyrażoną przez spójnik.
+W trybie złożonym można połączyć dwa niezależne człony w czasie presente. Spójnik \itword{e} łączy informacje, \itword{ma} wprowadza przeciwstawienie, a \itword{perché} uzasadnienie. Kreator pokazuje oba człony i rolę spójnika.
 
 \subsection{Przewodnik użytkownika}
+Ilustracje pokazują podstawowy przebieg ćwiczenia w pierwotnym układzie kreatora. Ustawienia rozbudowanej wersji opisano poniżej.
+
+\subsubsection{Tryb, strona i typ dopełnienia}
+W zdaniu prostym wybierz tryb w polu „Tryb czasownika”, a następnie jedną z dostępnych form. W ustawieniach zdania wybierz stronę oraz włącz pytanie lub przeczenie. Dla zaimka dopełnienia wybierz „Zaimek dopełnienia” i wskaż formę, np. \itword{lo}. Aby zbudować zdanie bierne, wybierz rzeczownik oznaczający odbiorcę czynności jako podmiot i ustaw stronę bierną. Dla podmiotu \itword{le lettere}, czasownika \itword{leggere} i czasu passato prossimo wynik to \itword{Le lettere sono state lette.}
+
+\begin{table}[H]\centering
+\caption{Przykłady dodatkowych konstrukcji w kreatorze.}
+\begin{tabularx}{\linewidth}{lX}
+\toprule Wybór & Zdanie \\ \midrule
+Dopełnienie zaimkowe i przeczenie & \itword{Io non le ho lette.} \\
+Czasownik zwrotny i pytanie & \itword{Noi non ci siamo vestite?} \\
+Strona bierna & \itword{Le lettere sono state lette.} \\
+Rozkaz z dopełnieniem zaimkowym & \itword{Leggilo!} \\
+Tryb przypuszczający & \itword{Io leggerei il libro.} \\ \bottomrule
+\end{tabularx}
+\end{table}
+
 \subsubsection{Podmiot i czasownik}
 Po otwarciu aplikacji wybierz tryb zdania prostego. W karcie „Kto wykonuje czynność?” wskaż zaimek albo rzeczownik. Dla zaimka wybierz osobę i liczbę z tabeli. Dla rzeczownika wyszukaj hasło po polsku lub włosku, wybierz je z listy, ustaw liczbę i rodzajnik oraz opcjonalnie dodaj przymiotnik. Wpisanie tekstu w filtr nie wybiera automatycznie hasła.
 
@@ -90,5 +70,5 @@ Wybierz \itword{dormire}. W obsługiwanym użyciu znika karta dopełnienia, a zd
 \subsubsection{Łączenie dwóch zdań}
 Przełącz tryb na „Zdanie złożone”. Pierwsza część może zachować \itword{io} i \itword{dormire}, ale czas zostanie ustawiony na presente. Wybierz „Zdanie 2”, zaimek \itword{tu}, czasownik \itword{leggere} i dopełnienie \itword{il libro}. Dla spójnika \itword{e} otrzymasz \itword{Io dormo e tu leggi il libro.} Zmiana spójnika zmienia deklarowaną relację między informacjami, więc należy także ocenić sens całej wypowiedzi.
 \rys[.76]{figures/skladnia/zlozone_podglad.png}{Kompletny podgląd zdania złożonego: pierwsza część SV, druga SVO, obie w presente.}{fig:app-zlozone}
-Przycisk losowania ładuje przygotowany przykład, który można dalej edytować. Reset usuwa wybory. Stan ćwiczenia jest przechowywany w pamięci bieżącej strony; odświeżenie rozpoczyna nową sesję. Obsługa klawiaturą korzysta z przycisków i standardowych list wyboru.
+Przycisk losowania ładuje przygotowany przykład, który można dalej edytować. Reset usuwa wybory. Odświeżenie strony rozpoczyna nowe ćwiczenie. Obsługa klawiaturą korzysta z przycisków i standardowych list wyboru.
 \FloatBarrier
