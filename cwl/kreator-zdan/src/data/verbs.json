@@ -31,9 +31,54 @@
         "mangeremo",
         "mangerete",
         "mangeranno"
+      ],
+      "passatoRemoto": [
+        "mangiai",
+        "mangiasti",
+        "mangiò",
+        "mangiammo",
+        "mangiaste",
+        "mangiarono"
+      ],
+      "congiuntivoPresente": [
+        "mangi",
+        "mangi",
+        "mangi",
+        "mangiamo",
+        "mangiate",
+        "mangino"
+      ],
+      "congiuntivoImperfetto": [
+        "mangiassi",
+        "mangiassi",
+        "mangiasse",
+        "mangiassimo",
+        "mangiaste",
+        "mangiassero"
+      ],
+      "condizionalePresente": [
+        "mangerei",
+        "mangeresti",
+        "mangerebbe",
+        "mangeremmo",
+        "mangereste",
+        "mangerebbero"
+      ],
+      "imperativo": [
+        "",
+        "mangia",
+        "mangi",
+        "mangiamo",
+        "mangiate",
+        "mangino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "mangiato",
+    "base": "mangiare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/mangiare/"
   },
   {
@@ -68,9 +113,54 @@
         "berremo",
         "berrete",
         "berranno"
+      ],
+      "passatoRemoto": [
+        "bevvi",
+        "bevesti",
+        "bevve",
+        "bevemmo",
+        "beveste",
+        "bevvero"
+      ],
+      "congiuntivoPresente": [
+        "beva",
+        "beva",
+        "beva",
+        "beviamo",
+        "beviate",
+        "bevano"
+      ],
+      "congiuntivoImperfetto": [
+        "bevessi",
+        "bevessi",
+        "bevesse",
+        "bevessimo",
+        "beveste",
+        "bevessero"
+      ],
+      "condizionalePresente": [
+        "berrei",
+        "berresti",
+        "berrebbe",
+        "berremmo",
+        "berreste",
+        "berrebbero"
+      ],
+      "imperativo": [
+        "",
+        "bevi",
+        "beva",
+        "beviamo",
+        "bevete",
+        "bevano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "bevuto",
+    "base": "bere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/bere/"
   },
   {
@@ -105,9 +195,54 @@
         "leggeremo",
         "leggerete",
         "leggeranno"
+      ],
+      "passatoRemoto": [
+        "lessi",
+        "leggesti",
+        "lesse",
+        "leggemmo",
+        "leggeste",
+        "lessero"
+      ],
+      "congiuntivoPresente": [
+        "legga",
+        "legga",
+        "legga",
+        "leggiamo",
+        "leggiate",
+        "leggano"
+      ],
+      "congiuntivoImperfetto": [
+        "leggessi",
+        "leggessi",
+        "leggesse",
+        "leggessimo",
+        "leggeste",
+        "leggessero"
+      ],
+      "condizionalePresente": [
+        "leggerei",
+        "leggeresti",
+        "leggerebbe",
+        "leggeremmo",
+        "leggereste",
+        "leggerebbero"
+      ],
+      "imperativo": [
+        "",
+        "leggi",
+        "legga",
+        "leggiamo",
+        "leggete",
+        "leggano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "letto",
+    "base": "leggere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/leggere/"
   },
   {
@@ -142,9 +277,54 @@
         "scriveremo",
         "scriverete",
         "scriveranno"
+      ],
+      "passatoRemoto": [
+        "scrissi",
+        "scrivesti",
+        "scrisse",
+        "scrivemmo",
+        "scriveste",
+        "scrissero"
+      ],
+      "congiuntivoPresente": [
+        "scriva",
+        "scriva",
+        "scriva",
+        "scriviamo",
+        "scriviate",
+        "scrivano"
+      ],
+      "congiuntivoImperfetto": [
+        "scrivessi",
+        "scrivessi",
+        "scrivesse",
+        "scrivessimo",
+        "scriveste",
+        "scrivessero"
+      ],
+      "condizionalePresente": [
+        "scriverei",
+        "scriveresti",
+        "scriverebbe",
+        "scriveremmo",
+        "scrivereste",
+        "scriverebbero"
+      ],
+      "imperativo": [
+        "",
+        "scrivi",
+        "scriva",
+        "scriviamo",
+        "scrivete",
+        "scrivano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "scritto",
+    "base": "scrivere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/scrivere/"
   },
   {
@@ -178,9 +358,54 @@
         "guarderemo",
         "guarderete",
         "guarderanno"
+      ],
+      "passatoRemoto": [
+        "guardai",
+        "guardasti",
+        "guardò",
+        "guardammo",
+        "guardaste",
+        "guardarono"
+      ],
+      "congiuntivoPresente": [
+        "guardi",
+        "guardi",
+        "guardi",
+        "guardiamo",
+        "guardiate",
+        "guardino"
+      ],
+      "congiuntivoImperfetto": [
+        "guardassi",
+        "guardassi",
+        "guardasse",
+        "guardassimo",
+        "guardaste",
+        "guardassero"
+      ],
+      "condizionalePresente": [
+        "guarderei",
+        "guarderesti",
+        "guarderebbe",
+        "guarderemmo",
+        "guardereste",
+        "guarderebbero"
+      ],
+      "imperativo": [
+        "",
+        "guarda",
+        "guardi",
+        "guardiamo",
+        "guardate",
+        "guardino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "guardato",
+    "base": "guardare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/guardare/"
   },
   {
@@ -214,9 +439,54 @@
         "ascolteremo",
         "ascolterete",
         "ascolteranno"
+      ],
+      "passatoRemoto": [
+        "ascoltai",
+        "ascoltasti",
+        "ascoltò",
+        "ascoltammo",
+        "ascoltaste",
+        "ascoltarono"
+      ],
+      "congiuntivoPresente": [
+        "ascolti",
+        "ascolti",
+        "ascolti",
+        "ascoltiamo",
+        "ascoltiate",
+        "ascoltino"
+      ],
+      "congiuntivoImperfetto": [
+        "ascoltassi",
+        "ascoltassi",
+        "ascoltasse",
+        "ascoltassimo",
+        "ascoltaste",
+        "ascoltassero"
+      ],
+      "condizionalePresente": [
+        "ascolterei",
+        "ascolteresti",
+        "ascolterebbe",
+        "ascolteremmo",
+        "ascoltereste",
+        "ascolterebbero"
+      ],
+      "imperativo": [
+        "",
+        "ascolta",
+        "ascolti",
+        "ascoltiamo",
+        "ascoltate",
+        "ascoltino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ascoltato",
+    "base": "ascoltare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ascoltare/"
   },
   {
@@ -250,9 +520,54 @@
         "compreremo",
         "comprerete",
         "compreranno"
+      ],
+      "passatoRemoto": [
+        "comprai",
+        "comprasti",
+        "comprò",
+        "comprammo",
+        "compraste",
+        "comprarono"
+      ],
+      "congiuntivoPresente": [
+        "compri",
+        "compri",
+        "compri",
+        "compriamo",
+        "compriate",
+        "comprino"
+      ],
+      "congiuntivoImperfetto": [
+        "comprassi",
+        "comprassi",
+        "comprasse",
+        "comprassimo",
+        "compraste",
+        "comprassero"
+      ],
+      "condizionalePresente": [
+        "comprerei",
+        "compreresti",
+        "comprerebbe",
+        "compreremmo",
+        "comprereste",
+        "comprerebbero"
+      ],
+      "imperativo": [
+        "",
+        "compra",
+        "compri",
+        "compriamo",
+        "comprate",
+        "comprino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "comprato",
+    "base": "comprare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/comprare/"
   },
   {
@@ -286,9 +601,54 @@
         "venderemo",
         "venderete",
         "venderanno"
+      ],
+      "passatoRemoto": [
+        "vendetti",
+        "vendesti",
+        "vendette",
+        "vendemmo",
+        "vendeste",
+        "vendettero"
+      ],
+      "congiuntivoPresente": [
+        "venda",
+        "venda",
+        "venda",
+        "vendiamo",
+        "vendiate",
+        "vendano"
+      ],
+      "congiuntivoImperfetto": [
+        "vendessi",
+        "vendessi",
+        "vendesse",
+        "vendessimo",
+        "vendeste",
+        "vendessero"
+      ],
+      "condizionalePresente": [
+        "venderei",
+        "venderesti",
+        "venderebbe",
+        "venderemmo",
+        "vendereste",
+        "venderebbero"
+      ],
+      "imperativo": [
+        "",
+        "vendi",
+        "venda",
+        "vendiamo",
+        "vendete",
+        "vendano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "venduto",
+    "base": "vendere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/vendere/"
   },
   {
@@ -322,9 +682,54 @@
         "apriremo",
         "aprirete",
         "apriranno"
+      ],
+      "passatoRemoto": [
+        "aprii",
+        "apristi",
+        "aprì",
+        "aprimmo",
+        "apriste",
+        "aprirono"
+      ],
+      "congiuntivoPresente": [
+        "apra",
+        "apra",
+        "apra",
+        "apriamo",
+        "apriate",
+        "aprano"
+      ],
+      "congiuntivoImperfetto": [
+        "aprissi",
+        "aprissi",
+        "aprisse",
+        "aprissimo",
+        "apriste",
+        "aprissero"
+      ],
+      "condizionalePresente": [
+        "aprirei",
+        "apriresti",
+        "aprirebbe",
+        "apriremmo",
+        "aprireste",
+        "aprirebbero"
+      ],
+      "imperativo": [
+        "",
+        "apri",
+        "apra",
+        "apriamo",
+        "aprite",
+        "aprano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "aperto",
+    "base": "aprire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/aprire/"
   },
   {
@@ -358,9 +763,54 @@
         "chiuderemo",
         "chiuderete",
         "chiuderanno"
+      ],
+      "passatoRemoto": [
+        "chiusi",
+        "chiudesti",
+        "chiuse",
+        "chiudemmo",
+        "chiudeste",
+        "chiusero"
+      ],
+      "congiuntivoPresente": [
+        "chiuda",
+        "chiuda",
+        "chiuda",
+        "chiudiamo",
+        "chiudiate",
+        "chiudano"
+      ],
+      "congiuntivoImperfetto": [
+        "chiudessi",
+        "chiudessi",
+        "chiudesse",
+        "chiudessimo",
+        "chiudeste",
+        "chiudessero"
+      ],
+      "condizionalePresente": [
+        "chiuderei",
+        "chiuderesti",
+        "chiuderebbe",
+        "chiuderemmo",
+        "chiudereste",
+        "chiuderebbero"
+      ],
+      "imperativo": [
+        "",
+        "chiudi",
+        "chiuda",
+        "chiudiamo",
+        "chiudete",
+        "chiudano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "chiuso",
+    "base": "chiudere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/chiudere/"
   },
   {
@@ -394,9 +844,54 @@
         "prenderemo",
         "prenderete",
         "prenderanno"
+      ],
+      "passatoRemoto": [
+        "presi",
+        "prendesti",
+        "prese",
+        "prendemmo",
+        "prendeste",
+        "presero"
+      ],
+      "congiuntivoPresente": [
+        "prenda",
+        "prenda",
+        "prenda",
+        "prendiamo",
+        "prendiate",
+        "prendano"
+      ],
+      "congiuntivoImperfetto": [
+        "prendessi",
+        "prendessi",
+        "prendesse",
+        "prendessimo",
+        "prendeste",
+        "prendessero"
+      ],
+      "condizionalePresente": [
+        "prenderei",
+        "prenderesti",
+        "prenderebbe",
+        "prenderemmo",
+        "prendereste",
+        "prenderebbero"
+      ],
+      "imperativo": [
+        "",
+        "prendi",
+        "prenda",
+        "prendiamo",
+        "prendete",
+        "prendano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "preso",
+    "base": "prendere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/prendere/"
   },
   {
@@ -430,9 +925,54 @@
         "porteremo",
         "porterete",
         "porteranno"
+      ],
+      "passatoRemoto": [
+        "portai",
+        "portasti",
+        "portò",
+        "portammo",
+        "portaste",
+        "portarono"
+      ],
+      "congiuntivoPresente": [
+        "porti",
+        "porti",
+        "porti",
+        "portiamo",
+        "portiate",
+        "portino"
+      ],
+      "congiuntivoImperfetto": [
+        "portassi",
+        "portassi",
+        "portasse",
+        "portassimo",
+        "portaste",
+        "portassero"
+      ],
+      "condizionalePresente": [
+        "porterei",
+        "porteresti",
+        "porterebbe",
+        "porteremmo",
+        "portereste",
+        "porterebbero"
+      ],
+      "imperativo": [
+        "",
+        "porta",
+        "porti",
+        "portiamo",
+        "portate",
+        "portino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "portato",
+    "base": "portare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/portare/"
   },
   {
@@ -466,9 +1006,54 @@
         "cercheremo",
         "cercherete",
         "cercheranno"
+      ],
+      "passatoRemoto": [
+        "cercai",
+        "cercasti",
+        "cercò",
+        "cercammo",
+        "cercaste",
+        "cercarono"
+      ],
+      "congiuntivoPresente": [
+        "cerchi",
+        "cerchi",
+        "cerchi",
+        "cerchiamo",
+        "cerchiate",
+        "cerchino"
+      ],
+      "congiuntivoImperfetto": [
+        "cercassi",
+        "cercassi",
+        "cercasse",
+        "cercassimo",
+        "cercaste",
+        "cercassero"
+      ],
+      "condizionalePresente": [
+        "cercherei",
+        "cercheresti",
+        "cercherebbe",
+        "cercheremmo",
+        "cerchereste",
+        "cercherebbero"
+      ],
+      "imperativo": [
+        "",
+        "cerca",
+        "cerchi",
+        "cerchiamo",
+        "cercate",
+        "cerchino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "cercato",
+    "base": "cercare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/cercare/"
   },
   {
@@ -502,9 +1087,54 @@
         "troveremo",
         "troverete",
         "troveranno"
+      ],
+      "passatoRemoto": [
+        "trovai",
+        "trovasti",
+        "trovò",
+        "trovammo",
+        "trovaste",
+        "trovarono"
+      ],
+      "congiuntivoPresente": [
+        "trovi",
+        "trovi",
+        "trovi",
+        "troviamo",
+        "troviate",
+        "trovino"
+      ],
+      "congiuntivoImperfetto": [
+        "trovassi",
+        "trovassi",
+        "trovasse",
+        "trovassimo",
+        "trovaste",
+        "trovassero"
+      ],
+      "condizionalePresente": [
+        "troverei",
+        "troveresti",
+        "troverebbe",
+        "troveremmo",
+        "trovereste",
+        "troverebbero"
+      ],
+      "imperativo": [
+        "",
+        "trova",
+        "trovi",
+        "troviamo",
+        "trovate",
+        "trovino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "trovato",
+    "base": "trovare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/trovare/"
   },
   {
@@ -538,9 +1168,54 @@
         "vedremo",
         "vedrete",
         "vedranno"
+      ],
+      "passatoRemoto": [
+        "vidi",
+        "vedesti",
+        "vide",
+        "vedemmo",
+        "vedeste",
+        "videro"
+      ],
+      "congiuntivoPresente": [
+        "veda",
+        "veda",
+        "veda",
+        "vediamo",
+        "vediate",
+        "vedano"
+      ],
+      "congiuntivoImperfetto": [
+        "vedessi",
+        "vedessi",
+        "vedesse",
+        "vedessimo",
+        "vedeste",
+        "vedessero"
+      ],
+      "condizionalePresente": [
+        "vedrei",
+        "vedresti",
+        "vedrebbe",
+        "vedremmo",
+        "vedreste",
+        "vedrebbero"
+      ],
+      "imperativo": [
+        "",
+        "vedi",
+        "veda",
+        "vediamo",
+        "vedete",
+        "vedano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "veduto",
+    "base": "vedere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/vedere/"
   },
   {
@@ -574,9 +1249,54 @@
         "conosceremo",
         "conoscerete",
         "conosceranno"
+      ],
+      "passatoRemoto": [
+        "conobbi",
+        "conoscesti",
+        "conobbe",
+        "conoscemmo",
+        "conosceste",
+        "conobbero"
+      ],
+      "congiuntivoPresente": [
+        "conosca",
+        "conosca",
+        "conosca",
+        "conosciamo",
+        "conosciate",
+        "conoscano"
+      ],
+      "congiuntivoImperfetto": [
+        "conoscessi",
+        "conoscessi",
+        "conoscesse",
+        "conoscessimo",
+        "conosceste",
+        "conoscessero"
+      ],
+      "condizionalePresente": [
+        "conoscerei",
+        "conosceresti",
+        "conoscerebbe",
+        "conosceremmo",
+        "conoscereste",
+        "conoscerebbero"
+      ],
+      "imperativo": [
+        "",
+        "conosci",
+        "conosca",
+        "conosciamo",
+        "conoscete",
+        "conoscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "conosciuto",
+    "base": "conoscere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/conoscere/"
   },
   {
@@ -610,9 +1330,54 @@
         "ameremo",
         "amerete",
         "ameranno"
+      ],
+      "passatoRemoto": [
+        "amai",
+        "amasti",
+        "amò",
+        "amammo",
+        "amaste",
+        "amarono"
+      ],
+      "congiuntivoPresente": [
+        "ami",
+        "ami",
+        "ami",
+        "amiamo",
+        "amiate",
+        "amino"
+      ],
+      "congiuntivoImperfetto": [
+        "amassi",
+        "amassi",
+        "amasse",
+        "amassimo",
+        "amaste",
+        "amassero"
+      ],
+      "condizionalePresente": [
+        "amerei",
+        "ameresti",
+        "amerebbe",
+        "ameremmo",
+        "amereste",
+        "amerebbero"
+      ],
+      "imperativo": [
+        "",
+        "ama",
+        "ami",
+        "amiamo",
+        "amate",
+        "amino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "amato",
+    "base": "amare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/amare/"
   },
   {
@@ -646,9 +1411,54 @@
         "odieremo",
         "odierete",
         "odieranno"
+      ],
+      "passatoRemoto": [
+        "odiai",
+        "odiasti",
+        "odiò",
+        "odiammo",
+        "odiaste",
+        "odiarono"
+      ],
+      "congiuntivoPresente": [
+        "odi",
+        "odi",
+        "odi",
+        "odiamo",
+        "odiate",
+        "odino"
+      ],
+      "congiuntivoImperfetto": [
+        "odiassi",
+        "odiassi",
+        "odiasse",
+        "odiassimo",
+        "odiaste",
+        "odiassero"
+      ],
+      "condizionalePresente": [
+        "odierei",
+        "odieresti",
+        "odierebbe",
+        "odieremmo",
+        "odiereste",
+        "odierebbero"
+      ],
+      "imperativo": [
+        "",
+        "odia",
+        "odi",
+        "odiamo",
+        "odiate",
+        "odino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "odiato",
+    "base": "odiare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/odiare/"
   },
   {
@@ -682,9 +1492,54 @@
         "preferiremo",
         "preferirete",
         "preferiranno"
+      ],
+      "passatoRemoto": [
+        "preferii",
+        "preferisti",
+        "preferì",
+        "preferimmo",
+        "preferiste",
+        "preferirono"
+      ],
+      "congiuntivoPresente": [
+        "preferisca",
+        "preferisca",
+        "preferisca",
+        "preferiamo",
+        "preferiate",
+        "preferiscano"
+      ],
+      "congiuntivoImperfetto": [
+        "preferissi",
+        "preferissi",
+        "preferisse",
+        "preferissimo",
+        "preferiste",
+        "preferissero"
+      ],
+      "condizionalePresente": [
+        "preferirei",
+        "preferiresti",
+        "preferirebbe",
+        "preferiremmo",
+        "preferireste",
+        "preferirebbero"
+      ],
+      "imperativo": [
+        "",
+        "preferisci",
+        "preferisca",
+        "preferiamo",
+        "preferite",
+        "preferiscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "preferito",
+    "base": "preferire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/preferire/"
   },
   {
@@ -718,9 +1573,54 @@
         "sceglieremo",
         "sceglierete",
         "sceglieranno"
+      ],
+      "passatoRemoto": [
+        "scelsi",
+        "scegliesti",
+        "scelse",
+        "scegliemmo",
+        "sceglieste",
+        "scelsero"
+      ],
+      "congiuntivoPresente": [
+        "scelga",
+        "scelga",
+        "scelga",
+        "scegliamo",
+        "scegliate",
+        "scelgano"
+      ],
+      "congiuntivoImperfetto": [
+        "scegliessi",
+        "scegliessi",
+        "scegliesse",
+        "scegliessimo",
+        "sceglieste",
+        "scegliessero"
+      ],
+      "condizionalePresente": [
+        "sceglierei",
+        "sceglieresti",
+        "sceglierebbe",
+        "sceglieremmo",
+        "scegliereste",
+        "sceglierebbero"
+      ],
+      "imperativo": [
+        "",
+        "scegli",
+        "scelga",
+        "scegliamo",
+        "scegliete",
+        "scelgano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "scelto",
+    "base": "scegliere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/scegliere/"
   },
   {
@@ -754,9 +1654,54 @@
         "prepareremo",
         "preparerete",
         "prepareranno"
+      ],
+      "passatoRemoto": [
+        "preparai",
+        "preparasti",
+        "preparò",
+        "preparammo",
+        "preparaste",
+        "prepararono"
+      ],
+      "congiuntivoPresente": [
+        "prepari",
+        "prepari",
+        "prepari",
+        "prepariamo",
+        "prepariate",
+        "preparino"
+      ],
+      "congiuntivoImperfetto": [
+        "preparassi",
+        "preparassi",
+        "preparasse",
+        "preparassimo",
+        "preparaste",
+        "preparassero"
+      ],
+      "condizionalePresente": [
+        "preparerei",
+        "prepareresti",
+        "preparerebbe",
+        "prepareremmo",
+        "preparereste",
+        "preparerebbero"
+      ],
+      "imperativo": [
+        "",
+        "prepara",
+        "prepari",
+        "prepariamo",
+        "preparate",
+        "preparino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "preparato",
+    "base": "preparare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/preparare/"
   },
   {
@@ -791,9 +1736,54 @@
         "cucineremo",
         "cucinerete",
         "cucineranno"
+      ],
+      "passatoRemoto": [
+        "cucinai",
+        "cucinasti",
+        "cucinò",
+        "cucinammo",
+        "cucinaste",
+        "cucinarono"
+      ],
+      "congiuntivoPresente": [
+        "cucini",
+        "cucini",
+        "cucini",
+        "cuciniamo",
+        "cuciniate",
+        "cucinino"
+      ],
+      "congiuntivoImperfetto": [
+        "cucinassi",
+        "cucinassi",
+        "cucinasse",
+        "cucinassimo",
+        "cucinaste",
+        "cucinassero"
+      ],
+      "condizionalePresente": [
+        "cucinerei",
+        "cucineresti",
+        "cucinerebbe",
+        "cucineremmo",
+        "cucinereste",
+        "cucinerebbero"
+      ],
+      "imperativo": [
+        "",
+        "cucina",
+        "cucini",
+        "cuciniamo",
+        "cucinate",
+        "cucinino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "cucinato",
+    "base": "cucinare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/cucinare/"
   },
   {
@@ -827,9 +1817,54 @@
         "laveremo",
         "laverete",
         "laveranno"
+      ],
+      "passatoRemoto": [
+        "lavai",
+        "lavasti",
+        "lavò",
+        "lavammo",
+        "lavaste",
+        "lavarono"
+      ],
+      "congiuntivoPresente": [
+        "lavi",
+        "lavi",
+        "lavi",
+        "laviamo",
+        "laviate",
+        "lavino"
+      ],
+      "congiuntivoImperfetto": [
+        "lavassi",
+        "lavassi",
+        "lavasse",
+        "lavassimo",
+        "lavaste",
+        "lavassero"
+      ],
+      "condizionalePresente": [
+        "laverei",
+        "laveresti",
+        "laverebbe",
+        "laveremmo",
+        "lavereste",
+        "laverebbero"
+      ],
+      "imperativo": [
+        "",
+        "lava",
+        "lavi",
+        "laviamo",
+        "lavate",
+        "lavino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "lavato",
+    "base": "lavare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/lavare/"
   },
   {
@@ -863,9 +1898,54 @@
         "puliremo",
         "pulirete",
         "puliranno"
+      ],
+      "passatoRemoto": [
+        "pulii",
+        "pulisti",
+        "pulì",
+        "pulimmo",
+        "puliste",
+        "pulirono"
+      ],
+      "congiuntivoPresente": [
+        "pulisca",
+        "pulisca",
+        "pulisca",
+        "puliamo",
+        "puliate",
+        "puliscano"
+      ],
+      "congiuntivoImperfetto": [
+        "pulissi",
+        "pulissi",
+        "pulisse",
+        "pulissimo",
+        "puliste",
+        "pulissero"
+      ],
+      "condizionalePresente": [
+        "pulirei",
+        "puliresti",
+        "pulirebbe",
+        "puliremmo",
+        "pulireste",
+        "pulirebbero"
+      ],
+      "imperativo": [
+        "",
+        "pulisci",
+        "pulisca",
+        "puliamo",
+        "pulite",
+        "puliscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "pulito",
+    "base": "pulire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/pulire/"
   },
   {
@@ -899,9 +1979,54 @@
         "taglieremo",
         "taglierete",
         "taglieranno"
+      ],
+      "passatoRemoto": [
+        "tagliai",
+        "tagliasti",
+        "tagliò",
+        "tagliammo",
+        "tagliaste",
+        "tagliarono"
+      ],
+      "congiuntivoPresente": [
+        "tagli",
+        "tagli",
+        "tagli",
+        "tagliamo",
+        "tagliate",
+        "taglino"
+      ],
+      "congiuntivoImperfetto": [
+        "tagliassi",
+        "tagliassi",
+        "tagliasse",
+        "tagliassimo",
+        "tagliaste",
+        "tagliassero"
+      ],
+      "condizionalePresente": [
+        "taglierei",
+        "taglieresti",
+        "taglierebbe",
+        "taglieremmo",
+        "tagliereste",
+        "taglierebbero"
+      ],
+      "imperativo": [
+        "",
+        "taglia",
+        "tagli",
+        "tagliamo",
+        "tagliate",
+        "taglino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "tagliato",
+    "base": "tagliare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/tagliare/"
   },
   {
@@ -935,9 +2060,54 @@
         "useremo",
         "userete",
         "useranno"
+      ],
+      "passatoRemoto": [
+        "usai",
+        "usasti",
+        "usò",
+        "usammo",
+        "usaste",
+        "usarono"
+      ],
+      "congiuntivoPresente": [
+        "usi",
+        "usi",
+        "usi",
+        "usiamo",
+        "usiate",
+        "usino"
+      ],
+      "congiuntivoImperfetto": [
+        "usassi",
+        "usassi",
+        "usasse",
+        "usassimo",
+        "usaste",
+        "usassero"
+      ],
+      "condizionalePresente": [
+        "userei",
+        "useresti",
+        "userebbe",
+        "useremmo",
+        "usereste",
+        "userebbero"
+      ],
+      "imperativo": [
+        "",
+        "usa",
+        "usi",
+        "usiamo",
+        "usate",
+        "usino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "usato",
+    "base": "usare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/usare/"
   },
   {
@@ -971,9 +2141,54 @@
         "impareremo",
         "imparerete",
         "impareranno"
+      ],
+      "passatoRemoto": [
+        "imparai",
+        "imparasti",
+        "imparò",
+        "imparammo",
+        "imparaste",
+        "impararono"
+      ],
+      "congiuntivoPresente": [
+        "impari",
+        "impari",
+        "impari",
+        "impariamo",
+        "impariate",
+        "imparino"
+      ],
+      "congiuntivoImperfetto": [
+        "imparassi",
+        "imparassi",
+        "imparasse",
+        "imparassimo",
+        "imparaste",
+        "imparassero"
+      ],
+      "condizionalePresente": [
+        "imparerei",
+        "impareresti",
+        "imparerebbe",
+        "impareremmo",
+        "imparereste",
+        "imparerebbero"
+      ],
+      "imperativo": [
+        "",
+        "impara",
+        "impari",
+        "impariamo",
+        "imparate",
+        "imparino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "imparato",
+    "base": "imparare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/imparare/"
   },
   {
@@ -1008,9 +2223,54 @@
         "studieremo",
         "studierete",
         "studieranno"
+      ],
+      "passatoRemoto": [
+        "studiai",
+        "studiasti",
+        "studiò",
+        "studiammo",
+        "studiaste",
+        "studiarono"
+      ],
+      "congiuntivoPresente": [
+        "studi",
+        "studi",
+        "studi",
+        "studiamo",
+        "studiate",
+        "studino"
+      ],
+      "congiuntivoImperfetto": [
+        "studiassi",
+        "studiassi",
+        "studiasse",
+        "studiassimo",
+        "studiaste",
+        "studiassero"
+      ],
+      "condizionalePresente": [
+        "studierei",
+        "studieresti",
+        "studierebbe",
+        "studieremmo",
+        "studiereste",
+        "studierebbero"
+      ],
+      "imperativo": [
+        "",
+        "studia",
+        "studi",
+        "studiamo",
+        "studiate",
+        "studino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "studiato",
+    "base": "studiare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/studiare/"
   },
   {
@@ -1044,9 +2304,54 @@
         "insegneremo",
         "insegnerete",
         "insegneranno"
+      ],
+      "passatoRemoto": [
+        "insegnai",
+        "insegnasti",
+        "insegnò",
+        "insegnammo",
+        "insegnaste",
+        "insegnarono"
+      ],
+      "congiuntivoPresente": [
+        "insegni",
+        "insegni",
+        "insegni",
+        "insegniamo",
+        "insegniate",
+        "insegnino"
+      ],
+      "congiuntivoImperfetto": [
+        "insegnassi",
+        "insegnassi",
+        "insegnasse",
+        "insegnassimo",
+        "insegnaste",
+        "insegnassero"
+      ],
+      "condizionalePresente": [
+        "insegnerei",
+        "insegneresti",
+        "insegnerebbe",
+        "insegneremmo",
+        "insegnereste",
+        "insegnerebbero"
+      ],
+      "imperativo": [
+        "",
+        "insegna",
+        "insegni",
+        "insegniamo",
+        "insegnate",
+        "insegnino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "insegnato",
+    "base": "insegnare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/insegnare/"
   },
   {
@@ -1080,9 +2385,54 @@
         "spiegheremo",
         "spiegherete",
         "spiegheranno"
+      ],
+      "passatoRemoto": [
+        "spiegai",
+        "spiegasti",
+        "spiegò",
+        "spiegammo",
+        "spiegaste",
+        "spiegarono"
+      ],
+      "congiuntivoPresente": [
+        "spieghi",
+        "spieghi",
+        "spieghi",
+        "spieghiamo",
+        "spieghiate",
+        "spieghino"
+      ],
+      "congiuntivoImperfetto": [
+        "spiegassi",
+        "spiegassi",
+        "spiegasse",
+        "spiegassimo",
+        "spiegaste",
+        "spiegassero"
+      ],
+      "condizionalePresente": [
+        "spiegherei",
+        "spiegheresti",
+        "spiegherebbe",
+        "spiegheremmo",
+        "spieghereste",
+        "spiegherebbero"
+      ],
+      "imperativo": [
+        "",
+        "spiega",
+        "spieghi",
+        "spieghiamo",
+        "spiegate",
+        "spieghino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "spiegato",
+    "base": "spiegare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/spiegare/"
   },
   {
@@ -1116,9 +2466,54 @@
         "capiremo",
         "capirete",
         "capiranno"
+      ],
+      "passatoRemoto": [
+        "capii",
+        "capisti",
+        "capì",
+        "capimmo",
+        "capiste",
+        "capirono"
+      ],
+      "congiuntivoPresente": [
+        "capisca",
+        "capisca",
+        "capisca",
+        "capiamo",
+        "capiate",
+        "capiscano"
+      ],
+      "congiuntivoImperfetto": [
+        "capissi",
+        "capissi",
+        "capisse",
+        "capissimo",
+        "capiste",
+        "capissero"
+      ],
+      "condizionalePresente": [
+        "capirei",
+        "capiresti",
+        "capirebbe",
+        "capiremmo",
+        "capireste",
+        "capirebbero"
+      ],
+      "imperativo": [
+        "",
+        "capisci",
+        "capisca",
+        "capiamo",
+        "capite",
+        "capiscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "capito",
+    "base": "capire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/capire/"
   },
   {
@@ -1152,9 +2547,54 @@
         "ricorderemo",
         "ricorderete",
         "ricorderanno"
+      ],
+      "passatoRemoto": [
+        "ricordai",
+        "ricordasti",
+        "ricordò",
+        "ricordammo",
+        "ricordaste",
+        "ricordarono"
+      ],
+      "congiuntivoPresente": [
+        "ricordi",
+        "ricordi",
+        "ricordi",
+        "ricordiamo",
+        "ricordiate",
+        "ricordino"
+      ],
+      "congiuntivoImperfetto": [
+        "ricordassi",
+        "ricordassi",
+        "ricordasse",
+        "ricordassimo",
+        "ricordaste",
+        "ricordassero"
+      ],
+      "condizionalePresente": [
+        "ricorderei",
+        "ricorderesti",
+        "ricorderebbe",
+        "ricorderemmo",
+        "ricordereste",
+        "ricorderebbero"
+      ],
+      "imperativo": [
+        "",
+        "ricorda",
+        "ricordi",
+        "ricordiamo",
+        "ricordate",
+        "ricordino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ricordato",
+    "base": "ricordare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ricordare/"
   },
   {
@@ -1188,9 +2628,54 @@
         "dimenticheremo",
         "dimenticherete",
         "dimenticheranno"
+      ],
+      "passatoRemoto": [
+        "dimenticai",
+        "dimenticasti",
+        "dimenticò",
+        "dimenticammo",
+        "dimenticaste",
+        "dimenticarono"
+      ],
+      "congiuntivoPresente": [
+        "dimentichi",
+        "dimentichi",
+        "dimentichi",
+        "dimentichiamo",
+        "dimentichiate",
+        "dimentichino"
+      ],
+      "congiuntivoImperfetto": [
+        "dimenticassi",
+        "dimenticassi",
+        "dimenticasse",
+        "dimenticassimo",
+        "dimenticaste",
+        "dimenticassero"
+      ],
+      "condizionalePresente": [
+        "dimenticherei",
+        "dimenticheresti",
+        "dimenticherebbe",
+        "dimenticheremmo",
+        "dimentichereste",
+        "dimenticherebbero"
+      ],
+      "imperativo": [
+        "",
+        "dimentica",
+        "dimentichi",
+        "dimentichiamo",
+        "dimenticate",
+        "dimentichino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "dimenticato",
+    "base": "dimenticare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/dimenticare/"
   },
   {
@@ -1224,9 +2709,54 @@
         "aspetteremo",
         "aspetterete",
         "aspetteranno"
+      ],
+      "passatoRemoto": [
+        "aspettai",
+        "aspettasti",
+        "aspettò",
+        "aspettammo",
+        "aspettaste",
+        "aspettarono"
+      ],
+      "congiuntivoPresente": [
+        "aspetti",
+        "aspetti",
+        "aspetti",
+        "aspettiamo",
+        "aspettiate",
+        "aspettino"
+      ],
+      "congiuntivoImperfetto": [
+        "aspettassi",
+        "aspettassi",
+        "aspettasse",
+        "aspettassimo",
+        "aspettaste",
+        "aspettassero"
+      ],
+      "condizionalePresente": [
+        "aspetterei",
+        "aspetteresti",
+        "aspetterebbe",
+        "aspetteremmo",
+        "aspettereste",
+        "aspetterebbero"
+      ],
+      "imperativo": [
+        "",
+        "aspetta",
+        "aspetti",
+        "aspettiamo",
+        "aspettate",
+        "aspettino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "aspettato",
+    "base": "aspettare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/aspettare/"
   },
   {
@@ -1260,9 +2790,54 @@
         "aiuteremo",
         "aiuterete",
         "aiuteranno"
+      ],
+      "passatoRemoto": [
+        "aiutai",
+        "aiutasti",
+        "aiutò",
+        "aiutammo",
+        "aiutaste",
+        "aiutarono"
+      ],
+      "congiuntivoPresente": [
+        "aiuti",
+        "aiuti",
+        "aiuti",
+        "aiutiamo",
+        "aiutiate",
+        "aiutino"
+      ],
+      "congiuntivoImperfetto": [
+        "aiutassi",
+        "aiutassi",
+        "aiutasse",
+        "aiutassimo",
+        "aiutaste",
+        "aiutassero"
+      ],
+      "condizionalePresente": [
+        "aiuterei",
+        "aiuteresti",
+        "aiuterebbe",
+        "aiuteremmo",
+        "aiutereste",
+        "aiuterebbero"
+      ],
+      "imperativo": [
+        "",
+        "aiuta",
+        "aiuti",
+        "aiutiamo",
+        "aiutate",
+        "aiutino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "aiutato",
+    "base": "aiutare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/aiutare/"
   },
   {
@@ -1296,9 +2871,54 @@
         "chiameremo",
         "chiamerete",
         "chiameranno"
+      ],
+      "passatoRemoto": [
+        "chiamai",
+        "chiamasti",
+        "chiamò",
+        "chiamammo",
+        "chiamaste",
+        "chiamarono"
+      ],
+      "congiuntivoPresente": [
+        "chiami",
+        "chiami",
+        "chiami",
+        "chiamiamo",
+        "chiamiate",
+        "chiamino"
+      ],
+      "congiuntivoImperfetto": [
+        "chiamassi",
+        "chiamassi",
+        "chiamasse",
+        "chiamassimo",
+        "chiamaste",
+        "chiamassero"
+      ],
+      "condizionalePresente": [
+        "chiamerei",
+        "chiameresti",
+        "chiamerebbe",
+        "chiameremmo",
+        "chiamereste",
+        "chiamerebbero"
+      ],
+      "imperativo": [
+        "",
+        "chiama",
+        "chiami",
+        "chiamiamo",
+        "chiamate",
+        "chiamino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "chiamato",
+    "base": "chiamare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/chiamare/"
   },
   {
@@ -1332,9 +2952,54 @@
         "saluteremo",
         "saluterete",
         "saluteranno"
+      ],
+      "passatoRemoto": [
+        "salutai",
+        "salutasti",
+        "salutò",
+        "salutammo",
+        "salutaste",
+        "salutarono"
+      ],
+      "congiuntivoPresente": [
+        "saluti",
+        "saluti",
+        "saluti",
+        "salutiamo",
+        "salutiate",
+        "salutino"
+      ],
+      "congiuntivoImperfetto": [
+        "salutassi",
+        "salutassi",
+        "salutasse",
+        "salutassimo",
+        "salutaste",
+        "salutassero"
+      ],
+      "condizionalePresente": [
+        "saluterei",
+        "saluteresti",
+        "saluterebbe",
+        "saluteremmo",
+        "salutereste",
+        "saluterebbero"
+      ],
+      "imperativo": [
+        "",
+        "saluta",
+        "saluti",
+        "salutiamo",
+        "salutate",
+        "salutino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "salutato",
+    "base": "salutare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/salutare/"
   },
   {
@@ -1368,9 +3033,54 @@
         "incontreremo",
         "incontrerete",
         "incontreranno"
+      ],
+      "passatoRemoto": [
+        "incontrai",
+        "incontrasti",
+        "incontrò",
+        "incontrammo",
+        "incontraste",
+        "incontrarono"
+      ],
+      "congiuntivoPresente": [
+        "incontri",
+        "incontri",
+        "incontri",
+        "incontriamo",
+        "incontriate",
+        "incontrino"
+      ],
+      "congiuntivoImperfetto": [
+        "incontrassi",
+        "incontrassi",
+        "incontrasse",
+        "incontrassimo",
+        "incontraste",
+        "incontrassero"
+      ],
+      "condizionalePresente": [
+        "incontrerei",
+        "incontreresti",
+        "incontrerebbe",
+        "incontreremmo",
+        "incontrereste",
+        "incontrerebbero"
+      ],
+      "imperativo": [
+        "",
+        "incontra",
+        "incontri",
+        "incontriamo",
+        "incontrate",
+        "incontrino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "incontrato",
+    "base": "incontrare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/incontrare/"
   },
   {
@@ -1404,9 +3114,54 @@
         "visiteremo",
         "visiterete",
         "visiteranno"
+      ],
+      "passatoRemoto": [
+        "visitai",
+        "visitasti",
+        "visitò",
+        "visitammo",
+        "visitaste",
+        "visitarono"
+      ],
+      "congiuntivoPresente": [
+        "visiti",
+        "visiti",
+        "visiti",
+        "visitiamo",
+        "visitiate",
+        "visitino"
+      ],
+      "congiuntivoImperfetto": [
+        "visitassi",
+        "visitassi",
+        "visitasse",
+        "visitassimo",
+        "visitaste",
+        "visitassero"
+      ],
+      "condizionalePresente": [
+        "visiterei",
+        "visiteresti",
+        "visiterebbe",
+        "visiteremmo",
+        "visitereste",
+        "visiterebbero"
+      ],
+      "imperativo": [
+        "",
+        "visita",
+        "visiti",
+        "visitiamo",
+        "visitate",
+        "visitino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "visitato",
+    "base": "visitare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/visitare/"
   },
   {
@@ -1440,9 +3195,54 @@
         "inviteremo",
         "inviterete",
         "inviteranno"
+      ],
+      "passatoRemoto": [
+        "invitai",
+        "invitasti",
+        "invitò",
+        "invitammo",
+        "invitaste",
+        "invitarono"
+      ],
+      "congiuntivoPresente": [
+        "inviti",
+        "inviti",
+        "inviti",
+        "invitiamo",
+        "invitiate",
+        "invitino"
+      ],
+      "congiuntivoImperfetto": [
+        "invitassi",
+        "invitassi",
+        "invitasse",
+        "invitassimo",
+        "invitaste",
+        "invitassero"
+      ],
+      "condizionalePresente": [
+        "inviterei",
+        "inviteresti",
+        "inviterebbe",
+        "inviteremmo",
+        "invitereste",
+        "inviterebbero"
+      ],
+      "imperativo": [
+        "",
+        "invita",
+        "inviti",
+        "invitiamo",
+        "invitate",
+        "invitino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "invitato",
+    "base": "invitare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/invitare/"
   },
   {
@@ -1476,9 +3276,54 @@
         "ringrazieremo",
         "ringrazierete",
         "ringrazieranno"
+      ],
+      "passatoRemoto": [
+        "ringraziai",
+        "ringraziasti",
+        "ringraziò",
+        "ringraziammo",
+        "ringraziaste",
+        "ringraziarono"
+      ],
+      "congiuntivoPresente": [
+        "ringrazi",
+        "ringrazi",
+        "ringrazi",
+        "ringraziamo",
+        "ringraziate",
+        "ringrazino"
+      ],
+      "congiuntivoImperfetto": [
+        "ringraziassi",
+        "ringraziassi",
+        "ringraziasse",
+        "ringraziassimo",
+        "ringraziaste",
+        "ringraziassero"
+      ],
+      "condizionalePresente": [
+        "ringrazierei",
+        "ringrazieresti",
+        "ringrazierebbe",
+        "ringrazieremmo",
+        "ringraziereste",
+        "ringrazierebbero"
+      ],
+      "imperativo": [
+        "",
+        "ringrazia",
+        "ringrazi",
+        "ringraziamo",
+        "ringraziate",
+        "ringrazino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ringraziato",
+    "base": "ringraziare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ringraziare/"
   },
   {
@@ -1512,9 +3357,54 @@
         "accompagneremo",
         "accompagnerete",
         "accompagneranno"
+      ],
+      "passatoRemoto": [
+        "accompagnai",
+        "accompagnasti",
+        "accompagnò",
+        "accompagnammo",
+        "accompagnaste",
+        "accompagnarono"
+      ],
+      "congiuntivoPresente": [
+        "accompagni",
+        "accompagni",
+        "accompagni",
+        "accompagniamo",
+        "accompagniate",
+        "accompagnino"
+      ],
+      "congiuntivoImperfetto": [
+        "accompagnassi",
+        "accompagnassi",
+        "accompagnasse",
+        "accompagnassimo",
+        "accompagnaste",
+        "accompagnassero"
+      ],
+      "condizionalePresente": [
+        "accompagnerei",
+        "accompagneresti",
+        "accompagnerebbe",
+        "accompagneremmo",
+        "accompagnereste",
+        "accompagnerebbero"
+      ],
+      "imperativo": [
+        "",
+        "accompagna",
+        "accompagni",
+        "accompagniamo",
+        "accompagnate",
+        "accompagnino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "accompagnato",
+    "base": "accompagnare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/accompagnare/"
   },
   {
@@ -1548,9 +3438,54 @@
         "seguiremo",
         "seguirete",
         "seguiranno"
+      ],
+      "passatoRemoto": [
+        "seguii",
+        "seguisti",
+        "seguì",
+        "seguimmo",
+        "seguiste",
+        "seguirono"
+      ],
+      "congiuntivoPresente": [
+        "segua",
+        "segua",
+        "segua",
+        "seguiamo",
+        "seguiate",
+        "seguano"
+      ],
+      "congiuntivoImperfetto": [
+        "seguissi",
+        "seguissi",
+        "seguisse",
+        "seguissimo",
+        "seguiste",
+        "seguissero"
+      ],
+      "condizionalePresente": [
+        "seguirei",
+        "seguiresti",
+        "seguirebbe",
+        "seguiremmo",
+        "seguireste",
+        "seguirebbero"
+      ],
+      "imperativo": [
+        "",
+        "segui",
+        "segua",
+        "seguiamo",
+        "seguite",
+        "seguano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "seguito",
+    "base": "seguire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/seguire/"
   },
   {
@@ -1584,9 +3519,54 @@
         "fermeremo",
         "fermerete",
         "fermeranno"
+      ],
+      "passatoRemoto": [
+        "fermai",
+        "fermasti",
+        "fermò",
+        "fermammo",
+        "fermaste",
+        "fermarono"
+      ],
+      "congiuntivoPresente": [
+        "fermi",
+        "fermi",
+        "fermi",
+        "fermiamo",
+        "fermiate",
+        "fermino"
+      ],
+      "congiuntivoImperfetto": [
+        "fermassi",
+        "fermassi",
+        "fermasse",
+        "fermassimo",
+        "fermaste",
+        "fermassero"
+      ],
+      "condizionalePresente": [
+        "fermerei",
+        "fermeresti",
+        "fermerebbe",
+        "fermeremmo",
+        "fermereste",
+        "fermerebbero"
+      ],
+      "imperativo": [
+        "",
+        "ferma",
+        "fermi",
+        "fermiamo",
+        "fermate",
+        "fermino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "fermato",
+    "base": "fermare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/fermare/"
   },
   {
@@ -1620,9 +3600,54 @@
         "lasceremo",
         "lascerete",
         "lasceranno"
+      ],
+      "passatoRemoto": [
+        "lasciai",
+        "lasciasti",
+        "lasciò",
+        "lasciammo",
+        "lasciaste",
+        "lasciarono"
+      ],
+      "congiuntivoPresente": [
+        "lasci",
+        "lasci",
+        "lasci",
+        "lasciamo",
+        "lasciate",
+        "lascino"
+      ],
+      "congiuntivoImperfetto": [
+        "lasciassi",
+        "lasciassi",
+        "lasciasse",
+        "lasciassimo",
+        "lasciaste",
+        "lasciassero"
+      ],
+      "condizionalePresente": [
+        "lascerei",
+        "lasceresti",
+        "lascerebbe",
+        "lasceremmo",
+        "lascereste",
+        "lascerebbero"
+      ],
+      "imperativo": [
+        "",
+        "lascia",
+        "lasci",
+        "lasciamo",
+        "lasciate",
+        "lascino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "lasciato",
+    "base": "lasciare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/lasciare/"
   },
   {
@@ -1656,9 +3681,54 @@
         "perderemo",
         "perderete",
         "perderanno"
+      ],
+      "passatoRemoto": [
+        "persi",
+        "perdesti",
+        "perse",
+        "perdemmo",
+        "perdeste",
+        "persero"
+      ],
+      "congiuntivoPresente": [
+        "perda",
+        "perda",
+        "perda",
+        "perdiamo",
+        "perdiate",
+        "perdano"
+      ],
+      "congiuntivoImperfetto": [
+        "perdessi",
+        "perdessi",
+        "perdesse",
+        "perdessimo",
+        "perdeste",
+        "perdessero"
+      ],
+      "condizionalePresente": [
+        "perderei",
+        "perderesti",
+        "perderebbe",
+        "perderemmo",
+        "perdereste",
+        "perderebbero"
+      ],
+      "imperativo": [
+        "",
+        "perdi",
+        "perda",
+        "perdiamo",
+        "perdete",
+        "perdano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "perso",
+    "base": "perdere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/perdere/"
   },
   {
@@ -1692,9 +3762,54 @@
         "riceveremo",
         "riceverete",
         "riceveranno"
+      ],
+      "passatoRemoto": [
+        "ricevetti",
+        "ricevesti",
+        "ricevette",
+        "ricevemmo",
+        "riceveste",
+        "ricevettero"
+      ],
+      "congiuntivoPresente": [
+        "riceva",
+        "riceva",
+        "riceva",
+        "riceviamo",
+        "riceviate",
+        "ricevano"
+      ],
+      "congiuntivoImperfetto": [
+        "ricevessi",
+        "ricevessi",
+        "ricevesse",
+        "ricevessimo",
+        "riceveste",
+        "ricevessero"
+      ],
+      "condizionalePresente": [
+        "riceverei",
+        "riceveresti",
+        "riceverebbe",
+        "riceveremmo",
+        "ricevereste",
+        "riceverebbero"
+      ],
+      "imperativo": [
+        "",
+        "ricevi",
+        "riceva",
+        "riceviamo",
+        "ricevete",
+        "ricevano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ricevuto",
+    "base": "ricevere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ricevere/"
   },
   {
@@ -1728,9 +3843,54 @@
         "manderemo",
         "manderete",
         "manderanno"
+      ],
+      "passatoRemoto": [
+        "mandai",
+        "mandasti",
+        "mandò",
+        "mandammo",
+        "mandaste",
+        "mandarono"
+      ],
+      "congiuntivoPresente": [
+        "mandi",
+        "mandi",
+        "mandi",
+        "mandiamo",
+        "mandiate",
+        "mandino"
+      ],
+      "congiuntivoImperfetto": [
+        "mandassi",
+        "mandassi",
+        "mandasse",
+        "mandassimo",
+        "mandaste",
+        "mandassero"
+      ],
+      "condizionalePresente": [
+        "manderei",
+        "manderesti",
+        "manderebbe",
+        "manderemmo",
+        "mandereste",
+        "manderebbero"
+      ],
+      "imperativo": [
+        "",
+        "manda",
+        "mandi",
+        "mandiamo",
+        "mandate",
+        "mandino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "mandato",
+    "base": "mandare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/mandare/"
   },
   {
@@ -1764,9 +3924,54 @@
         "spediremo",
         "spedirete",
         "spediranno"
+      ],
+      "passatoRemoto": [
+        "spedii",
+        "spedisti",
+        "spedì",
+        "spedimmo",
+        "spediste",
+        "spedirono"
+      ],
+      "congiuntivoPresente": [
+        "spedisca",
+        "spedisca",
+        "spedisca",
+        "spediamo",
+        "spediate",
+        "spediscano"
+      ],
+      "congiuntivoImperfetto": [
+        "spedissi",
+        "spedissi",
+        "spedisse",
+        "spedissimo",
+        "spediste",
+        "spedissero"
+      ],
+      "condizionalePresente": [
+        "spedirei",
+        "spediresti",
+        "spedirebbe",
+        "spediremmo",
+        "spedireste",
+        "spedirebbero"
+      ],
+      "imperativo": [
+        "",
+        "spedisci",
+        "spedisca",
+        "spediamo",
+        "spedite",
+        "spediscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "spedito",
+    "base": "spedire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/spedire/"
   },
   {
@@ -1800,9 +4005,54 @@
         "pagheremo",
         "pagherete",
         "pagheranno"
+      ],
+      "passatoRemoto": [
+        "pagai",
+        "pagasti",
+        "pagò",
+        "pagammo",
+        "pagaste",
+        "pagarono"
+      ],
+      "congiuntivoPresente": [
+        "paghi",
+        "paghi",
+        "paghi",
+        "paghiamo",
+        "paghiate",
+        "paghino"
+      ],
+      "congiuntivoImperfetto": [
+        "pagassi",
+        "pagassi",
+        "pagasse",
+        "pagassimo",
+        "pagaste",
+        "pagassero"
+      ],
+      "condizionalePresente": [
+        "pagherei",
+        "pagheresti",
+        "pagherebbe",
+        "pagheremmo",
+        "paghereste",
+        "pagherebbero"
+      ],
+      "imperativo": [
+        "",
+        "paga",
+        "paghi",
+        "paghiamo",
+        "pagate",
+        "paghino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "pagato",
+    "base": "pagare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/pagare/"
   },
   {
@@ -1836,9 +4086,54 @@
         "conteremo",
         "conterete",
         "conteranno"
+      ],
+      "passatoRemoto": [
+        "contai",
+        "contasti",
+        "contò",
+        "contammo",
+        "contaste",
+        "contarono"
+      ],
+      "congiuntivoPresente": [
+        "conti",
+        "conti",
+        "conti",
+        "contiamo",
+        "contiate",
+        "contino"
+      ],
+      "congiuntivoImperfetto": [
+        "contassi",
+        "contassi",
+        "contasse",
+        "contassimo",
+        "contaste",
+        "contassero"
+      ],
+      "condizionalePresente": [
+        "conterei",
+        "conteresti",
+        "conterebbe",
+        "conteremmo",
+        "contereste",
+        "conterebbero"
+      ],
+      "imperativo": [
+        "",
+        "conta",
+        "conti",
+        "contiamo",
+        "contate",
+        "contino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "contato",
+    "base": "contare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/contare/"
   },
   {
@@ -1872,9 +4167,54 @@
         "misureremo",
         "misurerete",
         "misureranno"
+      ],
+      "passatoRemoto": [
+        "misurai",
+        "misurasti",
+        "misurò",
+        "misurammo",
+        "misuraste",
+        "misurarono"
+      ],
+      "congiuntivoPresente": [
+        "misuri",
+        "misuri",
+        "misuri",
+        "misuriamo",
+        "misuriate",
+        "misurino"
+      ],
+      "congiuntivoImperfetto": [
+        "misurassi",
+        "misurassi",
+        "misurasse",
+        "misurassimo",
+        "misuraste",
+        "misurassero"
+      ],
+      "condizionalePresente": [
+        "misurerei",
+        "misureresti",
+        "misurerebbe",
+        "misureremmo",
+        "misurereste",
+        "misurerebbero"
+      ],
+      "imperativo": [
+        "",
+        "misura",
+        "misuri",
+        "misuriamo",
+        "misurate",
+        "misurino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "misurato",
+    "base": "misurare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/misurare/"
   },
   {
@@ -1908,9 +4248,54 @@
         "peseremo",
         "peserete",
         "peseranno"
+      ],
+      "passatoRemoto": [
+        "pesai",
+        "pesasti",
+        "pesò",
+        "pesammo",
+        "pesaste",
+        "pesarono"
+      ],
+      "congiuntivoPresente": [
+        "pesi",
+        "pesi",
+        "pesi",
+        "pesiamo",
+        "pesiate",
+        "pesino"
+      ],
+      "congiuntivoImperfetto": [
+        "pesassi",
+        "pesassi",
+        "pesasse",
+        "pesassimo",
+        "pesaste",
+        "pesassero"
+      ],
+      "condizionalePresente": [
+        "peserei",
+        "peseresti",
+        "peserebbe",
+        "peseremmo",
+        "pesereste",
+        "peserebbero"
+      ],
+      "imperativo": [
+        "",
+        "pesa",
+        "pesi",
+        "pesiamo",
+        "pesate",
+        "pesino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "pesato",
+    "base": "pesare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/pesare/"
   },
   {
@@ -1944,9 +4329,54 @@
         "costruiremo",
         "costruirete",
         "costruiranno"
+      ],
+      "passatoRemoto": [
+        "costruii",
+        "costruisti",
+        "costruì",
+        "costruimmo",
+        "costruiste",
+        "costruirono"
+      ],
+      "congiuntivoPresente": [
+        "costruisca",
+        "costruisca",
+        "costruisca",
+        "costruiamo",
+        "costruiate",
+        "costruiscano"
+      ],
+      "congiuntivoImperfetto": [
+        "costruissi",
+        "costruissi",
+        "costruisse",
+        "costruissimo",
+        "costruiste",
+        "costruissero"
+      ],
+      "condizionalePresente": [
+        "costruirei",
+        "costruiresti",
+        "costruirebbe",
+        "costruiremmo",
+        "costruireste",
+        "costruirebbero"
+      ],
+      "imperativo": [
+        "",
+        "costruisci",
+        "costruisca",
+        "costruiamo",
+        "costruite",
+        "costruiscano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "costruito",
+    "base": "costruire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/costruire/"
   },
   {
@@ -1980,9 +4410,54 @@
         "ripareremo",
         "riparerete",
         "ripareranno"
+      ],
+      "passatoRemoto": [
+        "riparai",
+        "riparasti",
+        "riparò",
+        "riparammo",
+        "riparaste",
+        "ripararono"
+      ],
+      "congiuntivoPresente": [
+        "ripari",
+        "ripari",
+        "ripari",
+        "ripariamo",
+        "ripariate",
+        "riparino"
+      ],
+      "congiuntivoImperfetto": [
+        "riparassi",
+        "riparassi",
+        "riparasse",
+        "riparassimo",
+        "riparaste",
+        "riparassero"
+      ],
+      "condizionalePresente": [
+        "riparerei",
+        "ripareresti",
+        "riparerebbe",
+        "ripareremmo",
+        "riparereste",
+        "riparerebbero"
+      ],
+      "imperativo": [
+        "",
+        "ripara",
+        "ripari",
+        "ripariamo",
+        "riparate",
+        "riparino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "riparato",
+    "base": "riparare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/riparare/"
   },
   {
@@ -2017,9 +4492,54 @@
         "disegneremo",
         "disegnerete",
         "disegneranno"
+      ],
+      "passatoRemoto": [
+        "disegnai",
+        "disegnasti",
+        "disegnò",
+        "disegnammo",
+        "disegnaste",
+        "disegnarono"
+      ],
+      "congiuntivoPresente": [
+        "disegni",
+        "disegni",
+        "disegni",
+        "disegniamo",
+        "disegniate",
+        "disegnino"
+      ],
+      "congiuntivoImperfetto": [
+        "disegnassi",
+        "disegnassi",
+        "disegnasse",
+        "disegnassimo",
+        "disegnaste",
+        "disegnassero"
+      ],
+      "condizionalePresente": [
+        "disegnerei",
+        "disegneresti",
+        "disegnerebbe",
+        "disegneremmo",
+        "disegnereste",
+        "disegnerebbero"
+      ],
+      "imperativo": [
+        "",
+        "disegna",
+        "disegni",
+        "disegniamo",
+        "disegnate",
+        "disegnino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "disegnato",
+    "base": "disegnare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/disegnare/"
   },
   {
@@ -2054,9 +4574,54 @@
         "dipingeremo",
         "dipingerete",
         "dipingeranno"
+      ],
+      "passatoRemoto": [
+        "dipinsi",
+        "dipingesti",
+        "dipinse",
+        "dipingemmo",
+        "dipingeste",
+        "dipinsero"
+      ],
+      "congiuntivoPresente": [
+        "dipinga",
+        "dipinga",
+        "dipinga",
+        "dipingiamo",
+        "dipingiate",
+        "dipingano"
+      ],
+      "congiuntivoImperfetto": [
+        "dipingessi",
+        "dipingessi",
+        "dipingesse",
+        "dipingessimo",
+        "dipingeste",
+        "dipingessero"
+      ],
+      "condizionalePresente": [
+        "dipingerei",
+        "dipingeresti",
+        "dipingerebbe",
+        "dipingeremmo",
+        "dipingereste",
+        "dipingerebbero"
+      ],
+      "imperativo": [
+        "",
+        "dipingi",
+        "dipinga",
+        "dipingiamo",
+        "dipingete",
+        "dipingano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "dipinto",
+    "base": "dipingere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/dipingere/"
   },
   {
@@ -2090,9 +4655,54 @@
         "fotograferemo",
         "fotograferete",
         "fotograferanno"
+      ],
+      "passatoRemoto": [
+        "fotografai",
+        "fotografasti",
+        "fotografò",
+        "fotografammo",
+        "fotografaste",
+        "fotografarono"
+      ],
+      "congiuntivoPresente": [
+        "fotografi",
+        "fotografi",
+        "fotografi",
+        "fotografiamo",
+        "fotografiate",
+        "fotografino"
+      ],
+      "congiuntivoImperfetto": [
+        "fotografassi",
+        "fotografassi",
+        "fotografasse",
+        "fotografassimo",
+        "fotografaste",
+        "fotografassero"
+      ],
+      "condizionalePresente": [
+        "fotograferei",
+        "fotograferesti",
+        "fotograferebbe",
+        "fotograferemmo",
+        "fotografereste",
+        "fotograferebbero"
+      ],
+      "imperativo": [
+        "",
+        "fotografa",
+        "fotografi",
+        "fotografiamo",
+        "fotografate",
+        "fotografino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "fotografato",
+    "base": "fotografare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/fotografare/"
   },
   {
@@ -2127,9 +4737,54 @@
         "canteremo",
         "canterete",
         "canteranno"
+      ],
+      "passatoRemoto": [
+        "cantai",
+        "cantasti",
+        "cantò",
+        "cantammo",
+        "cantaste",
+        "cantarono"
+      ],
+      "congiuntivoPresente": [
+        "canti",
+        "canti",
+        "canti",
+        "cantiamo",
+        "cantiate",
+        "cantino"
+      ],
+      "congiuntivoImperfetto": [
+        "cantassi",
+        "cantassi",
+        "cantasse",
+        "cantassimo",
+        "cantaste",
+        "cantassero"
+      ],
+      "condizionalePresente": [
+        "canterei",
+        "canteresti",
+        "canterebbe",
+        "canteremmo",
+        "cantereste",
+        "canterebbero"
+      ],
+      "imperativo": [
+        "",
+        "canta",
+        "canti",
+        "cantiamo",
+        "cantate",
+        "cantino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "cantato",
+    "base": "cantare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/cantare/"
   },
   {
@@ -2163,9 +4818,54 @@
         "suoneremo",
         "suonerete",
         "suoneranno"
+      ],
+      "passatoRemoto": [
+        "suonai",
+        "suonasti",
+        "suonò",
+        "suonammo",
+        "suonaste",
+        "suonarono"
+      ],
+      "congiuntivoPresente": [
+        "suoni",
+        "suoni",
+        "suoni",
+        "suoniamo",
+        "suoniate",
+        "suonino"
+      ],
+      "congiuntivoImperfetto": [
+        "suonassi",
+        "suonassi",
+        "suonasse",
+        "suonassimo",
+        "suonaste",
+        "suonassero"
+      ],
+      "condizionalePresente": [
+        "suonerei",
+        "suoneresti",
+        "suonerebbe",
+        "suoneremmo",
+        "suonereste",
+        "suonerebbero"
+      ],
+      "imperativo": [
+        "",
+        "suona",
+        "suoni",
+        "suoniamo",
+        "suonate",
+        "suonino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "suonato",
+    "base": "suonare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/suonare/"
   },
   {
@@ -2199,9 +4899,54 @@
         "balleremo",
         "ballerete",
         "balleranno"
+      ],
+      "passatoRemoto": [
+        "ballai",
+        "ballasti",
+        "ballò",
+        "ballammo",
+        "ballaste",
+        "ballarono"
+      ],
+      "congiuntivoPresente": [
+        "balli",
+        "balli",
+        "balli",
+        "balliamo",
+        "balliate",
+        "ballino"
+      ],
+      "congiuntivoImperfetto": [
+        "ballassi",
+        "ballassi",
+        "ballasse",
+        "ballassimo",
+        "ballaste",
+        "ballassero"
+      ],
+      "condizionalePresente": [
+        "ballerei",
+        "balleresti",
+        "ballerebbe",
+        "balleremmo",
+        "ballereste",
+        "ballerebbero"
+      ],
+      "imperativo": [
+        "",
+        "balla",
+        "balli",
+        "balliamo",
+        "ballate",
+        "ballino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ballato",
+    "base": "ballare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ballare/"
   },
   {
@@ -2235,9 +4980,54 @@
         "nuoteremo",
         "nuoterete",
         "nuoteranno"
+      ],
+      "passatoRemoto": [
+        "nuotai",
+        "nuotasti",
+        "nuotò",
+        "nuotammo",
+        "nuotaste",
+        "nuotarono"
+      ],
+      "congiuntivoPresente": [
+        "nuoti",
+        "nuoti",
+        "nuoti",
+        "nuotiamo",
+        "nuotiate",
+        "nuotino"
+      ],
+      "congiuntivoImperfetto": [
+        "nuotassi",
+        "nuotassi",
+        "nuotasse",
+        "nuotassimo",
+        "nuotaste",
+        "nuotassero"
+      ],
+      "condizionalePresente": [
+        "nuoterei",
+        "nuoteresti",
+        "nuoterebbe",
+        "nuoteremmo",
+        "nuotereste",
+        "nuoterebbero"
+      ],
+      "imperativo": [
+        "",
+        "nuota",
+        "nuoti",
+        "nuotiamo",
+        "nuotate",
+        "nuotino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "nuotato",
+    "base": "nuotare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/nuotare/"
   },
   {
@@ -2271,9 +5061,54 @@
         "cammineremo",
         "camminerete",
         "cammineranno"
+      ],
+      "passatoRemoto": [
+        "camminai",
+        "camminasti",
+        "camminò",
+        "camminammo",
+        "camminaste",
+        "camminarono"
+      ],
+      "congiuntivoPresente": [
+        "cammini",
+        "cammini",
+        "cammini",
+        "camminiamo",
+        "camminiate",
+        "camminino"
+      ],
+      "congiuntivoImperfetto": [
+        "camminassi",
+        "camminassi",
+        "camminasse",
+        "camminassimo",
+        "camminaste",
+        "camminassero"
+      ],
+      "condizionalePresente": [
+        "camminerei",
+        "cammineresti",
+        "camminerebbe",
+        "cammineremmo",
+        "camminereste",
+        "camminerebbero"
+      ],
+      "imperativo": [
+        "",
+        "cammina",
+        "cammini",
+        "camminiamo",
+        "camminate",
+        "camminino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "camminato",
+    "base": "camminare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/camminare/"
   },
   {
@@ -2307,9 +5142,54 @@
         "correremo",
         "correrete",
         "correranno"
+      ],
+      "passatoRemoto": [
+        "corsi",
+        "corresti",
+        "corse",
+        "corremmo",
+        "correste",
+        "corsero"
+      ],
+      "congiuntivoPresente": [
+        "corra",
+        "corra",
+        "corra",
+        "corriamo",
+        "corriate",
+        "corrano"
+      ],
+      "congiuntivoImperfetto": [
+        "corressi",
+        "corressi",
+        "corresse",
+        "corressimo",
+        "correste",
+        "corressero"
+      ],
+      "condizionalePresente": [
+        "correrei",
+        "correresti",
+        "correrebbe",
+        "correremmo",
+        "correreste",
+        "correrebbero"
+      ],
+      "imperativo": [
+        "",
+        "corri",
+        "corra",
+        "corriamo",
+        "correte",
+        "corrano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "corso",
+    "base": "correre",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/correre/"
   },
   {
@@ -2343,9 +5223,54 @@
         "dormiremo",
         "dormirete",
         "dormiranno"
+      ],
+      "passatoRemoto": [
+        "dormii",
+        "dormisti",
+        "dormì",
+        "dormimmo",
+        "dormiste",
+        "dormirono"
+      ],
+      "congiuntivoPresente": [
+        "dorma",
+        "dorma",
+        "dorma",
+        "dormiamo",
+        "dormiate",
+        "dormano"
+      ],
+      "congiuntivoImperfetto": [
+        "dormissi",
+        "dormissi",
+        "dormisse",
+        "dormissimo",
+        "dormiste",
+        "dormissero"
+      ],
+      "condizionalePresente": [
+        "dormirei",
+        "dormiresti",
+        "dormirebbe",
+        "dormiremmo",
+        "dormireste",
+        "dormirebbero"
+      ],
+      "imperativo": [
+        "",
+        "dormi",
+        "dorma",
+        "dormiamo",
+        "dormite",
+        "dormano"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "dormito",
+    "base": "dormire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/dormire/"
   },
   {
@@ -2379,9 +5304,54 @@
         "riposeremo",
         "riposerete",
         "riposeranno"
+      ],
+      "passatoRemoto": [
+        "riposai",
+        "riposasti",
+        "riposò",
+        "riposammo",
+        "riposaste",
+        "riposarono"
+      ],
+      "congiuntivoPresente": [
+        "riposi",
+        "riposi",
+        "riposi",
+        "riposiamo",
+        "riposiate",
+        "riposino"
+      ],
+      "congiuntivoImperfetto": [
+        "riposassi",
+        "riposassi",
+        "riposasse",
+        "riposassimo",
+        "riposaste",
+        "riposassero"
+      ],
+      "condizionalePresente": [
+        "riposerei",
+        "riposeresti",
+        "riposerebbe",
+        "riposeremmo",
+        "riposereste",
+        "riposerebbero"
+      ],
+      "imperativo": [
+        "",
+        "riposa",
+        "riposi",
+        "riposiamo",
+        "riposate",
+        "riposino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "riposato",
+    "base": "riposare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/riposare/"
   },
   {
@@ -2415,9 +5385,54 @@
         "lavoreremo",
         "lavorerete",
         "lavoreranno"
+      ],
+      "passatoRemoto": [
+        "lavorai",
+        "lavorasti",
+        "lavorò",
+        "lavorammo",
+        "lavoraste",
+        "lavorarono"
+      ],
+      "congiuntivoPresente": [
+        "lavori",
+        "lavori",
+        "lavori",
+        "lavoriamo",
+        "lavoriate",
+        "lavorino"
+      ],
+      "congiuntivoImperfetto": [
+        "lavorassi",
+        "lavorassi",
+        "lavorasse",
+        "lavorassimo",
+        "lavoraste",
+        "lavorassero"
+      ],
+      "condizionalePresente": [
+        "lavorerei",
+        "lavoreresti",
+        "lavorerebbe",
+        "lavoreremmo",
+        "lavorereste",
+        "lavorerebbero"
+      ],
+      "imperativo": [
+        "",
+        "lavora",
+        "lavori",
+        "lavoriamo",
+        "lavorate",
+        "lavorino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "lavorato",
+    "base": "lavorare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/lavorare/"
   },
   {
@@ -2451,9 +5466,54 @@
         "viaggeremo",
         "viaggerete",
         "viaggeranno"
+      ],
+      "passatoRemoto": [
+        "viaggiai",
+        "viaggiasti",
+        "viaggiò",
+        "viaggiammo",
+        "viaggiaste",
+        "viaggiarono"
+      ],
+      "congiuntivoPresente": [
+        "viaggi",
+        "viaggi",
+        "viaggi",
+        "viaggiamo",
+        "viaggiate",
+        "viaggino"
+      ],
+      "congiuntivoImperfetto": [
+        "viaggiassi",
+        "viaggiassi",
+        "viaggiasse",
+        "viaggiassimo",
+        "viaggiaste",
+        "viaggiassero"
+      ],
+      "condizionalePresente": [
+        "viaggerei",
+        "viaggeresti",
+        "viaggerebbe",
+        "viaggeremmo",
+        "viaggereste",
+        "viaggerebbero"
+      ],
+      "imperativo": [
+        "",
+        "viaggia",
+        "viaggi",
+        "viaggiamo",
+        "viaggiate",
+        "viaggino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "viaggiato",
+    "base": "viaggiare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/viaggiare/"
   },
   {
@@ -2487,9 +5547,54 @@
         "partiremo",
         "partirete",
         "partiranno"
+      ],
+      "passatoRemoto": [
+        "partii",
+        "partisti",
+        "partì",
+        "partimmo",
+        "partiste",
+        "partirono"
+      ],
+      "congiuntivoPresente": [
+        "parta",
+        "parta",
+        "parta",
+        "partiamo",
+        "partiate",
+        "partano"
+      ],
+      "congiuntivoImperfetto": [
+        "partissi",
+        "partissi",
+        "partisse",
+        "partissimo",
+        "partiste",
+        "partissero"
+      ],
+      "condizionalePresente": [
+        "partirei",
+        "partiresti",
+        "partirebbe",
+        "partiremmo",
+        "partireste",
+        "partirebbero"
+      ],
+      "imperativo": [
+        "",
+        "parti",
+        "parta",
+        "partiamo",
+        "partite",
+        "partano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "partito",
+    "base": "partire",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/partire/"
   },
   {
@@ -2523,9 +5628,54 @@
         "arriveremo",
         "arriverete",
         "arriveranno"
+      ],
+      "passatoRemoto": [
+        "arrivai",
+        "arrivasti",
+        "arrivò",
+        "arrivammo",
+        "arrivaste",
+        "arrivarono"
+      ],
+      "congiuntivoPresente": [
+        "arrivi",
+        "arrivi",
+        "arrivi",
+        "arriviamo",
+        "arriviate",
+        "arrivino"
+      ],
+      "congiuntivoImperfetto": [
+        "arrivassi",
+        "arrivassi",
+        "arrivasse",
+        "arrivassimo",
+        "arrivaste",
+        "arrivassero"
+      ],
+      "condizionalePresente": [
+        "arriverei",
+        "arriveresti",
+        "arriverebbe",
+        "arriveremmo",
+        "arrivereste",
+        "arriverebbero"
+      ],
+      "imperativo": [
+        "",
+        "arriva",
+        "arrivi",
+        "arriviamo",
+        "arrivate",
+        "arrivino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "arrivato",
+    "base": "arrivare",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/arrivare/"
   },
   {
@@ -2559,9 +5709,54 @@
         "entreremo",
         "entrerete",
         "entreranno"
+      ],
+      "passatoRemoto": [
+        "entrai",
+        "entrasti",
+        "entrò",
+        "entrammo",
+        "entraste",
+        "entrarono"
+      ],
+      "congiuntivoPresente": [
+        "entri",
+        "entri",
+        "entri",
+        "entriamo",
+        "entriate",
+        "entrino"
+      ],
+      "congiuntivoImperfetto": [
+        "entrassi",
+        "entrassi",
+        "entrasse",
+        "entrassimo",
+        "entraste",
+        "entrassero"
+      ],
+      "condizionalePresente": [
+        "entrerei",
+        "entreresti",
+        "entrerebbe",
+        "entreremmo",
+        "entrereste",
+        "entrerebbero"
+      ],
+      "imperativo": [
+        "",
+        "entra",
+        "entri",
+        "entriamo",
+        "entrate",
+        "entrino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "entrato",
+    "base": "entrare",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/entrare/"
   },
   {
@@ -2595,9 +5790,54 @@
         "usciremo",
         "uscirete",
         "usciranno"
+      ],
+      "passatoRemoto": [
+        "uscii",
+        "uscisti",
+        "uscì",
+        "uscimmo",
+        "usciste",
+        "uscirono"
+      ],
+      "congiuntivoPresente": [
+        "esca",
+        "esca",
+        "esca",
+        "usciamo",
+        "usciate",
+        "escano"
+      ],
+      "congiuntivoImperfetto": [
+        "uscissi",
+        "uscissi",
+        "uscisse",
+        "uscissimo",
+        "usciste",
+        "uscissero"
+      ],
+      "condizionalePresente": [
+        "uscirei",
+        "usciresti",
+        "uscirebbe",
+        "usciremmo",
+        "uscireste",
+        "uscirebbero"
+      ],
+      "imperativo": [
+        "",
+        "esci",
+        "esca",
+        "usciamo",
+        "uscite",
+        "escano"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "uscito",
+    "base": "uscire",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/uscire/"
   },
   {
@@ -2631,9 +5871,54 @@
         "andremo",
         "andrete",
         "andranno"
+      ],
+      "passatoRemoto": [
+        "andai",
+        "andasti",
+        "andò",
+        "andammo",
+        "andaste",
+        "andarono"
+      ],
+      "congiuntivoPresente": [
+        "vada",
+        "vada",
+        "vada",
+        "andiamo",
+        "andiate",
+        "vadano"
+      ],
+      "congiuntivoImperfetto": [
+        "andassi",
+        "andassi",
+        "andasse",
+        "andassimo",
+        "andaste",
+        "andassero"
+      ],
+      "condizionalePresente": [
+        "andrei",
+        "andresti",
+        "andrebbe",
+        "andremmo",
+        "andreste",
+        "andrebbero"
+      ],
+      "imperativo": [
+        "",
+        "vai",
+        "vada",
+        "andiamo",
+        "andate",
+        "vadano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "andato",
+    "base": "andare",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/andare/"
   },
   {
@@ -2667,9 +5952,54 @@
         "torneremo",
         "tornerete",
         "torneranno"
+      ],
+      "passatoRemoto": [
+        "tornai",
+        "tornasti",
+        "tornò",
+        "tornammo",
+        "tornaste",
+        "tornarono"
+      ],
+      "congiuntivoPresente": [
+        "torni",
+        "torni",
+        "torni",
+        "torniamo",
+        "torniate",
+        "tornino"
+      ],
+      "congiuntivoImperfetto": [
+        "tornassi",
+        "tornassi",
+        "tornasse",
+        "tornassimo",
+        "tornaste",
+        "tornassero"
+      ],
+      "condizionalePresente": [
+        "tornerei",
+        "torneresti",
+        "tornerebbe",
+        "torneremmo",
+        "tornereste",
+        "tornerebbero"
+      ],
+      "imperativo": [
+        "",
+        "torna",
+        "torni",
+        "torniamo",
+        "tornate",
+        "tornino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "tornato",
+    "base": "tornare",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/tornare/"
   },
   {
@@ -2703,9 +6033,54 @@
         "resteremo",
         "resterete",
         "resteranno"
+      ],
+      "passatoRemoto": [
+        "restai",
+        "restasti",
+        "restò",
+        "restammo",
+        "restaste",
+        "restarono"
+      ],
+      "congiuntivoPresente": [
+        "resti",
+        "resti",
+        "resti",
+        "restiamo",
+        "restiate",
+        "restino"
+      ],
+      "congiuntivoImperfetto": [
+        "restassi",
+        "restassi",
+        "restasse",
+        "restassimo",
+        "restaste",
+        "restassero"
+      ],
+      "condizionalePresente": [
+        "resterei",
+        "resteresti",
+        "resterebbe",
+        "resteremmo",
+        "restereste",
+        "resterebbero"
+      ],
+      "imperativo": [
+        "",
+        "resta",
+        "resti",
+        "restiamo",
+        "restate",
+        "restino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "restato",
+    "base": "restare",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/restare/"
   },
   {
@@ -2739,9 +6114,54 @@
         "rideremo",
         "riderete",
         "rideranno"
+      ],
+      "passatoRemoto": [
+        "risi",
+        "ridesti",
+        "rise",
+        "ridemmo",
+        "rideste",
+        "risero"
+      ],
+      "congiuntivoPresente": [
+        "rida",
+        "rida",
+        "rida",
+        "ridiamo",
+        "ridiate",
+        "ridano"
+      ],
+      "congiuntivoImperfetto": [
+        "ridessi",
+        "ridessi",
+        "ridesse",
+        "ridessimo",
+        "rideste",
+        "ridessero"
+      ],
+      "condizionalePresente": [
+        "riderei",
+        "rideresti",
+        "riderebbe",
+        "rideremmo",
+        "ridereste",
+        "riderebbero"
+      ],
+      "imperativo": [
+        "",
+        "ridi",
+        "rida",
+        "ridiamo",
+        "ridete",
+        "ridano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "riso",
+    "base": "ridere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ridere/"
   },
   {
@@ -2775,9 +6195,54 @@
         "piangeremo",
         "piangerete",
         "piangeranno"
+      ],
+      "passatoRemoto": [
+        "piansi",
+        "piangesti",
+        "pianse",
+        "piangemmo",
+        "piangeste",
+        "piansero"
+      ],
+      "congiuntivoPresente": [
+        "pianga",
+        "pianga",
+        "pianga",
+        "piangiamo",
+        "piangiate",
+        "piangano"
+      ],
+      "congiuntivoImperfetto": [
+        "piangessi",
+        "piangessi",
+        "piangesse",
+        "piangessimo",
+        "piangeste",
+        "piangessero"
+      ],
+      "condizionalePresente": [
+        "piangerei",
+        "piangeresti",
+        "piangerebbe",
+        "piangeremmo",
+        "piangereste",
+        "piangerebbero"
+      ],
+      "imperativo": [
+        "",
+        "piangi",
+        "pianga",
+        "piangiamo",
+        "piangete",
+        "piangano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "pianto",
+    "base": "piangere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/piangere/"
   },
   {
@@ -2811,9 +6276,54 @@
         "sorrideremo",
         "sorriderete",
         "sorrideranno"
+      ],
+      "passatoRemoto": [
+        "sorrisi",
+        "sorridesti",
+        "sorrise",
+        "sorridemmo",
+        "sorrideste",
+        "sorrisero"
+      ],
+      "congiuntivoPresente": [
+        "sorrida",
+        "sorrida",
+        "sorrida",
+        "sorridiamo",
+        "sorridiate",
+        "sorridano"
+      ],
+      "congiuntivoImperfetto": [
+        "sorridessi",
+        "sorridessi",
+        "sorridesse",
+        "sorridessimo",
+        "sorrideste",
+        "sorridessero"
+      ],
+      "condizionalePresente": [
+        "sorriderei",
+        "sorrideresti",
+        "sorriderebbe",
+        "sorrideremmo",
+        "sorridereste",
+        "sorriderebbero"
+      ],
+      "imperativo": [
+        "",
+        "sorridi",
+        "sorrida",
+        "sorridiamo",
+        "sorridete",
+        "sorridano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "sorriso",
+    "base": "sorridere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/sorridere/"
   },
   {
@@ -2847,9 +6357,54 @@
         "cadremo",
         "cadrete",
         "cadranno"
+      ],
+      "passatoRemoto": [
+        "caddi",
+        "cadesti",
+        "cadde",
+        "cademmo",
+        "cadeste",
+        "caddero"
+      ],
+      "congiuntivoPresente": [
+        "cada",
+        "cada",
+        "cada",
+        "cadiamo",
+        "cadiate",
+        "cadano"
+      ],
+      "congiuntivoImperfetto": [
+        "cadessi",
+        "cadessi",
+        "cadesse",
+        "cadessimo",
+        "cadeste",
+        "cadessero"
+      ],
+      "condizionalePresente": [
+        "cadrei",
+        "cadresti",
+        "cadrebbe",
+        "cadremmo",
+        "cadreste",
+        "cadrebbero"
+      ],
+      "imperativo": [
+        "",
+        "cadi",
+        "cada",
+        "cadiamo",
+        "cadete",
+        "cadano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "caduto",
+    "base": "cadere",
+    "reflexive": false,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/cadere/"
   },
   {
@@ -2883,9 +6438,54 @@
         "salteremo",
         "salterete",
         "salteranno"
+      ],
+      "passatoRemoto": [
+        "saltai",
+        "saltasti",
+        "saltò",
+        "saltammo",
+        "saltaste",
+        "saltarono"
+      ],
+      "congiuntivoPresente": [
+        "salti",
+        "salti",
+        "salti",
+        "saltiamo",
+        "saltiate",
+        "saltino"
+      ],
+      "congiuntivoImperfetto": [
+        "saltassi",
+        "saltassi",
+        "saltasse",
+        "saltassimo",
+        "saltaste",
+        "saltassero"
+      ],
+      "condizionalePresente": [
+        "salterei",
+        "salteresti",
+        "salterebbe",
+        "salteremmo",
+        "saltereste",
+        "salterebbero"
+      ],
+      "imperativo": [
+        "",
+        "salta",
+        "salti",
+        "saltiamo",
+        "saltate",
+        "saltino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "saltato",
+    "base": "saltare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/saltare/"
   },
   {
@@ -2919,9 +6519,54 @@
         "voleremo",
         "volerete",
         "voleranno"
+      ],
+      "passatoRemoto": [
+        "volai",
+        "volasti",
+        "volò",
+        "volammo",
+        "volaste",
+        "volarono"
+      ],
+      "congiuntivoPresente": [
+        "voli",
+        "voli",
+        "voli",
+        "voliamo",
+        "voliate",
+        "volino"
+      ],
+      "congiuntivoImperfetto": [
+        "volassi",
+        "volassi",
+        "volasse",
+        "volassimo",
+        "volaste",
+        "volassero"
+      ],
+      "condizionalePresente": [
+        "volerei",
+        "voleresti",
+        "volerebbe",
+        "voleremmo",
+        "volereste",
+        "volerebbero"
+      ],
+      "imperativo": [
+        "",
+        "vola",
+        "voli",
+        "voliamo",
+        "volate",
+        "volino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "volato",
+    "base": "volare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/volare/"
   },
   {
@@ -2955,9 +6600,54 @@
         "telefoneremo",
         "telefonerete",
         "telefoneranno"
+      ],
+      "passatoRemoto": [
+        "telefonai",
+        "telefonasti",
+        "telefonò",
+        "telefonammo",
+        "telefonaste",
+        "telefonarono"
+      ],
+      "congiuntivoPresente": [
+        "telefoni",
+        "telefoni",
+        "telefoni",
+        "telefoniamo",
+        "telefoniate",
+        "telefonino"
+      ],
+      "congiuntivoImperfetto": [
+        "telefonassi",
+        "telefonassi",
+        "telefonasse",
+        "telefonassimo",
+        "telefonaste",
+        "telefonassero"
+      ],
+      "condizionalePresente": [
+        "telefonerei",
+        "telefoneresti",
+        "telefonerebbe",
+        "telefoneremmo",
+        "telefonereste",
+        "telefonerebbero"
+      ],
+      "imperativo": [
+        "",
+        "telefona",
+        "telefoni",
+        "telefoniamo",
+        "telefonate",
+        "telefonino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "telefonato",
+    "base": "telefonare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/telefonare/"
   },
   {
@@ -2991,9 +6681,54 @@
         "parleremo",
         "parlerete",
         "parleranno"
+      ],
+      "passatoRemoto": [
+        "parlai",
+        "parlasti",
+        "parlò",
+        "parlammo",
+        "parlaste",
+        "parlarono"
+      ],
+      "congiuntivoPresente": [
+        "parli",
+        "parli",
+        "parli",
+        "parliamo",
+        "parliate",
+        "parlino"
+      ],
+      "congiuntivoImperfetto": [
+        "parlassi",
+        "parlassi",
+        "parlasse",
+        "parlassimo",
+        "parlaste",
+        "parlassero"
+      ],
+      "condizionalePresente": [
+        "parlerei",
+        "parleresti",
+        "parlerebbe",
+        "parleremmo",
+        "parlereste",
+        "parlerebbero"
+      ],
+      "imperativo": [
+        "",
+        "parla",
+        "parli",
+        "parliamo",
+        "parlate",
+        "parlino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "parlato",
+    "base": "parlare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/parlare/"
   },
   {
@@ -3027,9 +6762,54 @@
         "faremo",
         "farete",
         "faranno"
+      ],
+      "passatoRemoto": [
+        "feci",
+        "facesti",
+        "fece",
+        "facemmo",
+        "faceste",
+        "fecero"
+      ],
+      "congiuntivoPresente": [
+        "faccia",
+        "faccia",
+        "faccia",
+        "facciamo",
+        "facciate",
+        "facciano"
+      ],
+      "congiuntivoImperfetto": [
+        "facessi",
+        "facessi",
+        "facesse",
+        "facessimo",
+        "faceste",
+        "facessero"
+      ],
+      "condizionalePresente": [
+        "farei",
+        "faresti",
+        "farebbe",
+        "faremmo",
+        "fareste",
+        "farebbero"
+      ],
+      "imperativo": [
+        "",
+        "fai",
+        "faccia",
+        "facciamo",
+        "fate",
+        "facciano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "fatto",
+    "base": "fare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/fare/"
   },
   {
@@ -3063,9 +6843,54 @@
         "avremo",
         "avrete",
         "avranno"
+      ],
+      "passatoRemoto": [
+        "ebbi",
+        "avesti",
+        "ebbe",
+        "avemmo",
+        "aveste",
+        "ebbero"
+      ],
+      "congiuntivoPresente": [
+        "abbia",
+        "abbia",
+        "abbia",
+        "abbiamo",
+        "abbiate",
+        "abbiano"
+      ],
+      "congiuntivoImperfetto": [
+        "avessi",
+        "avessi",
+        "avesse",
+        "avessimo",
+        "aveste",
+        "avessero"
+      ],
+      "condizionalePresente": [
+        "avrei",
+        "avresti",
+        "avrebbe",
+        "avremmo",
+        "avreste",
+        "avrebbero"
+      ],
+      "imperativo": [
+        "",
+        "abbi",
+        "abbia",
+        "abbiamo",
+        "abbiate",
+        "abbiano"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "avuto",
+    "base": "avere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/avere/"
   },
   {
@@ -3099,9 +6924,54 @@
         "finiremo",
         "finirete",
         "finiranno"
+      ],
+      "passatoRemoto": [
+        "finii",
+        "finisti",
+        "finì",
+        "finimmo",
+        "finiste",
+        "finirono"
+      ],
+      "congiuntivoPresente": [
+        "finisca",
+        "finisca",
+        "finisca",
+        "finiamo",
+        "finiate",
+        "finiscano"
+      ],
+      "congiuntivoImperfetto": [
+        "finissi",
+        "finissi",
+        "finisse",
+        "finissimo",
+        "finiste",
+        "finissero"
+      ],
+      "condizionalePresente": [
+        "finirei",
+        "finiresti",
+        "finirebbe",
+        "finiremmo",
+        "finireste",
+        "finirebbero"
+      ],
+      "imperativo": [
+        "",
+        "finisci",
+        "finisca",
+        "finiamo",
+        "finite",
+        "finiscano"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "finito",
+    "base": "finire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/finire/"
   },
   {
@@ -3135,9 +7005,54 @@
         "cominceremo",
         "comincerete",
         "cominceranno"
+      ],
+      "passatoRemoto": [
+        "cominciai",
+        "cominciasti",
+        "cominciò",
+        "cominciammo",
+        "cominciaste",
+        "cominciarono"
+      ],
+      "congiuntivoPresente": [
+        "cominci",
+        "cominci",
+        "cominci",
+        "cominciamo",
+        "cominciate",
+        "comincino"
+      ],
+      "congiuntivoImperfetto": [
+        "cominciassi",
+        "cominciassi",
+        "cominciasse",
+        "cominciassimo",
+        "cominciaste",
+        "cominciassero"
+      ],
+      "condizionalePresente": [
+        "comincerei",
+        "cominceresti",
+        "comincerebbe",
+        "cominceremmo",
+        "comincereste",
+        "comincerebbero"
+      ],
+      "imperativo": [
+        "",
+        "comincia",
+        "cominci",
+        "cominciamo",
+        "cominciate",
+        "comincino"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "cominciato",
+    "base": "cominciare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/cominciare/"
   },
   {
@@ -3171,9 +7086,54 @@
         "continueremo",
         "continuerete",
         "continueranno"
+      ],
+      "passatoRemoto": [
+        "continuai",
+        "continuasti",
+        "continuò",
+        "continuammo",
+        "continuaste",
+        "continuarono"
+      ],
+      "congiuntivoPresente": [
+        "continui",
+        "continui",
+        "continui",
+        "continuiamo",
+        "continuiate",
+        "continuino"
+      ],
+      "congiuntivoImperfetto": [
+        "continuassi",
+        "continuassi",
+        "continuasse",
+        "continuassimo",
+        "continuaste",
+        "continuassero"
+      ],
+      "condizionalePresente": [
+        "continuerei",
+        "continueresti",
+        "continuerebbe",
+        "continueremmo",
+        "continuereste",
+        "continuerebbero"
+      ],
+      "imperativo": [
+        "",
+        "continua",
+        "continui",
+        "continuiamo",
+        "continuate",
+        "continuino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "continuato",
+    "base": "continuare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/continuare/"
   },
   {
@@ -3207,9 +7167,54 @@
         "ripeteremo",
         "ripeterete",
         "ripeteranno"
+      ],
+      "passatoRemoto": [
+        "ripetei",
+        "ripetesti",
+        "ripeté",
+        "ripetemmo",
+        "ripeteste",
+        "ripeterono"
+      ],
+      "congiuntivoPresente": [
+        "ripeta",
+        "ripeta",
+        "ripeta",
+        "ripetiamo",
+        "ripetiate",
+        "ripetano"
+      ],
+      "congiuntivoImperfetto": [
+        "ripetessi",
+        "ripetessi",
+        "ripetesse",
+        "ripetessimo",
+        "ripeteste",
+        "ripetessero"
+      ],
+      "condizionalePresente": [
+        "ripeterei",
+        "ripeteresti",
+        "ripeterebbe",
+        "ripeteremmo",
+        "ripetereste",
+        "ripeterebbero"
+      ],
+      "imperativo": [
+        "",
+        "ripeti",
+        "ripeta",
+        "ripetiamo",
+        "ripetete",
+        "ripetano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ripetuto",
+    "base": "ripetere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ripetere/"
   },
   {
@@ -3243,9 +7248,54 @@
         "tradurremo",
         "tradurrete",
         "tradurranno"
+      ],
+      "passatoRemoto": [
+        "tradussi",
+        "traducesti",
+        "tradusse",
+        "traducemmo",
+        "traduceste",
+        "tradussero"
+      ],
+      "congiuntivoPresente": [
+        "traduca",
+        "traduca",
+        "traduca",
+        "traduciamo",
+        "traduciate",
+        "traducano"
+      ],
+      "congiuntivoImperfetto": [
+        "traducessi",
+        "traducessi",
+        "traducesse",
+        "traducessimo",
+        "traduceste",
+        "traducessero"
+      ],
+      "condizionalePresente": [
+        "tradurrei",
+        "tradurresti",
+        "tradurrebbe",
+        "tradurremmo",
+        "tradurreste",
+        "tradurrebbero"
+      ],
+      "imperativo": [
+        "",
+        "traduci",
+        "traduca",
+        "traduciamo",
+        "traducete",
+        "traducano"
       ]
     },
-    "source": "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf",
+    "participle": "tradotto",
+    "base": "tradurre",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/tradurre/"
   },
   {
@@ -3279,9 +7329,54 @@
         "correggeremo",
         "correggerete",
         "correggeranno"
+      ],
+      "passatoRemoto": [
+        "corressi",
+        "correggesti",
+        "corresse",
+        "correggemmo",
+        "correggeste",
+        "corressero"
+      ],
+      "congiuntivoPresente": [
+        "corregga",
+        "corregga",
+        "corregga",
+        "correggiamo",
+        "correggiate",
+        "correggano"
+      ],
+      "congiuntivoImperfetto": [
+        "correggessi",
+        "correggessi",
+        "correggesse",
+        "correggessimo",
+        "correggeste",
+        "correggessero"
+      ],
+      "condizionalePresente": [
+        "correggerei",
+        "correggeresti",
+        "correggerebbe",
+        "correggeremmo",
+        "correggereste",
+        "correggerebbero"
+      ],
+      "imperativo": [
+        "",
+        "correggi",
+        "corregga",
+        "correggiamo",
+        "correggete",
+        "correggano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "corretto",
+    "base": "correggere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/correggere/"
   },
   {
@@ -3315,9 +7410,54 @@
         "accenderemo",
         "accenderete",
         "accenderanno"
+      ],
+      "passatoRemoto": [
+        "accesi",
+        "accendesti",
+        "accese",
+        "accendemmo",
+        "accendeste",
+        "accesero"
+      ],
+      "congiuntivoPresente": [
+        "accenda",
+        "accenda",
+        "accenda",
+        "accendiamo",
+        "accendiate",
+        "accendano"
+      ],
+      "congiuntivoImperfetto": [
+        "accendessi",
+        "accendessi",
+        "accendesse",
+        "accendessimo",
+        "accendeste",
+        "accendessero"
+      ],
+      "condizionalePresente": [
+        "accenderei",
+        "accenderesti",
+        "accenderebbe",
+        "accenderemmo",
+        "accendereste",
+        "accenderebbero"
+      ],
+      "imperativo": [
+        "",
+        "accendi",
+        "accenda",
+        "accendiamo",
+        "accendete",
+        "accendano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "acceso",
+    "base": "accendere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/accendere/"
   },
   {
@@ -3351,9 +7491,54 @@
         "spegneremo",
         "spegnerete",
         "spegneranno"
+      ],
+      "passatoRemoto": [
+        "spensi",
+        "spegnesti",
+        "spense",
+        "spegnemmo",
+        "spegneste",
+        "spensero"
+      ],
+      "congiuntivoPresente": [
+        "spenga",
+        "spenga",
+        "spenga",
+        "spegniamo",
+        "spegniate",
+        "spengano"
+      ],
+      "congiuntivoImperfetto": [
+        "spegnessi",
+        "spegnessi",
+        "spegnesse",
+        "spegnessimo",
+        "spegneste",
+        "spegnessero"
+      ],
+      "condizionalePresente": [
+        "spegnerei",
+        "spegneresti",
+        "spegnerebbe",
+        "spegneremmo",
+        "spegnereste",
+        "spegnerebbero"
+      ],
+      "imperativo": [
+        "",
+        "spegni",
+        "spenga",
+        "spegniamo",
+        "spegnete",
+        "spengano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "spento",
+    "base": "spegnere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/spegnere/"
   },
   {
@@ -3387,9 +7572,54 @@
         "romperemo",
         "romperete",
         "romperanno"
+      ],
+      "passatoRemoto": [
+        "ruppi",
+        "rompesti",
+        "ruppe",
+        "rompemmo",
+        "rompeste",
+        "ruppero"
+      ],
+      "congiuntivoPresente": [
+        "rompa",
+        "rompa",
+        "rompa",
+        "rompiamo",
+        "rompiate",
+        "rompano"
+      ],
+      "congiuntivoImperfetto": [
+        "rompessi",
+        "rompessi",
+        "rompesse",
+        "rompessimo",
+        "rompeste",
+        "rompessero"
+      ],
+      "condizionalePresente": [
+        "romperei",
+        "romperesti",
+        "romperebbe",
+        "romperemmo",
+        "rompereste",
+        "romperebbero"
+      ],
+      "imperativo": [
+        "",
+        "rompi",
+        "rompa",
+        "rompiamo",
+        "rompete",
+        "rompano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "rotto",
+    "base": "rompere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/rompere/"
   },
   {
@@ -3423,9 +7653,54 @@
         "copriremo",
         "coprirete",
         "copriranno"
+      ],
+      "passatoRemoto": [
+        "coprii",
+        "copristi",
+        "coprì",
+        "coprimmo",
+        "copriste",
+        "coprirono"
+      ],
+      "congiuntivoPresente": [
+        "copra",
+        "copra",
+        "copra",
+        "copriamo",
+        "copriate",
+        "coprano"
+      ],
+      "congiuntivoImperfetto": [
+        "coprissi",
+        "coprissi",
+        "coprisse",
+        "coprissimo",
+        "copriste",
+        "coprissero"
+      ],
+      "condizionalePresente": [
+        "coprirei",
+        "copriresti",
+        "coprirebbe",
+        "copriremmo",
+        "coprireste",
+        "coprirebbero"
+      ],
+      "imperativo": [
+        "",
+        "copri",
+        "copra",
+        "copriamo",
+        "coprite",
+        "coprano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "coperto",
+    "base": "coprire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/coprire/"
   },
   {
@@ -3459,9 +7734,54 @@
         "scopriremo",
         "scoprirete",
         "scopriranno"
+      ],
+      "passatoRemoto": [
+        "scoprii",
+        "scopristi",
+        "scoprì",
+        "scoprimmo",
+        "scopriste",
+        "scoprirono"
+      ],
+      "congiuntivoPresente": [
+        "scopra",
+        "scopra",
+        "scopra",
+        "scopriamo",
+        "scopriate",
+        "scoprano"
+      ],
+      "congiuntivoImperfetto": [
+        "scoprissi",
+        "scoprissi",
+        "scoprisse",
+        "scoprissimo",
+        "scopriste",
+        "scoprissero"
+      ],
+      "condizionalePresente": [
+        "scoprirei",
+        "scopriresti",
+        "scoprirebbe",
+        "scopriremmo",
+        "scoprireste",
+        "scoprirebbero"
+      ],
+      "imperativo": [
+        "",
+        "scopri",
+        "scopra",
+        "scopriamo",
+        "scoprite",
+        "scoprano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "scoperto",
+    "base": "scoprire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/scoprire/"
   },
   {
@@ -3495,9 +7815,54 @@
         "riempiremo",
         "riempirete",
         "riempiranno"
+      ],
+      "passatoRemoto": [
+        "riempii",
+        "riempisti",
+        "riempì",
+        "riempimmo",
+        "riempiste",
+        "riempirono"
+      ],
+      "congiuntivoPresente": [
+        "riempia",
+        "riempia",
+        "riempia",
+        "riempiamo",
+        "riempiate",
+        "riempiano"
+      ],
+      "congiuntivoImperfetto": [
+        "riempissi",
+        "riempissi",
+        "riempisse",
+        "riempissimo",
+        "riempiste",
+        "riempissero"
+      ],
+      "condizionalePresente": [
+        "riempirei",
+        "riempiresti",
+        "riempirebbe",
+        "riempiremmo",
+        "riempireste",
+        "riempirebbero"
+      ],
+      "imperativo": [
+        "",
+        "riempi",
+        "riempia",
+        "riempiamo",
+        "riempite",
+        "riempiano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "riempito",
+    "base": "riempire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/riempire/"
   },
   {
@@ -3531,9 +7896,54 @@
         "svuoteremo",
         "svuoterete",
         "svuoteranno"
+      ],
+      "passatoRemoto": [
+        "svuotai",
+        "svuotasti",
+        "svuotò",
+        "svuotammo",
+        "svuotaste",
+        "svuotarono"
+      ],
+      "congiuntivoPresente": [
+        "svuoti",
+        "svuoti",
+        "svuoti",
+        "svuotiamo",
+        "svuotiate",
+        "svuotino"
+      ],
+      "congiuntivoImperfetto": [
+        "svuotassi",
+        "svuotassi",
+        "svuotasse",
+        "svuotassimo",
+        "svuotaste",
+        "svuotassero"
+      ],
+      "condizionalePresente": [
+        "svuoterei",
+        "svuoteresti",
+        "svuoterebbe",
+        "svuoteremmo",
+        "svuotereste",
+        "svuoterebbero"
+      ],
+      "imperativo": [
+        "",
+        "svuota",
+        "svuoti",
+        "svuotiamo",
+        "svuotate",
+        "svuotino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "svuotato",
+    "base": "svuotare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/svuotare/"
   },
   {
@@ -3567,9 +7977,54 @@
         "sposteremo",
         "sposterete",
         "sposteranno"
+      ],
+      "passatoRemoto": [
+        "spostai",
+        "spostasti",
+        "spostò",
+        "spostammo",
+        "spostaste",
+        "spostarono"
+      ],
+      "congiuntivoPresente": [
+        "sposti",
+        "sposti",
+        "sposti",
+        "spostiamo",
+        "spostiate",
+        "spostino"
+      ],
+      "congiuntivoImperfetto": [
+        "spostassi",
+        "spostassi",
+        "spostasse",
+        "spostassimo",
+        "spostaste",
+        "spostassero"
+      ],
+      "condizionalePresente": [
+        "sposterei",
+        "sposteresti",
+        "sposterebbe",
+        "sposteremmo",
+        "spostereste",
+        "sposterebbero"
+      ],
+      "imperativo": [
+        "",
+        "sposta",
+        "sposti",
+        "spostiamo",
+        "spostate",
+        "spostino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "spostato",
+    "base": "spostare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/spostare/"
   },
   {
@@ -3603,9 +8058,54 @@
         "raccoglieremo",
         "raccoglierete",
         "raccoglieranno"
+      ],
+      "passatoRemoto": [
+        "raccolsi",
+        "raccogliesti",
+        "raccolse",
+        "raccogliemmo",
+        "raccoglieste",
+        "raccolsero"
+      ],
+      "congiuntivoPresente": [
+        "raccolga",
+        "raccolga",
+        "raccolga",
+        "raccogliamo",
+        "raccogliate",
+        "raccolgano"
+      ],
+      "congiuntivoImperfetto": [
+        "raccogliessi",
+        "raccogliessi",
+        "raccogliesse",
+        "raccogliessimo",
+        "raccoglieste",
+        "raccogliessero"
+      ],
+      "condizionalePresente": [
+        "raccoglierei",
+        "raccoglieresti",
+        "raccoglierebbe",
+        "raccoglieremmo",
+        "raccogliereste",
+        "raccoglierebbero"
+      ],
+      "imperativo": [
+        "",
+        "raccogli",
+        "raccolga",
+        "raccogliamo",
+        "raccogliete",
+        "raccolgano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "raccolto",
+    "base": "raccogliere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/raccogliere/"
   },
   {
@@ -3639,9 +8139,54 @@
         "ordineremo",
         "ordinerete",
         "ordineranno"
+      ],
+      "passatoRemoto": [
+        "ordinai",
+        "ordinasti",
+        "ordinò",
+        "ordinammo",
+        "ordinaste",
+        "ordinarono"
+      ],
+      "congiuntivoPresente": [
+        "ordini",
+        "ordini",
+        "ordini",
+        "ordiniamo",
+        "ordiniate",
+        "ordinino"
+      ],
+      "congiuntivoImperfetto": [
+        "ordinassi",
+        "ordinassi",
+        "ordinasse",
+        "ordinassimo",
+        "ordinaste",
+        "ordinassero"
+      ],
+      "condizionalePresente": [
+        "ordinerei",
+        "ordineresti",
+        "ordinerebbe",
+        "ordineremmo",
+        "ordinereste",
+        "ordinerebbero"
+      ],
+      "imperativo": [
+        "",
+        "ordina",
+        "ordini",
+        "ordiniamo",
+        "ordinate",
+        "ordinino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "ordinato",
+    "base": "ordinare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/ordinare/"
   },
   {
@@ -3675,9 +8220,54 @@
         "serviremo",
         "servirete",
         "serviranno"
+      ],
+      "passatoRemoto": [
+        "servii",
+        "servisti",
+        "servì",
+        "servimmo",
+        "serviste",
+        "servirono"
+      ],
+      "congiuntivoPresente": [
+        "serva",
+        "serva",
+        "serva",
+        "serviamo",
+        "serviate",
+        "servano"
+      ],
+      "congiuntivoImperfetto": [
+        "servissi",
+        "servissi",
+        "servisse",
+        "servissimo",
+        "serviste",
+        "servissero"
+      ],
+      "condizionalePresente": [
+        "servirei",
+        "serviresti",
+        "servirebbe",
+        "serviremmo",
+        "servireste",
+        "servirebbero"
+      ],
+      "imperativo": [
+        "",
+        "servi",
+        "serva",
+        "serviamo",
+        "servite",
+        "servano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "servito",
+    "base": "servire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/servire/"
   },
   {
@@ -3711,9 +8301,54 @@
         "offriremo",
         "offrirete",
         "offriranno"
+      ],
+      "passatoRemoto": [
+        "offrii",
+        "offristi",
+        "offrì",
+        "offrimmo",
+        "offriste",
+        "offrirono"
+      ],
+      "congiuntivoPresente": [
+        "offra",
+        "offra",
+        "offra",
+        "offriamo",
+        "offriate",
+        "offrano"
+      ],
+      "congiuntivoImperfetto": [
+        "offrissi",
+        "offrissi",
+        "offrisse",
+        "offrissimo",
+        "offriste",
+        "offrissero"
+      ],
+      "condizionalePresente": [
+        "offrirei",
+        "offriresti",
+        "offrirebbe",
+        "offriremmo",
+        "offrireste",
+        "offrirebbero"
+      ],
+      "imperativo": [
+        "",
+        "offri",
+        "offra",
+        "offriamo",
+        "offrite",
+        "offrano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "offerto",
+    "base": "offrire",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/offrire/"
   },
   {
@@ -3747,9 +8382,54 @@
         "accetteremo",
         "accetterete",
         "accetteranno"
+      ],
+      "passatoRemoto": [
+        "accettai",
+        "accettasti",
+        "accettò",
+        "accettammo",
+        "accettaste",
+        "accettarono"
+      ],
+      "congiuntivoPresente": [
+        "accetti",
+        "accetti",
+        "accetti",
+        "accettiamo",
+        "accettiate",
+        "accettino"
+      ],
+      "congiuntivoImperfetto": [
+        "accettassi",
+        "accettassi",
+        "accettasse",
+        "accettassimo",
+        "accettaste",
+        "accettassero"
+      ],
+      "condizionalePresente": [
+        "accetterei",
+        "accetteresti",
+        "accetterebbe",
+        "accetteremmo",
+        "accettereste",
+        "accetterebbero"
+      ],
+      "imperativo": [
+        "",
+        "accetta",
+        "accetti",
+        "accettiamo",
+        "accettate",
+        "accettino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "accettato",
+    "base": "accettare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/accettare/"
   },
   {
@@ -3783,9 +8463,54 @@
         "rifiuteremo",
         "rifiuterete",
         "rifiuteranno"
+      ],
+      "passatoRemoto": [
+        "rifiutai",
+        "rifiutasti",
+        "rifiutò",
+        "rifiutammo",
+        "rifiutaste",
+        "rifiutarono"
+      ],
+      "congiuntivoPresente": [
+        "rifiuti",
+        "rifiuti",
+        "rifiuti",
+        "rifiutiamo",
+        "rifiutiate",
+        "rifiutino"
+      ],
+      "congiuntivoImperfetto": [
+        "rifiutassi",
+        "rifiutassi",
+        "rifiutasse",
+        "rifiutassimo",
+        "rifiutaste",
+        "rifiutassero"
+      ],
+      "condizionalePresente": [
+        "rifiuterei",
+        "rifiuteresti",
+        "rifiuterebbe",
+        "rifiuteremmo",
+        "rifiutereste",
+        "rifiuterebbero"
+      ],
+      "imperativo": [
+        "",
+        "rifiuta",
+        "rifiuti",
+        "rifiutiamo",
+        "rifiutate",
+        "rifiutino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "rifiutato",
+    "base": "rifiutare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/rifiutare/"
   },
   {
@@ -3819,9 +8544,54 @@
         "rispetteremo",
         "rispetterete",
         "rispetteranno"
+      ],
+      "passatoRemoto": [
+        "rispettai",
+        "rispettasti",
+        "rispettò",
+        "rispettammo",
+        "rispettaste",
+        "rispettarono"
+      ],
+      "congiuntivoPresente": [
+        "rispetti",
+        "rispetti",
+        "rispetti",
+        "rispettiamo",
+        "rispettiate",
+        "rispettino"
+      ],
+      "congiuntivoImperfetto": [
+        "rispettassi",
+        "rispettassi",
+        "rispettasse",
+        "rispettassimo",
+        "rispettaste",
+        "rispettassero"
+      ],
+      "condizionalePresente": [
+        "rispetterei",
+        "rispetteresti",
+        "rispetterebbe",
+        "rispetteremmo",
+        "rispettereste",
+        "rispetterebbero"
+      ],
+      "imperativo": [
+        "",
+        "rispetta",
+        "rispetti",
+        "rispettiamo",
+        "rispettate",
+        "rispettino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "rispettato",
+    "base": "rispettare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/rispettare/"
   },
   {
@@ -3855,9 +8625,54 @@
         "proteggeremo",
         "proteggerete",
         "proteggeranno"
+      ],
+      "passatoRemoto": [
+        "protessi",
+        "proteggesti",
+        "protesse",
+        "proteggemmo",
+        "proteggeste",
+        "protessero"
+      ],
+      "congiuntivoPresente": [
+        "protegga",
+        "protegga",
+        "protegga",
+        "proteggiamo",
+        "proteggiate",
+        "proteggano"
+      ],
+      "congiuntivoImperfetto": [
+        "proteggessi",
+        "proteggessi",
+        "proteggesse",
+        "proteggessimo",
+        "proteggeste",
+        "proteggessero"
+      ],
+      "condizionalePresente": [
+        "proteggerei",
+        "proteggeresti",
+        "proteggerebbe",
+        "proteggeremmo",
+        "proteggereste",
+        "proteggerebbero"
+      ],
+      "imperativo": [
+        "",
+        "proteggi",
+        "protegga",
+        "proteggiamo",
+        "proteggete",
+        "proteggano"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "protetto",
+    "base": "proteggere",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/proteggere/"
   },
   {
@@ -3891,9 +8706,54 @@
         "abbracceremo",
         "abbraccerete",
         "abbracceranno"
+      ],
+      "passatoRemoto": [
+        "abbracciai",
+        "abbracciasti",
+        "abbracciò",
+        "abbracciammo",
+        "abbracciaste",
+        "abbracciarono"
+      ],
+      "congiuntivoPresente": [
+        "abbracci",
+        "abbracci",
+        "abbracci",
+        "abbracciamo",
+        "abbracciate",
+        "abbraccino"
+      ],
+      "congiuntivoImperfetto": [
+        "abbracciassi",
+        "abbracciassi",
+        "abbracciasse",
+        "abbracciassimo",
+        "abbracciaste",
+        "abbracciassero"
+      ],
+      "condizionalePresente": [
+        "abbraccerei",
+        "abbracceresti",
+        "abbraccerebbe",
+        "abbracceremmo",
+        "abbraccereste",
+        "abbraccerebbero"
+      ],
+      "imperativo": [
+        "",
+        "abbraccia",
+        "abbracci",
+        "abbracciamo",
+        "abbracciate",
+        "abbraccino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "abbracciato",
+    "base": "abbracciare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/abbracciare/"
   },
   {
@@ -3927,9 +8787,54 @@
         "baceremo",
         "bacerete",
         "baceranno"
+      ],
+      "passatoRemoto": [
+        "baciai",
+        "baciasti",
+        "baciò",
+        "baciammo",
+        "baciaste",
+        "baciarono"
+      ],
+      "congiuntivoPresente": [
+        "baci",
+        "baci",
+        "baci",
+        "baciamo",
+        "baciate",
+        "bacino"
+      ],
+      "congiuntivoImperfetto": [
+        "baciassi",
+        "baciassi",
+        "baciasse",
+        "baciassimo",
+        "baciaste",
+        "baciassero"
+      ],
+      "condizionalePresente": [
+        "bacerei",
+        "baceresti",
+        "bacerebbe",
+        "baceremmo",
+        "bacereste",
+        "bacerebbero"
+      ],
+      "imperativo": [
+        "",
+        "bacia",
+        "baci",
+        "baciamo",
+        "baciate",
+        "bacino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "baciato",
+    "base": "baciare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": true,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/baciare/"
   },
   {
@@ -3963,9 +8868,378 @@
         "sogneremo",
         "sognerete",
         "sogneranno"
+      ],
+      "passatoRemoto": [
+        "sognai",
+        "sognasti",
+        "sognò",
+        "sognammo",
+        "sognaste",
+        "sognarono"
+      ],
+      "congiuntivoPresente": [
+        "sogni",
+        "sogni",
+        "sogni",
+        "sogniamo",
+        "sogniate",
+        "sognino"
+      ],
+      "congiuntivoImperfetto": [
+        "sognassi",
+        "sognassi",
+        "sognasse",
+        "sognassimo",
+        "sognaste",
+        "sognassero"
+      ],
+      "condizionalePresente": [
+        "sognerei",
+        "sogneresti",
+        "sognerebbe",
+        "sogneremmo",
+        "sognereste",
+        "sognerebbero"
+      ],
+      "imperativo": [
+        "",
+        "sogna",
+        "sogni",
+        "sogniamo",
+        "sognate",
+        "sognino"
       ]
     },
-    "source": "https://github.com/unimorph/ita",
+    "participle": "sognato",
+    "base": "sognare",
+    "reflexive": false,
+    "auxiliary": "avere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
     "usageSource": "https://www.treccani.it/vocabolario/sognare/"
+  },
+  {
+    "id": "lavarsi",
+    "lemma": "lavarsi",
+    "translation": "myć się",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "lavo",
+        "lavi",
+        "lava",
+        "laviamo",
+        "lavate",
+        "lavano"
+      ],
+      "imperfetto": [
+        "lavavo",
+        "lavavi",
+        "lavava",
+        "lavavamo",
+        "lavavate",
+        "lavavano"
+      ],
+      "futuro": [
+        "laverò",
+        "laverai",
+        "laverà",
+        "laveremo",
+        "laverete",
+        "laveranno"
+      ],
+      "passatoRemoto": [
+        "lavai",
+        "lavasti",
+        "lavò",
+        "lavammo",
+        "lavaste",
+        "lavarono"
+      ],
+      "congiuntivoPresente": [
+        "lavi",
+        "lavi",
+        "lavi",
+        "laviamo",
+        "laviate",
+        "lavino"
+      ],
+      "congiuntivoImperfetto": [
+        "lavassi",
+        "lavassi",
+        "lavasse",
+        "lavassimo",
+        "lavaste",
+        "lavassero"
+      ],
+      "condizionalePresente": [
+        "laverei",
+        "laveresti",
+        "laverebbe",
+        "laveremmo",
+        "lavereste",
+        "laverebbero"
+      ],
+      "imperativo": [
+        "",
+        "lava",
+        "lavi",
+        "laviamo",
+        "lavate",
+        "lavino"
+      ]
+    },
+    "participle": "lavato",
+    "base": "lavare",
+    "reflexive": true,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+    "usageSource": "https://www.treccani.it/vocabolario/lavare/"
+  },
+  {
+    "id": "vestirsi",
+    "lemma": "vestirsi",
+    "translation": "ubierać się",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "vesto",
+        "vesti",
+        "veste",
+        "vestiamo",
+        "vestite",
+        "vestono"
+      ],
+      "imperfetto": [
+        "vestivo",
+        "vestivi",
+        "vestiva",
+        "vestivamo",
+        "vestivate",
+        "vestivano"
+      ],
+      "futuro": [
+        "vestirò",
+        "vestirai",
+        "vestirà",
+        "vestiremo",
+        "vestirete",
+        "vestiranno"
+      ],
+      "passatoRemoto": [
+        "vestii",
+        "vestisti",
+        "vestì",
+        "vestimmo",
+        "vestiste",
+        "vestirono"
+      ],
+      "congiuntivoPresente": [
+        "vesta",
+        "vesta",
+        "vesta",
+        "vestiamo",
+        "vestiate",
+        "vestano"
+      ],
+      "congiuntivoImperfetto": [
+        "vestissi",
+        "vestissi",
+        "vestisse",
+        "vestissimo",
+        "vestiste",
+        "vestissero"
+      ],
+      "condizionalePresente": [
+        "vestirei",
+        "vestiresti",
+        "vestirebbe",
+        "vestiremmo",
+        "vestireste",
+        "vestirebbero"
+      ],
+      "imperativo": [
+        "",
+        "vesti",
+        "vesta",
+        "vestiamo",
+        "vestite",
+        "vestano"
+      ]
+    },
+    "participle": "vestito",
+    "base": "vestire",
+    "reflexive": true,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+    "usageSource": "https://www.treccani.it/vocabolario/vestire/"
+  },
+  {
+    "id": "alzarsi",
+    "lemma": "alzarsi",
+    "translation": "wstawać",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "alzo",
+        "alzi",
+        "alza",
+        "alziamo",
+        "alzate",
+        "alzano"
+      ],
+      "imperfetto": [
+        "alzavo",
+        "alzavi",
+        "alzava",
+        "alzavamo",
+        "alzavate",
+        "alzavano"
+      ],
+      "futuro": [
+        "alzerò",
+        "alzerai",
+        "alzerà",
+        "alzeremo",
+        "alzerete",
+        "alzeranno"
+      ],
+      "passatoRemoto": [
+        "alzai",
+        "alzasti",
+        "alzò",
+        "alzammo",
+        "alzaste",
+        "alzarono"
+      ],
+      "congiuntivoPresente": [
+        "alzi",
+        "alzi",
+        "alzi",
+        "alziamo",
+        "alziate",
+        "alzino"
+      ],
+      "congiuntivoImperfetto": [
+        "alzassi",
+        "alzassi",
+        "alzasse",
+        "alzassimo",
+        "alzaste",
+        "alzassero"
+      ],
+      "condizionalePresente": [
+        "alzerei",
+        "alzeresti",
+        "alzerebbe",
+        "alzeremmo",
+        "alzereste",
+        "alzerebbero"
+      ],
+      "imperativo": [
+        "",
+        "alza",
+        "alzi",
+        "alziamo",
+        "alzate",
+        "alzino"
+      ]
+    },
+    "participle": "alzato",
+    "base": "alzare",
+    "reflexive": true,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+    "usageSource": "https://www.treccani.it/vocabolario/alzare/"
+  },
+  {
+    "id": "svegliarsi",
+    "lemma": "svegliarsi",
+    "translation": "budzić się",
+    "constructions": [
+      "sv"
+    ],
+    "forms": {
+      "presente": [
+        "sveglio",
+        "svegli",
+        "sveglia",
+        "svegliamo",
+        "svegliate",
+        "svegliano"
+      ],
+      "imperfetto": [
+        "svegliavo",
+        "svegliavi",
+        "svegliava",
+        "svegliavamo",
+        "svegliavate",
+        "svegliavano"
+      ],
+      "futuro": [
+        "sveglierò",
+        "sveglierai",
+        "sveglierà",
+        "sveglieremo",
+        "sveglierete",
+        "sveglieranno"
+      ],
+      "passatoRemoto": [
+        "svegliai",
+        "svegliasti",
+        "svegliò",
+        "svegliammo",
+        "svegliaste",
+        "svegliarono"
+      ],
+      "congiuntivoPresente": [
+        "svegli",
+        "svegli",
+        "svegli",
+        "svegliamo",
+        "svegliate",
+        "sveglino"
+      ],
+      "congiuntivoImperfetto": [
+        "svegliassi",
+        "svegliassi",
+        "svegliasse",
+        "svegliassimo",
+        "svegliaste",
+        "svegliassero"
+      ],
+      "condizionalePresente": [
+        "sveglierei",
+        "sveglieresti",
+        "sveglierebbe",
+        "sveglieremmo",
+        "svegliereste",
+        "sveglierebbero"
+      ],
+      "imperativo": [
+        "",
+        "sveglia",
+        "svegli",
+        "svegliamo",
+        "svegliate",
+        "sveglino"
+      ]
+    },
+    "participle": "svegliato",
+    "base": "svegliare",
+    "reflexive": true,
+    "auxiliary": "essere",
+    "passivizable": false,
+    "source": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+    "usageSource": "https://www.treccani.it/vocabolario/svegliare/"
   }
 ]

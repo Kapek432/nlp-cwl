@@ -1,13 +1,17 @@
 import type { BuilderAction } from "../state/builder";
-import type { Subject } from "../domain/types";
+import type { Gender, Subject, Tense } from "../domain/types";
 import { pronouns } from "../domain/grammar";
 import { PhraseEditor } from "./PhraseEditor";
 import { UserRound, BookOpen } from "lucide-react";
 export function SubjectEditor({
   value,
   dispatch,
+  gender = "m",
+  tense = "presente",
 }: {
   value: Subject;
+  gender?: Gender;
+  tense?: Tense;
   dispatch: (action: BuilderAction) => void;
 }) {
   const button = (id: string) => {
@@ -19,6 +23,7 @@ export function SubjectEditor({
         key={id}
         aria-label={`${p.label} — ${p.translation}`}
         aria-pressed={value.kind === "pronoun" && value.pronounId === id}
+        disabled={tense === "imperativo" && id === "io"}
         onClick={() => dispatch({ type: "pronoun", id })}
       >
         <strong>{p.label}</strong>
@@ -89,8 +94,35 @@ export function SubjectEditor({
               ))}
             </tbody>
           </table>
+          {value.kind === "pronoun" &&
+            !["lui", "lei"].includes(value.pronounId ?? "") && (
+              <label className="article-label">
+                <span className="field-label">
+                  Rodzaj podmiotu w uzgodnieniu
+                </span>
+                <select
+                  value={gender}
+                  onChange={(e) =>
+                    dispatch({
+                      type: "gender",
+                      gender: e.target.value as Gender,
+                    })
+                  }
+                >
+                  <option value="m">Męski / grupa mieszana</option>
+                  <option value="f">Żeński / grupa żeńska</option>
+                </select>
+              </label>
+            )}
+          {tense === "imperativo" && (
+            <p className="field-note">
+              Rozkaz dla io jest niedostępny. Wybór tego trybu przy io przełącza
+              osobę na tu. Zaimek podmiotu pomijamy w gotowym poleceniu.
+            </p>
+          )}
           <p className="field-note">
-            Wybierz zaimek, a dopasujemy do niego formę czasownika.
+            Wybierz zaimek, a dopasujemy do niego formę czasownika. Rodzaj
+            wpływa na imiesłów z essere, także w stronie biernej.
           </p>
         </div>
       )}

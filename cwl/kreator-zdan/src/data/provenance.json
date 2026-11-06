@@ -1,12 +1,28 @@
 {
-  "verbSource": "https://github.com/unimorph/ita/blob/master/ita",
-  "verbLicense": "CC BY-SA 3.0",
-  "verbSourceSha256": "6347bb15b3d2c3dafcbe4adc0e7beaa97a8bc61bcccc345079afb154c03f1321",
-  "modifications": "Selected indicative forms from direct or pronominal paradigms (clitics removed in simple tenses); supplied absent paradigms from authored rule expansions; added Polish translations and supported construction labels.",
-  "nounAdjectiveMethod": "Authored lists and explicit inflections; rule-based review with Treccani. Per-entry links are lookup references, not a claim of independent dictionary certification.",
+  "verbSource": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it",
+  "verbAuthors": "Marco Baroni and Eros Zanchetta, Morph-it! 0.48 (2009)",
+  "morphMirror": "https://raw.githubusercontent.com/giodegas/morphit-lemmatizer/master/master/morph-it_048.txt",
+  "morphSha256": "705da3220c8b7dafa0731f057303da0c474efe248abe6d7ae331d1e470fd55fa",
+  "unimorphSource": "https://github.com/unimorph/ita/blob/master/ita",
+  "unimorphSha256": "6347bb15b3d2c3dafcbe4adc0e7beaa97a8bc61bcccc345079afb154c03f1321",
+  "verbLicense": "Morph-it!: CC BY-SA 2.0; UniMorph Italian: CC BY-SA 3.0; combined derivative table: CC BY-SA 3.0.",
+  "modifications": "Selected explicit personal forms from Morph-it!; used matching UniMorph forms to resolve alternatives; discarded truncated variants and cliticized source forms; supplied metadata, reflexive entries and Polish translations. Compound forms are composed at runtime.",
+  "matchingUniMorphSlots": 4654,
+  "corrections": [
+    "Morph-it!: 1sg future for prendere, scegliere, ricevere, piangere, accendere, spegnere, proteggere corrected from mislabeled 3sg using UniMorph.",
+    "Morph-it!: riempire 3sg present riempe corrected to riempie using UniMorph.",
+    "UniMorph mangiare future/conditional mangier- avoided in favour of Morph-it! manger-.",
+    "Unambiguous full forms selected; avere/essere imperatives abbi/abbiate and sii/siate selected; ricevere past ricevetti/ricevette/ricevettero and perdere participle perso selected."
+  ],
+  "licenseSource": "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it#licensing_information",
+  "derivativeLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "derivativeLicenseBasis": "https://creativecommons.org/licenses/by-sa/2.0/legalcode.en#section4",
+  "warranty": "Source data are supplied as-is, without warranty. See the source licenses.",
+  "grammaticalScope": "Personal indicative, subjunctive, conditional and imperative. Passive with essere; four authored reflexive lemma entries; simple and compound forms; intransitive motion/activity readings with their selected auxiliary.",
+  "nounAdjectiveMethod": "Authored lists and explicit inflections; Treccani links are lookup references.",
   "counts": {
     "nouns": 110,
     "adjectives": 110,
-    "verbs": 110
+    "verbs": 114
   }
 }

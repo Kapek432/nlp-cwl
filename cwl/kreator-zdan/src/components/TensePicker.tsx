@@ -1,6 +1,8 @@
 import type { Tense } from "../domain/types";
-import { tenses } from "../domain/grammar";
+import { tenses, moods, moodOf } from "../domain/tenses";
+import type { Mood } from "../domain/tenses";
 import { Check } from "lucide-react";
+
 export function TensePicker({
   value,
   onChange,
@@ -8,10 +10,25 @@ export function TensePicker({
   value: Tense;
   onChange: (tense: Tense) => void;
 }) {
+  const mood = moodOf(value);
   return (
     <div>
+      <label className="article-label">
+        <span className="field-label">Tryb czasownika</span>
+        <select
+          value={mood}
+          onChange={(e) => onChange(moods[e.target.value as Mood][0])}
+        >
+          <option value="Indicativo">Indicativo - oznajmujący</option>
+          <option value="Congiuntivo">
+            Congiuntivo - życzenie i wątpliwość
+          </option>
+          <option value="Condizionale">Condizionale - przypuszczający</option>
+          <option value="Imperativo">Imperativo - rozkazujący</option>
+        </select>
+      </label>
       <div className="tense-grid" role="group" aria-label="Czas zdania">
-        {(Object.keys(tenses) as Tense[]).map((t) => (
+        {moods[mood].map((t) => (
           <button
             type="button"
             key={t}
@@ -19,22 +36,8 @@ export function TensePicker({
             aria-pressed={value === t}
             onClick={() => onChange(t)}
           >
-            <span className="tense-top">
-              {t === "presente"
-                ? "TERAZ"
-                : t === "imperfetto"
-                  ? "WCZEŚNIEJ"
-                  : "PÓŹNIEJ"}
-              {value === t && <Check size={13} />}
-            </span>
             <strong>{tenses[t].label}</strong>
-            <span>
-              {t === "presente"
-                ? "Teraźniejszość"
-                : t === "imperfetto"
-                  ? "Przeszłość"
-                  : "Przyszłość"}
-            </span>
+            {value === t && <Check size={13} aria-hidden="true" />}
           </button>
         ))}
       </div>

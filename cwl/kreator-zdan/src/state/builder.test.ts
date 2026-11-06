@@ -78,3 +78,73 @@ it("każdy przykład ładuje spójny kompletny stan", () => {
     expect(result.text).toBe(example.text);
   }
 });
+
+it("przełączenia strony i czasownika czyszczą niedopuszczalne klityki", () => {
+  let state = builderReducer(filled, { type: "objectPronoun", pronoun: "le" });
+  state = builderReducer(state, { type: "voice", voice: "passive" });
+  expect(state.objectPronoun).toBeNull();
+  expect(buildSentence(state, lexicon).text).toBe(
+    "Una ragazza piccola è mangiata.",
+  );
+  state = builderReducer(state, { type: "verb", id: "lavarsi" });
+  expect(state.voice).toBe("active");
+  expect(state.object).toBeNull();
+  expect(buildSentence(state, lexicon).text).toBe(
+    "Una ragazza piccola si lava.",
+  );
+  expect(builderReducer(state, { type: "voice", voice: "passive" })).toBe(
+    state,
+  );
+});
+it("rozkaz wyłącza pytanie i wybiera tu zamiast io", () => {
+  let state = builderReducer(filled, { type: "pronoun", id: "io" });
+  state = builderReducer(state, { type: "question", value: true });
+  state = builderReducer(state, { type: "tense", tense: "imperativo" });
+  expect(state.subject).toEqual({ kind: "pronoun", pronounId: "tu" });
+  expect(state.question).toBe(false);
+  expect(builderReducer(state, { type: "pronoun", id: "io" })).toBe(state);
+  expect(builderReducer(state, { type: "question", value: true })).toBe(state);
+});
+it("zmiana przymiotnika przywraca dozwoloną pozycję", () => {
+  const state = builderReducer(
+    {
+      ...filled,
+      subject: {
+        kind: "noun",
+        phrase: {
+          ...filled.object!,
+          position: "before",
+          adjectiveId: "piccolo",
+        },
+      },
+    },
+    { type: "phrase", target: "subject", patch: { adjectiveId: "rosso" } },
+  );
+  expect(state.subject.kind === "noun" && state.subject.phrase.position).toBe(
+    "after",
+  );
+});
+
+it("zmiana osoby usuwa klitykę wymagającą zwrotności", () => {
+  const state = {
+    ...filled,
+    subject: { kind: "pronoun", pronounId: "lui" } as const,
+    objectPronoun: "mi" as const,
+  };
+  const next = builderReducer(state, { type: "pronoun", id: "io" });
+  expect(next.objectPronoun).toBeNull();
+  expect(builderReducer(next, { type: "objectPronoun", pronoun: "mi" })).toBe(
+    next,
+  );
+});
+it("congiuntivo passato jest samodzielnym pytaniem dubitatywnym", () => {
+  const state = builderReducer(filled, {
+    type: "tense",
+    tense: "congiuntivoPassato",
+  });
+  expect(state.question).toBe(true);
+  expect(builderReducer(state, { type: "question", value: false })).toBe(state);
+  expect(buildSentence(state, lexicon).text).toBe(
+    "Che una ragazza piccola abbia mangiato una mela?",
+  );
+});

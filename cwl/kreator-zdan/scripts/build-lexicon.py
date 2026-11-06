@@ -1,9 +1,9 @@
 """Rebuild the authored noun/adjective lists and a UniMorph verb subset.
-Usage: python3 scripts/build-lexicon.py /path/to/unimorph/ita
+Usage: python3 scripts/build-lexicon.py /path/to/unimorph/ita /path/to/morph-it_048.txt
 The downloaded source is not part of the application runtime.
 """
 
-import csv
+from collections import defaultdict
 import hashlib
 import json
 import re
@@ -413,141 +413,150 @@ def main():
                 source=f"https://www.treccani.it/vocabolario/{lemma}/",
             )
         )
-    wanted = {l.split("|")[0] for l in VERBS.splitlines()}
-    tables = {}
-    source = Path(sys.argv[1])
-    for row in csv.reader(source.open(), delimiter="\t"):
-        if len(row) != 3:
-            continue
-        lemma, form, tags = row
-        reflexive = lemma.endswith("si") and lemma[:-2] + "e" in wanted
-        if reflexive:
-            lemma = lemma[:-2] + "e"
-            if form.split(" ")[0] not in ["mi", "ti", "si", "ci", "vi"]:
-                continue
-            form = form.split(" ", 1)[1]
-        if lemma not in wanted:
-            continue
-        for tense, pattern in [
-            ("presente", "V;IND;PRS;"),
-            ("imperfetto", "V;IND;PST;"),
-            ("futuro", "V;IND;FUT;"),
-        ]:
-            if not tags.startswith(pattern):
-                continue
-            if tense == "imperfetto" and "IPFV" not in tags:
-                continue
-            fields = tags.split(";")
-            if fields[3] not in ["1", "2", "3"] or fields[4] not in ["SG", "PL"]:
-                continue
-            key = (lemma, tense, int(fields[3]) - 1 + (3 if fields[4] == "PL" else 0))
-            tables.setdefault(key, []).append(form)
-    verbs = []
-    missing = []
-
-    # Independent, authored paradigm expansions for entries absent from UniMorph.
-    # Runtime always consumes explicit JSON forms, never these expansion rules.
-    def authored(lemma, tense):
-        if lemma == "avere":
-            return {
-                "presente": "ho hai ha abbiamo avete hanno",
-                "imperfetto": "avevo avevi aveva avevamo avevate avevano",
-                "futuro": "avrò avrai avrà avremo avrete avranno",
-            }[tense].split()
-        if lemma == "uscire" and tense == "presente":
-            return "esco esci esce usciamo uscite escono".split()
-        if lemma == "tradurre":
-            return {
-                "presente": "traduco traduci traduce traduciamo traducete traducono",
-                "imperfetto": "traducevo traducevi traduceva traducevamo traducevate traducevano",
-                "futuro": "tradurrò tradurrai tradurrà tradurremo tradurrete tradurranno",
-            }[tense].split()
-        root = lemma[:-3]
-        vowel = lemma[-3]
-        if tense == "imperfetto":
-            return [
-                root + vowel + e for e in ["vo", "vi", "va", "vamo", "vate", "vano"]
-            ]
-        if tense == "futuro":
-            stem = root + ("e" if vowel == "a" else vowel) + "r"
-            if lemma.endswith(("ciare", "giare")):
-                stem = root[:-1] + "er"
-            if lemma.endswith(("care", "gare")):
-                stem = root + "her"
-            return [stem + e for e in ["ò", "ai", "à", "emo", "ete", "anno"]]
-        if lemma == "finire":
-            return "finisco finisci finisce finiamo finite finiscono".split()
-        endings = {
-            "a": ["o", "i", "a", "iamo", "ate", "ano"],
-            "e": ["o", "i", "e", "iamo", "ete", "ono"],
-            "i": ["o", "i", "e", "iamo", "ite", "ono"],
-        }[vowel]
-        return [
-            (root[:-1] if root.endswith("i") and e.startswith("i") else root) + e
-            for e in endings
-        ]
-
-    for line in VERBS.splitlines():
-        lemma, translation, constructions = line.split("|")
+    source, morph = map(Path, sys.argv[1:3])
+    entries = [line.split("|") for line in VERBS.splitlines()]
+    entries.extend([
+        ["lavarsi", "myć się", "sv"], ["vestirsi", "ubierać się", "sv"],
+        ["alzarsi", "wstawać", "sv"], ["svegliarsi", "budzić się", "sv"],
+    ])
+    bases = {base_lemma(lemma) for lemma, _, _ in entries} | {"essere"}
+    tables = read_morph_it(morph, bases)
+    unimorph = read_unimorph(source, bases)
+    matches = 0
+    paradigms = {}
+    for lemma in sorted(bases):
         forms = {}
-        for tense in ["presente", "imperfetto", "futuro"]:
-            fs = []
-            for i in range(6):
-                candidates = tables.get((lemma, tense, i), [])
-                if not candidates:
-                    fs.append(authored(lemma, tense)[i])
-                else:
-                    fs.append(candidates[0])
-            forms[tense] = fs
-        if lemma == "mangiare":
-            forms["futuro"] = [
-                "mangerò",
-                "mangerai",
-                "mangerà",
-                "mangeremo",
-                "mangerete",
-                "mangeranno",
-            ]
-        verbs.append(
-            dict(
-                id=lemma,
-                lemma=lemma,
-                translation=translation,
-                constructions=constructions.split(","),
-                forms=forms,
-                source=(
-                    "https://github.com/unimorph/ita"
-                    if (lemma, "presente", 0) in tables
-                    else "https://static.zanichelli.it/catalogo/assets/a03.9788808128300.pdf"
-                ),
-                usageSource=f"https://www.treccani.it/vocabolario/{lemma}/",
-            )
-        )
-    if missing:
-        raise ValueError(missing)
+        for tense, (morph_tag, uni_tag) in TENSE_TAGS.items():
+            values = []
+            for person, number in PERSONS:
+                if tense == "imperativo" and (person, number) == (1, "s"):
+                    values.append("")
+                    continue
+                # Italian uses the present subjunctive for a third-person exhortation.
+                tag = "sub+pres" if tense == "imperativo" and person == 3 else morph_tag
+                candidates = tables[lemma, f"{tag}+{person}+{number}"]
+                union_tag = uni_tag.format(p=person, n=number.upper() + ("G" if number == "s" else "L"))
+                uni_forms = unimorph[lemma, union_tag]
+                # Correct mistagged 1sg future forms and riempire 3sg in Morph-it!.
+                if tense == "futuro" and person == 1 and number == "s" and not any(f.endswith("ò") for f in candidates):
+                    candidates = {f for f in uni_forms if f.endswith("ò")}
+                if (lemma, tense, person, number) == ("riempire", "presente", 3, "s"):
+                    candidates = uni_forms
+                agreement = candidates & uni_forms
+                matches += bool(agreement)
+                preferred = PREFERRED.get((lemma, tense, person, number))
+                if preferred:
+                    assert preferred in candidates, (lemma, tense, preferred, candidates)
+                values.append(preferred or select(agreement or candidates, (lemma, tense, person, number)))
+            forms[tense] = values
+        participles = tables[lemma, "part+past+s+m"]
+        participle = "perso" if lemma == "perdere" else select(participles, (lemma, "participio"))
+        paradigms[lemma] = dict(forms=forms, participle=participle)
+    verbs = []
+    for lemma, translation, constructions in entries:
+        base = base_lemma(lemma)
+        reflexive = lemma != base
+        verbs.append(dict(
+            id=lemma, lemma=lemma, translation=translation, constructions=constructions.split(","),
+            **paradigms[base], base=base, reflexive=reflexive,
+            auxiliary="essere" if reflexive or lemma in ESSERE_VERBS else "avere",
+            passivizable="svo" in constructions and lemma != "avere",
+            source=MORPH_URL, usageSource=f"https://www.treccani.it/vocabolario/{base}/",
+        ))
     save("nouns", nouns)
     save("adjectives", adjectives)
     save("verbs", verbs)
-    save(
-        "provenance",
-        dict(
-            verbSource="https://github.com/unimorph/ita/blob/master/ita",
-            verbLicense="CC BY-SA 3.0",
-            verbSourceSha256=hashlib.sha256(source.read_bytes()).hexdigest(),
-            modifications="Selected indicative forms from direct or pronominal paradigms (clitics removed in simple tenses); supplied absent paradigms from authored rule expansions; added Polish translations and supported construction labels.",
-            nounAdjectiveMethod="Authored lists and explicit inflections; rule-based review with Treccani. Per-entry links are lookup references, not a claim of independent dictionary certification.",
-            counts=dict(nouns=len(nouns), adjectives=len(adjectives), verbs=len(verbs)),
-        ),
-    )
-    print(
-        "Wrote",
-        len(nouns),
-        "nouns,",
-        len(adjectives),
-        "adjectives,",
-        len(verbs),
-        "verbs",
-    )
+    save("essere", paradigms["essere"])
+    save("provenance", dict(
+        verbSource=MORPH_URL, verbAuthors="Marco Baroni and Eros Zanchetta, Morph-it! 0.48 (2009)",
+        morphMirror="https://raw.githubusercontent.com/giodegas/morphit-lemmatizer/master/master/morph-it_048.txt",
+        morphSha256=hashlib.sha256(morph.read_bytes()).hexdigest(),
+        unimorphSource="https://github.com/unimorph/ita/blob/master/ita",
+        unimorphSha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+        verbLicense="Morph-it!: CC BY-SA 2.0; UniMorph Italian: CC BY-SA 3.0; combined derivative table: CC BY-SA 3.0.",
+        modifications="Selected explicit personal forms from Morph-it!; used matching UniMorph forms to resolve alternatives; discarded truncated variants and cliticized source forms; supplied metadata, reflexive entries and Polish translations. Compound forms are composed at runtime.",
+        matchingUniMorphSlots=matches,
+        corrections=[
+            "Morph-it!: 1sg future for prendere, scegliere, ricevere, piangere, accendere, spegnere, proteggere corrected from mislabeled 3sg using UniMorph.",
+            "Morph-it!: riempire 3sg present riempe corrected to riempie using UniMorph.",
+            "UniMorph mangiare future/conditional mangier- avoided in favour of Morph-it! manger-.",
+            "Unambiguous full forms selected; avere/essere imperatives abbi/abbiate and sii/siate selected; ricevere past ricevetti/ricevette/ricevettero and perdere participle perso selected."
+        ],
+        licenseSource=MORPH_URL + "#licensing_information",
+        derivativeLicense="https://creativecommons.org/licenses/by-sa/3.0/",
+        derivativeLicenseBasis="https://creativecommons.org/licenses/by-sa/2.0/legalcode.en#section4",
+        warranty="Source data are supplied as-is, without warranty. See the source licenses.",
+        grammaticalScope="Personal indicative, subjunctive, conditional and imperative. Passive with essere; four authored reflexive lemma entries; simple and compound forms; intransitive motion/activity readings with their selected auxiliary.",
+
+        nounAdjectiveMethod="Authored lists and explicit inflections; Treccani links are lookup references.",
+        counts=dict(nouns=len(nouns), adjectives=len(adjectives), verbs=len(verbs)),
+    ))
+    print(f"{len(verbs)} verbs; {matches} personal slots independently matched in UniMorph.")
+
+
+MORPH_URL = "https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it"
+PERSONS = [(p, n) for n in ("s", "p") for p in range(1, 4)]
+TENSE_TAGS = {
+    "presente": ("ind+pres", "V;IND;PRS;{p};{n}"),
+    "imperfetto": ("ind+impf", "V;IND;PST;{p};{n};IPFV"),
+    "futuro": ("ind+fut", "V;IND;FUT;{p};{n}"),
+    "passatoRemoto": ("ind+past", "V;IND;PST;{p};{n};PFV"),
+    "congiuntivoPresente": ("sub+pres", "V;SBJV;PRS;{p};{n}"),
+    "congiuntivoImperfetto": ("sub+impf", "V;SBJV;PST;{p};{n}"),
+    "condizionalePresente": ("cond+pres", "V;COND;{p};{n}"),
+    "imperativo": ("impr+pres", "V;POS;IMP;{p};{n}"),
+}
+ESSERE_VERBS = {"partire", "arrivare", "entrare", "uscire", "andare", "tornare", "restare", "cadere"}
+PREFERRED = {
+    ("essere", "presente", 3, "s"): "è",
+    ("essere", "imperativo", 2, "s"): "sii", ("essere", "imperativo", 2, "p"): "siate",
+    ("avere", "imperativo", 2, "s"): "abbi", ("avere", "imperativo", 2, "p"): "abbiate",
+    ("ricevere", "passatoRemoto", 1, "s"): "ricevetti",
+    ("ricevere", "passatoRemoto", 3, "s"): "ricevette",
+    ("ricevere", "passatoRemoto", 3, "p"): "ricevettero",
+}
+
+
+def base_lemma(lemma):
+    return lemma[:-2] + "e" if lemma.endswith("si") else lemma
+
+
+def select(forms, slot):
+    if len(forms) != 1:
+        raise ValueError(f"Missing or ambiguous form {slot}: {sorted(forms)}")
+    return next(iter(forms))
+
+
+def read_morph_it(path, wanted):
+    tables = defaultdict(set)
+    for row in path.read_text(encoding="latin1").splitlines():
+        fields = row.split("\t")
+        if len(fields) != 3:
+            continue
+        form, lemma, tags = fields
+        if lemma in wanted and tags.startswith(("VER:", "AUX:")) and form[-1] in "aeiouàèéìòù":
+            tables[lemma, tags.split(":")[1]].add(form)
+    return tables
+
+
+def read_unimorph(path, wanted):
+    tables = defaultdict(set)
+    for row in path.read_text().splitlines():
+        fields = row.split("\t")
+        if len(fields) != 3:
+            continue
+        lemma, form, tags = fields
+        base = base_lemma(lemma)
+        if base not in wanted:
+            continue
+        # Keep only independent finite forms or an explicitly separated reflexive clitic.
+        words = form.split()
+        if lemma != base and len(words) == 2 and words[0] in {"mi","ti","si","ci","vi"}:
+            form = words[1]
+        elif lemma != base or len(words) != 1:
+            continue
+        tables[base, tags].add(form)
+    return tables
 
 
 if __name__ == "__main__":

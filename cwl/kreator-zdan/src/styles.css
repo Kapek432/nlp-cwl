@@ -2045,3 +2045,11 @@ button:hover {
     margin-bottom: 15px;
   }
 }
+
+.sentence-options { margin-top: 1.2rem; }
+.sentence-options .phrase-options { align-items: center; flex-wrap: wrap; gap: 1rem; }
+.sentence-options input { accent-color: var(--green, #306b50); }
+.phrase-editor > .article-label, .adjective-editor > .article-label, .pronoun-wrap > .article-label { display: block; margin-top: 1rem; }
+.tense-grid { margin-top: 1rem; }
+button:disabled, select:disabled { cursor: not-allowed; opacity: .5; }
+.article-label select { max-width: 100%; }

@@ -1,0 +1,69 @@
+{
+  "forms": {
+    "presente": [
+      "sono",
+      "sei",
+      "è",
+      "siamo",
+      "siete",
+      "sono"
+    ],
+    "imperfetto": [
+      "ero",
+      "eri",
+      "era",
+      "eravamo",
+      "eravate",
+      "erano"
+    ],
+    "futuro": [
+      "sarò",
+      "sarai",
+      "sarà",
+      "saremo",
+      "sarete",
+      "saranno"
+    ],
+    "passatoRemoto": [
+      "fui",
+      "fosti",
+      "fu",
+      "fummo",
+      "foste",
+      "furono"
+    ],
+    "congiuntivoPresente": [
+      "sia",
+      "sia",
+      "sia",
+      "siamo",
+      "siate",
+      "siano"
+    ],
+    "congiuntivoImperfetto": [
+      "fossi",
+      "fossi",
+      "fosse",
+      "fossimo",
+      "foste",
+      "fossero"
+    ],
+    "condizionalePresente": [
+      "sarei",
+      "saresti",
+      "sarebbe",
+      "saremmo",
+      "sareste",
+      "sarebbero"
+    ],
+    "imperativo": [
+      "",
+      "sii",
+      "sia",
+      "siamo",
+      "siate",
+      "siano"
+    ]
+  },
+  "participle": "stato"
+}

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Plus, X } from "lucide-react";
 import type { PhraseChoice } from "../domain/types";
+import { prenominalAdjectives } from "../domain/phrases";
 import { lexicon } from "../data/lexicon";
 import { WordPicker } from "./WordPicker";
 interface Props {
@@ -22,6 +23,28 @@ export function PhraseEditor({ target, value, onChange }: Props) {
         onChange={(nounId) => onChange({ nounId })}
         placeholder="Wybierz rzeczownik…"
       />
+      <label className="article-label">
+        <span className="field-label">{title} - określenie rzeczownika</span>
+        <select
+          value={value.determiner ?? "article"}
+          onChange={(e) =>
+            onChange({
+              determiner: e.target.value as PhraseChoice["determiner"],
+            })
+          }
+        >
+          <option value="article">Rodzajnik</option>
+          <option value="questo">Questo - ten / ta</option>
+          <option value="mio">Mio - mój / moja</option>
+        </select>
+      </label>
+      {(value.determiner === "questo" || value.determiner === "mio") && (
+        <p className="field-note">
+          {value.determiner === "questo"
+            ? "Questo zastępuje rodzajnik i wskazuje obiekt blisko mówiącego."
+            : "Mio zgadza się z rzeczą posiadaną. Pojedyncze nazwy krewnych bez przymiotnika pomijają rodzajnik określony, np. mia sorella."}
+        </p>
+      )}
       <div className="phrase-options">
         <div>
           <span className="field-label">Liczba</span>
@@ -52,6 +75,7 @@ export function PhraseEditor({ target, value, onChange }: Props) {
           <span className="field-label">{title} — rodzajnik</span>
           <select
             aria-label={`${title} — rodzajnik`}
+            disabled={value.determiner === "questo"}
             value={value.article}
             onChange={(e) =>
               onChange({ article: e.target.value as PhraseChoice["article"] })
@@ -110,6 +134,31 @@ export function PhraseEditor({ target, value, onChange }: Props) {
             onChange={(adjectiveId) => onChange({ adjectiveId })}
             placeholder="Wybierz przymiotnik…"
           />
+          <label className="article-label">
+            <span className="field-label">{title} - pozycja przymiotnika</span>
+            <select
+              value={value.position ?? "after"}
+              onChange={(e) =>
+                onChange({ position: e.target.value as "before" | "after" })
+              }
+            >
+              <option value="after">Po rzeczowniku</option>
+              <option
+                value="before"
+                disabled={
+                  !value.adjectiveId ||
+                  !prenominalAdjectives.has(value.adjectiveId)
+                }
+              >
+                Przed rzeczownikiem
+              </option>
+            </select>
+          </label>
+          <p className="field-note">
+            Przed rzeczownikiem dostępne są wybrane przymiotniki oceniające, np.
+            piccolo, grande, nuovo. Pozycja może zmieniać odcień znaczenia.
+            Przymiotniki koloru i relacyjne umieszczamy po rzeczowniku.
+          </p>
         </div>
       ) : (
         <button

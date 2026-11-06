@@ -20,6 +20,12 @@ export function VerbEditor({
         onChange={(id) => dispatch({ type: "verb", id })}
         placeholder="Wybierz czynność…"
       />
+      {verb?.reflexive && (
+        <p className="field-note">
+          Czasownik zwrotny. Dobieramy mi, ti, si, ci, vi lub si do podmiotu, a
+          czasy złożone tworzymy z essere.
+        </p>
+      )}
       {verb && (
         <div className="construction">
           <span className="field-label">Konstrukcja zdania</span>

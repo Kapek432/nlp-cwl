@@ -1,166 +1,31 @@
-import type {
-  BuilderState,
-  Lexicon,
-  PhraseChoice,
-  PhraseResult,
-  SentenceResult,
-  Tense,
-} from "./types";
-
-export const pronouns = [
-  {
-    id: "io",
-    label: "io",
-    translation: "ja",
-    person: 1,
-    number: "sg",
-    index: 0,
-  },
-  {
-    id: "tu",
-    label: "tu",
-    translation: "ty",
-    person: 2,
-    number: "sg",
-    index: 1,
-  },
-  {
-    id: "lui",
-    label: "lui",
-    translation: "on",
-    person: 3,
-    number: "sg",
-    index: 2,
-  },
-  {
-    id: "lei",
-    label: "lei",
-    translation: "ona",
-    person: 3,
-    number: "sg",
-    index: 2,
-  },
-  {
-    id: "noi",
-    label: "noi",
-    translation: "my",
-    person: 1,
-    number: "pl",
-    index: 3,
-  },
-  {
-    id: "voi",
-    label: "voi",
-    translation: "wy",
-    person: 2,
-    number: "pl",
-    index: 4,
-  },
-  {
-    id: "loro",
-    label: "loro",
-    translation: "oni / one",
-    person: 3,
-    number: "pl",
-    index: 5,
-  },
-] as const;
-export const tenses: Record<
-  Tense,
-  { label: string; description: string; example: string }
-> = {
-  presente: {
-    label: "Presente",
-    description: "Czynności teraźniejsze i zwyczaje.",
-    example: "Io leggo. · Czytam.",
-  },
-  imperfetto: {
-    label: "Imperfetto",
-    description: "Zwyczaje, opisy i czynności trwające w przeszłości.",
-    example: "Io leggevo. · Czytałem / czytałam.",
-  },
-  futuro: {
-    label: "Futuro semplice",
-    description: "Czynności, które wydarzą się w przyszłości.",
-    example: "Io leggerò. · Będę czytać.",
-  },
-};
-
-/** Realize a supported noun phrase. Never guess a missing dictionary form. */
-export function realizePhrase(
-  choice: PhraseChoice,
-  lexicon: Lexicon,
-): PhraseResult | null {
-  const noun = lexicon.nouns.find((n) => n.id === choice.nounId);
-  if (!noun) return null;
-  const adjective = choice.adjectiveId
-    ? lexicon.adjectives.find((a) => a.id === choice.adjectiveId)
-    : null;
-  if (choice.adjectiveId && !adjective) return null;
-  const number = choice.number;
-  const gender =
-    number === "pl" ? (noun.pluralGender ?? noun.gender) : noun.gender;
-  const word = noun.forms[number];
-  const indefinite = choice.article === "indefinite";
-  if (indefinite && number === "pl") return null;
-  let article: string;
-  if (indefinite)
-    article =
-      gender === "f"
-        ? noun.onset === "vowel"
-          ? "un’"
-          : "una"
-        : noun.onset === "special"
-          ? "uno"
-          : "un";
-  else if (number === "pl")
-    article = gender === "f" ? "le" : noun.onset === "normal" ? "i" : "gli";
-  else
-    article =
-      noun.onset === "vowel"
-        ? "l’"
-        : gender === "f"
-          ? "la"
-          : noun.onset === "special"
-            ? "lo"
-            : "il";
-  const adj = adjective?.forms[`${gender}_${number}`];
-  if (!word || (adjective && !adj)) return null;
-  const text =
-    article +
-    (article.endsWith("’") ? "" : " ") +
-    word +
-    (adj ? " " + adj : "");
-  const genderLabel = gender === "f" ? "żeński" : "męski";
-  const numberLabel = number === "sg" ? "pojedyncza" : "mnoga";
-  const explanations = [
-    `„${article}” + „${word}”: rodzaj ${genderLabel}, liczba ${numberLabel}; rodzajnik ${indefinite ? "nieokreślony" : "określony"}${noun.onset === "vowel" && number === "sg" ? " przed samogłoską" : ""}${noun.onset === "special" && gender === "m" ? " przed szczególną grupą spółgłosek lub z" : ""}.`,
-  ];
-  if (adj)
-    explanations.push(
-      `„${adjective!.lemma}” → „${adj}”: przymiotnik zgadza się z rzeczownikiem (rodzaj ${genderLabel}, liczba ${numberLabel}).`,
-    );
-  if (number === "pl" && noun.pluralGender)
-    explanations.push(
-      `„${noun.lemma}” zmienia rodzaj w liczbie mnogiej: „${word}” ma rodzaj ${genderLabel}.`,
-    );
-  return { text, gender, number, explanations };
-}
+import type { BuilderState, Gender, Lexicon, SentenceResult } from "./types";
+import { pronouns, requiresReflexive } from "./pronouns";
+import { realizePhrase } from "./phrases";
+import { conjugate } from "./conjugation";
+import { tenses, moodOf } from "./tenses";
+export { pronouns } from "./pronouns";
+export { realizePhrase } from "./phrases";
+export { tenses } from "./tenses";
 
 export function buildSentence(
   state: BuilderState,
   lexicon: Lexicon,
 ): SentenceResult {
-  let subject = "",
-    index: number | null = null;
-  const missing: string[] = [],
-    explanations: string[] = [];
+  let subject = "";
+  let index: number | null = null;
+  let gender: Gender = state.gender ?? "m";
+  const missing: string[] = [];
+  const explanations: string[] = [];
   if (state.subject.kind === "pronoun") {
-    const pronounId = state.subject.pronounId;
-    const p = pronouns.find((p) => p.id === pronounId);
+    const p = pronouns.find(
+      (p) =>
+        p.id === (state.subject.kind === "pronoun" && state.subject.pronounId),
+    );
     if (p) {
       subject = p.label;
       index = p.index;
+      if (p.id === "lei") gender = "f";
+      if (p.id === "lui") gender = "m";
       explanations.push(
         `„${p.label}”: ${p.person}. osoba, liczba ${p.number === "sg" ? "pojedyncza" : "mnoga"}.`,
       );
@@ -170,41 +35,108 @@ export function buildSentence(
     if (phrase) {
       subject = phrase.text;
       index = phrase.number === "sg" ? 2 : 5;
+      gender = phrase.gender;
       explanations.push(...phrase.explanations);
     }
   }
   if (!subject) missing.push("podmiot");
-  const verbEntry = lexicon.verbs.find((v) => v.id === state.verbId);
-  let verb = "",
-    object = "";
-  if (!verbEntry) missing.push("czasownik");
-  else if (!verbEntry.constructions.includes(state.construction))
+  const entry = lexicon.verbs.find((v) => v.id === state.verbId);
+  const passive = state.voice === "passive";
+  let verb = "";
+  let object = "";
+  if (!entry) missing.push("czasownik");
+  else if (!entry.constructions.includes(state.construction))
     missing.push("obsługiwana konstrukcja czasownika");
+  else if (
+    passive &&
+    (!entry.passivizable || entry.reflexive || state.construction !== "svo")
+  )
+    missing.push("czasownik przechodni dopuszczający stronę bierną");
+  else if (!passive && requiresReflexive(state.subject, state.objectPronoun))
+    missing.push("czasownik zwrotny dla czynności skierowanej na siebie");
+  else if (state.tense === "imperativo" && index === 0)
+    missing.push("osoba rozkazu (tu, noi, voi lub 3. osoba)");
   else {
     if (index !== null) {
-      verb = verbEntry.forms[state.tense]?.[index] ?? "";
+      verb = conjugate(entry, state, index, gender, lexicon);
       if (!verb) missing.push("forma czasownika");
-      else
-        explanations.push(
-          `„${verbEntry.lemma}” → „${verb}”: ${tenses[state.tense].label}, ${(index % 3) + 1}. osoba liczby ${index < 3 ? "pojedynczej" : "mnogiej"}${state.subject.kind === "noun" ? " (podmiot rzeczownikowy wymaga 3. osoby)" : ""}.`,
-        );
+      explanations.push(
+        `„${entry.lemma}” → „${verb}”: ${tenses[state.tense].label}, ${(index % 3) + 1}. osoba liczby ${index < 3 ? "pojedynczej" : "mnogiej"}${state.subject.kind === "noun" ? " (podmiot rzeczownikowy wymaga 3. osoby)" : ""}.`,
+      );
     }
+    if (entry.reflexive)
+      explanations.push(
+        "Czasownik zwrotny wymaga mi, ti, si, ci, vi lub si. Czasy złożone używają essere, a imiesłów zgadza się z podmiotem.",
+      );
+    if (passive)
+      explanations.push(
+        "W stronie biernej podmiot oznacza odbiorcę czynności. Essere i imiesłów zgadzają się z nim. Wykonawca jest pominięty.",
+      );
+    else
+      explanations.push(
+        state.construction === "svo"
+          ? "Konstrukcja SVO: podmiot + orzeczenie + dopełnienie bliższe."
+          : "Konstrukcja SV: podmiot + orzeczenie, bez dopełnienia bliższego.",
+      );
+  }
+  if (state.construction === "svo" && !passive) {
+    if (state.objectPronoun) {
+      object = state.objectPronoun;
+      explanations.push(
+        "Zaimek dopełnienia łączy się z orzeczeniem. Lo, la, li i le uzgadniają imiesłów w czasie złożonym. Dla mi, ti, ci i vi wybieramy dopuszczalną formę imiesłowu bez uzgodnienia.",
+      );
+    } else {
+      const phrase = state.object ? realizePhrase(state.object, lexicon) : null;
+      if (phrase) {
+        object = phrase.text;
+        explanations.push(...phrase.explanations);
+      } else missing.push("dopełnienie");
+    }
+  }
+  if (state.question && state.tense === "imperativo")
+    missing.push("tryb inny niż rozkazujący dla pytania");
+  if (state.tense === "imperativo")
     explanations.push(
-      state.construction === "svo"
-        ? "Konstrukcja SVO: podmiot + orzeczenie + dopełnienie bliższe."
-        : "Konstrukcja SV: podmiot + orzeczenie, bez dopełnienia bliższego.",
+      "W rozkazie pomijamy zaimek podmiotu. W 3. osobie używamy congiuntivo esortativo. Rzeczownikowy podmiot pozostaje widoczny. Klityka po dodatnim rozkazie tu/noi/voi łączy się z czasownikiem; w przeczeniu wybieramy szyk przed czasownikiem.",
     );
-  }
-  if (state.construction === "svo") {
-    const phrase = state.object ? realizePhrase(state.object, lexicon) : null;
-    if (phrase) {
-      object = phrase.text;
-      explanations.push(...phrase.explanations);
-    } else missing.push("dopełnienie");
-  }
-  if (subject) subject = subject[0].toLocaleUpperCase("it") + subject.slice(1);
+  if (state.negative) explanations.push("Non poprzedza czasownik i klitykę.");
+  if (state.question)
+    explanations.push(
+      "Pytanie zachowuje szyk zdania i kończy się znakiem zapytania.",
+    );
+  const question = state.question || state.tense === "congiuntivoPassato";
+  const subjunctive = moodOf(state.tense) === "Congiuntivo";
+  const prefix = subjunctive
+    ? question ||
+      ["congiuntivoPresente", "congiuntivoPassato"].includes(state.tense)
+      ? "che"
+      : "magari"
+    : "";
+  if (subjunctive) explanations.push(tenses[state.tense].description);
+  if (state.tense === "trapassatoRemoto")
+    explanations.push(tenses.trapassatoRemoto.description);
+  const omitSubject =
+    state.tense === "imperativo" && state.subject.kind === "pronoun";
   const complete = missing.length === 0 && !!subject && !!verb;
-  const text =
-    [subject, verb, object].filter(Boolean).join(" ") + (complete ? "." : "");
+  const words = [
+    prefix,
+    omitSubject ? "" : subject,
+    verb,
+    state.objectPronoun ? "" : object,
+  ]
+    .filter(Boolean)
+    .join(" ");
+  const capitalized = words
+    ? words[0].toLocaleUpperCase("it") + words.slice(1)
+    : "";
+  const punctuation = question
+    ? "?"
+    : state.tense === "imperativo" || subjunctive
+      ? "!"
+      : ".";
+  const text = capitalized + (complete ? punctuation : "");
+  subject = subject
+    ? subject[0].toLocaleUpperCase("it") + subject.slice(1)
+    : "";
   return { subject, verb, object, text, complete, missing, explanations };
 }

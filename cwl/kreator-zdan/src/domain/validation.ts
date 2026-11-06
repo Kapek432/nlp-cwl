@@ -1,4 +1,5 @@
-import type { Lexicon } from "./types";
+import { moods } from "./tenses";
+import type { SimpleTense, Lexicon } from "./types";
 export function validateLexicon(lexicon: Lexicon): string[] {
   const errors: string[] = [];
   for (const [category, entries] of Object.entries(lexicon)) {
@@ -33,10 +34,29 @@ export function validateLexicon(lexicon: Lexicon): string[] {
       v.constructions.some((c) => !["sv", "svo"].includes(c))
     )
       errors.push(`${v.id}: brak konstrukcji`);
-    for (const tense of ["presente", "imperfetto", "futuro"] as const)
+    if (
+      !v.participle?.endsWith("o") ||
+      !v.base ||
+      !["avere", "essere"].includes(v.auxiliary)
+    )
+      errors.push(`${v.id}: niepełna morfologia`);
+    const simpleTenses = [
+      ...moods.Indicativo.filter((t) =>
+        ["presente", "imperfetto", "futuro", "passatoRemoto"].includes(t),
+      ),
+      "congiuntivoPresente",
+      "congiuntivoImperfetto",
+      "condizionalePresente",
+      "imperativo",
+    ] as SimpleTense[];
+    for (const tense of simpleTenses)
       if (
         v.forms[tense]?.length !== 6 ||
-        v.forms[tense].some((f) => !f.trim() || /\s/.test(f))
+        v.forms[tense].some((f, i) =>
+          tense === "imperativo" && i === 0
+            ? f !== ""
+            : !f.trim() || /\s/.test(f),
+        )
       )
         errors.push(`${v.id}: niepełne formy ${tense}`);
   }

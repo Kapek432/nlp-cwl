@@ -41,6 +41,7 @@ export function compositionReducer(
             ? (state.clauses.map((c) => ({
                 ...c,
                 tense: "presente",
+                question: false,
               })) as CompositionState["clauses"])
             : state.clauses,
       };
@@ -54,7 +55,9 @@ export function compositionReducer(
       const clauses = [...state.clauses] as CompositionState["clauses"];
       const edited = builderReducer(clauses[state.activeClause], action.action);
       clauses[state.activeClause] =
-        state.mode === "compound" ? { ...edited, tense: "presente" } : edited;
+        state.mode === "compound"
+          ? { ...edited, tense: "presente", question: false }
+          : edited;
       return { ...state, clauses };
     }
     case "reset":
@@ -67,6 +70,7 @@ export function compositionReducer(
         clauses: structuredClone(action.example.clauses).map((c) => ({
           ...c,
           tense: "presente",
+          question: false,
         })) as CompositionState["clauses"],
       };
   }

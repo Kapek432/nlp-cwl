@@ -64,21 +64,18 @@ export function SentencePreview({
           aria-live="polite"
           aria-atomic="true"
         >
-          {segments.map((s, i) => (
-            <span
-              key={s.key}
-              className={`sentence-part ${s.key} ${!s.text ? "placeholder" : ""}`}
-            >
-              {s.text || s.placeholder}
-              {i === segments.length - 1 ? (result.complete ? "." : "") : " "}
-            </span>
-          ))}
+          {result.text || "Wybierz podmiot i czasownik"}
         </div>
         <p className="completion-note">
           {result.complete
             ? "Możesz teraz zmienić czas lub sprawdzić użyte formy."
             : "Uzupełnij zdanie"}
         </p>
+        {!result.complete && result.missing.length > 0 && (
+          <p className="field-note">
+            Uzupełnij lub popraw: {result.missing.join(", ")}.
+          </p>
+        )}
         <div className="sentence-divider">
           <span>JAK POWSTAJE ZDANIE</span>
           <ArrowDown size={13} />

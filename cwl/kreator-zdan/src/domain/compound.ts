@@ -46,6 +46,8 @@ export function buildCompoundSentence(
   const missing = results.flatMap((r, i) =>
     r.missing.map((m) => `Zdanie ${i + 1}: ${m}`),
   );
+  if (clauses.some((c) => c.question))
+    missing.push("W trybie złożonym używamy zdań oznajmujących");
   if (clauses.some((c) => c.tense !== "presente"))
     missing.push("Oba zdania muszą być w presente");
   const complete = results.every((r) => r.complete) && missing.length === 0;

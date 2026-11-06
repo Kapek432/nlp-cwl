@@ -1,10 +1,15 @@
 import type {
   BuilderState,
+  Gender,
+  Voice,
+  ObjectPronoun,
   Construction,
   PhraseChoice,
   Subject,
   Tense,
 } from "../domain/types";
+import { requiresReflexive } from "../domain/pronouns";
+import { prenominalAdjectives } from "../domain/phrases";
 import { lexicon } from "../data/lexicon";
 export const emptyPhrase = (): PhraseChoice => ({
   nounId: null,
@@ -30,10 +35,26 @@ export type BuilderAction =
   | { type: "verb"; id: string | null }
   | { type: "construction"; construction: Construction }
   | { type: "tense"; tense: Tense }
+  | { type: "gender"; gender: Gender }
+  | { type: "voice"; voice: Voice }
+  | { type: "negative"; value: boolean }
+  | { type: "question"; value: boolean }
+  | { type: "objectPronoun"; pronoun: ObjectPronoun | null }
   | { type: "reset" }
   | { type: "example"; state: BuilderState };
-const normalize = (phrase: PhraseChoice): PhraseChoice =>
-  phrase.number === "pl" ? { ...phrase, article: "definite" } : phrase;
+const normalize = (phrase: PhraseChoice): PhraseChoice => {
+  const normalized =
+    phrase.number === "pl"
+      ? { ...phrase, article: "definite" as const }
+      : phrase;
+  if (
+    normalized.position === "before" &&
+    normalized.adjectiveId &&
+    !prenominalAdjectives.has(normalized.adjectiveId)
+  )
+    return { ...normalized, position: "after" };
+  return normalized;
+};
 export function builderReducer(
   state: BuilderState,
   action: BuilderAction,
@@ -48,7 +69,17 @@ export function builderReducer(
             : { kind: "noun", phrase: emptyPhrase() },
       };
     case "pronoun":
-      return { ...state, subject: { kind: "pronoun", pronounId: action.id } };
+      if (state.tense === "imperativo" && action.id === "io") return state;
+      return {
+        ...state,
+        subject: { kind: "pronoun", pronounId: action.id },
+        objectPronoun: requiresReflexive(
+          { kind: "pronoun", pronounId: action.id },
+          state.objectPronoun,
+        )
+          ? null
+          : state.objectPronoun,
+      };
     case "phrase": {
       if (action.target === "subject") {
         const phrase =
@@ -61,9 +92,11 @@ export function builderReducer(
           },
         };
       }
-      if (state.construction === "sv") return state;
+      if (state.construction === "sv" || state.voice === "passive")
+        return state;
       return {
         ...state,
+        objectPronoun: null,
         object: normalize({
           ...(state.object ?? emptyPhrase()),
           ...action.patch,
@@ -79,6 +112,14 @@ export function builderReducer(
         ...state,
         verbId: verb?.id ?? null,
         construction,
+        voice:
+          verb?.passivizable && construction === "svo"
+            ? (state.voice ?? "active")
+            : "active",
+        objectPronoun:
+          construction === "sv" || state.voice === "passive"
+            ? null
+            : state.objectPronoun,
         object: construction === "sv" ? null : state.object,
       };
     }
@@ -88,12 +129,60 @@ export function builderReducer(
       return {
         ...state,
         construction: action.construction,
+        voice: action.construction === "sv" ? "active" : state.voice,
+        objectPronoun:
+          action.construction === "sv" ? null : state.objectPronoun,
         object:
           action.construction === "sv" ? null : (state.object ?? emptyPhrase()),
       };
     }
     case "tense":
-      return { ...state, tense: action.tense };
+      return {
+        ...state,
+        tense: action.tense,
+        objectPronoun:
+          action.tense === "imperativo" &&
+          state.subject.kind === "pronoun" &&
+          state.subject.pronounId === "io" &&
+          state.objectPronoun === "ti"
+            ? null
+            : state.objectPronoun,
+        question:
+          action.tense === "imperativo"
+            ? false
+            : action.tense === "congiuntivoPassato"
+              ? true
+              : state.question,
+        subject:
+          action.tense === "imperativo" &&
+          state.subject.kind === "pronoun" &&
+          state.subject.pronounId === "io"
+            ? { kind: "pronoun", pronounId: "tu" }
+            : state.subject,
+      };
+    case "gender":
+      return { ...state, gender: action.gender };
+    case "negative":
+      return { ...state, negative: action.value };
+    case "question":
+      return ["imperativo", "congiuntivoPassato"].includes(state.tense)
+        ? state
+        : { ...state, question: action.value };
+    case "voice": {
+      const verb = lexicon.verbs.find((v) => v.id === state.verbId);
+      if (
+        action.voice === "passive" &&
+        (!verb?.passivizable || state.construction !== "svo")
+      )
+        return state;
+      return { ...state, voice: action.voice, objectPronoun: null };
+    }
+    case "objectPronoun":
+      return state.construction !== "svo" ||
+        state.voice === "passive" ||
+        requiresReflexive(state.subject, action.pronoun)
+        ? state
+        : { ...state, objectPronoun: action.pronoun };
     case "reset":
       return structuredClone(initialState);
     case "example":

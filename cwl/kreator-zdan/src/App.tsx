@@ -10,7 +10,8 @@ import {
   X,
   Info,
 } from "lucide-react";
-import { emptyPhrase } from "./state/builder";
+import { ObjectEditor } from "./components/ObjectEditor";
+import { SentenceOptions } from "./components/SentenceOptions";
 import type { BuilderAction } from "./state/builder";
 import { compositionReducer, initialComposition } from "./state/composition";
 import { buildCompoundSentence } from "./domain/compound";
@@ -23,7 +24,6 @@ import { examples } from "./data/examples";
 import { SubjectEditor } from "./components/SubjectEditor";
 import { VerbEditor } from "./components/VerbEditor";
 import { TensePicker } from "./components/TensePicker";
-import { PhraseEditor } from "./components/PhraseEditor";
 import { SentencePreview } from "./components/SentencePreview";
 import type { ReactNode } from "react";
 
@@ -79,12 +79,13 @@ export default function App() {
   const [generation, setGeneration] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const result = buildSentence(state, lexicon);
-  const total = state.construction === "svo" ? 4 : 3;
+  const hasObject = state.construction === "svo" && state.voice !== "passive";
+  const total = hasObject ? 4 : 3;
   const completeSteps = [
     !!result.subject,
     !!result.verb,
     true,
-    ...(state.construction === "svo" ? [!!result.object] : []),
+    ...(hasObject ? [!!result.object] : []),
   ];
   const count = completeSteps.filter(Boolean).length;
   const reset = () => {
@@ -199,7 +200,7 @@ export default function App() {
             "Podmiot",
             "Czasownik",
             "Czas",
-            ...(state.construction === "svo" ? ["Dopełnienie"] : []),
+            ...(hasObject ? ["Dopełnienie"] : []),
           ].map((label, i) => (
             <div
               className={`progress-step ${completeSteps[i] ? "done" : ""}`}
@@ -223,21 +224,35 @@ export default function App() {
           >
             <StepCard
               number="01"
-              title="Kto wykonuje czynność?"
+              title={
+                state.voice === "passive"
+                  ? "Kto lub co odbiera czynność?"
+                  : "Kto wykonuje czynność?"
+              }
               subtitle="Zacznij od podmiotu Twojego zdania."
               tone="subject"
               done={!!result.subject}
             >
-              <SubjectEditor value={state.subject} dispatch={dispatch} />
+              <SubjectEditor
+                value={state.subject}
+                gender={state.gender}
+                tense={state.tense}
+                dispatch={dispatch}
+              />
             </StepCard>
             <StepCard
               number="02"
-              title="Co robi?"
+              title={state.voice === "passive" ? "Jaka czynność?" : "Co robi?"}
               subtitle="Wybierz czasownik. My zajmiemy się odmianą."
               tone="verb"
               done={!!result.verb}
             >
               <VerbEditor state={state} dispatch={dispatch} />
+              <SentenceOptions
+                state={state}
+                dispatch={dispatch}
+                compound={composition.mode === "compound"}
+              />
             </StepCard>
             <StepCard
               number="03"
@@ -262,7 +277,7 @@ export default function App() {
                 />
               )}
             </StepCard>
-            {state.construction === "svo" ? (
+            {hasObject ? (
               <StepCard
                 number="04"
                 title="Kogo lub czego dotyczy czynność?"
@@ -270,22 +285,21 @@ export default function App() {
                 tone="object"
                 done={!!result.object}
               >
-                <PhraseEditor
-                  target="object"
-                  value={state.object ?? emptyPhrase()}
-                  onChange={(patch) =>
-                    dispatch({ type: "phrase", target: "object", patch })
-                  }
-                />
+                <ObjectEditor state={state} dispatch={dispatch} />
               </StepCard>
             ) : (
               <div className="sv-note">
                 <Check size={18} />
                 <div>
-                  <strong>To już cała konstrukcja SV</strong>
+                  <strong>
+                    {state.voice === "passive"
+                      ? "Podmiot odbiera czynność"
+                      : "To już cała konstrukcja SV"}
+                  </strong>
                   <p>
-                    Wybrany czasownik nie potrzebuje tutaj dopełnienia
-                    bliższego.
+                    {state.voice === "passive"
+                      ? "Zdanie bierne jest gotowe po wyborze podmiotu i formy czasownika. Wykonawcę pomijamy."
+                      : "Wybrany czasownik nie potrzebuje tutaj dopełnienia bliższego."}
                   </p>
                 </div>
               </div>
@@ -296,7 +310,7 @@ export default function App() {
           ) : (
             <SentencePreview
               result={result}
-              construction={state.construction}
+              construction={hasObject ? "svo" : "sv"}
             />
           )}
         </div>
@@ -332,16 +346,27 @@ export default function App() {
           analizy składniowej CWL.
         </p>
         <ul>
-          <li>110 rzeczowników, 110 czasowników i 110 przymiotników.</li>
-          <li>Presente, imperfetto i futuro semplice.</li>
-          <li>Zdania twierdzące SVO oraz SV, rodzajniki i zgodność form.</li>
+          <li>
+            110 rzeczowników, 114 czasowników (w tym 4 zwrotne) i 110
+            przymiotników.
+          </li>
+          <li>
+            8 czasów indicativo, 4 congiuntivo, 2 condizionale oraz imperativo.
+          </li>
+          <li>
+            SVO i SV, pytania, przeczenia, strona bierna, dopełnienia zaimkowe,
+            przymiotniki przed i po rzeczowniku oraz mio i questo.
+          </li>
           <li>Dwa zdania w presente połączone przez e, ma lub perché.</li>
         </ul>
         <p>
-          Ćwiczymy wybrane konstrukcje. Aplikacja nie ocenia sensu zdania i nie
-          obejmuje całej gramatyki włoskiej. Rodzajnik nieokreślony jest
-          dostępny tylko w liczbie pojedynczej. Odświeżenie strony rozpoczyna
-          nową sesję.
+          Ćwiczymy osobowe formy czasownika. Bezokolicznik występuje w
+          przeczącym rozkazie tu, a participio passato w czasach złożonych i
+          stronie biernej. Gerundio oraz samodzielne ćwiczenia form nieosobowych
+          wykraczają poza zakres kreatora. Trapassato remoto pokazujemy jako
+          człon wymagający kontekstu narracji. Aplikacja pozostawia ocenę sensu
+          zdania użytkownikowi. Rodzajnik nieokreślony jest dostępny tylko w
+          liczbie pojedynczej. Odświeżenie strony rozpoczyna nową sesję.
         </p>
         <h3>Źródła językowe</h3>
         <p>
@@ -363,6 +388,14 @@ export default function App() {
           </a>
           . Formy czasowników:{" "}
           <a
+            href="https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Morph-it! 0.48 (Marco Baroni, Eros Zanchetta, CC BY-SA 2.0)
+          </a>{" "}
+          oraz{" "}
+          <a
             href="https://github.com/unimorph/ita"
             target="_blank"
             rel="noreferrer"
@@ -377,9 +410,9 @@ export default function App() {
           >
             CC BY-SA 3.0
           </a>
-          . Zmiany: wybór podzbioru, usunięcie zaimków z form prostych, korekty
-          i uzupełnienia oraz polskie tłumaczenia. Pochodna tabela czasowników
-          zachowuje tę licencję.
+          . Wybraliśmy pełne paradygmaty osobowe, usunęliśmy skrócone warianty,
+          poprawiliśmy błędy oznaczeń na podstawie drugiego źródła i dodaliśmy
+          polskie tłumaczenia. Pochodna tabela zachowuje CC BY-SA 3.0.
         </p>
         <p className="field-note">
           Dane rzeczowników i przymiotników sprawdzono regułowo. Pełne

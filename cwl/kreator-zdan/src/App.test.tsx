@@ -145,3 +145,152 @@ it("losuje przykład złożony i resetuje obie części bez zmiany trybu", async
   await user.click(screen.getByRole("button", { name: "Zdanie 2" }));
   expect(screen.getByLabelText("Czasownik")).toHaveValue("");
 });
+
+it("nowe tryby, klityki, negacja, rozkaz i reset działają w UI", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "io — ja" }));
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "leggere");
+  await user.click(screen.getByRole("button", { name: "Zaimek dopełnienia" }));
+  await user.selectOptions(
+    screen.getByLabelText("Zaimek dopełnienia bliższego"),
+    "le",
+  );
+  await user.click(screen.getByRole("button", { name: "Passato prossimo" }));
+  expect(screen.getByTestId("sentence")).toHaveTextContent("Io le ho lette.");
+  await user.click(screen.getByLabelText("Przeczenie"));
+  await user.click(screen.getByLabelText("Pytanie"));
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Io non le ho lette?",
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Tryb czasownika"),
+    "Condizionale",
+  );
+  await user.click(
+    screen.getByRole("button", { name: "Condizionale passato" }),
+  );
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Io non le avrei lette?",
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Tryb czasownika"),
+    "Imperativo",
+  );
+  expect(screen.getByRole("button", { name: "io — ja" })).toBeDisabled();
+  expect(screen.getByTestId("sentence")).toHaveTextContent("Non le leggere!");
+  await user.click(screen.getByLabelText("Przeczenie"));
+  expect(screen.getByTestId("sentence")).toHaveTextContent("Leggile!");
+  await user.click(screen.getByRole("button", { name: "Zacznij od nowa" }));
+  expect(screen.getByLabelText("Tryb czasownika")).toHaveValue("Indicativo");
+  expect(screen.getByLabelText("Przeczenie")).not.toBeChecked();
+  expect(screen.getByLabelText("Strona czasownika")).toHaveValue("active");
+});
+it("strona bierna i zwrotne uzgadniają podmiot także po zmianie czasownika", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "noi — my" }));
+  await user.selectOptions(
+    screen.getByLabelText("Rodzaj podmiotu w uzgodnieniu"),
+    "f",
+  );
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "chiamare");
+  await user.selectOptions(
+    screen.getByLabelText("Strona czasownika"),
+    "passive",
+  );
+  await user.click(screen.getByRole("button", { name: "Passato prossimo" }));
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Noi siamo state chiamate.",
+  );
+  expect(
+    screen.queryByLabelText("Dopełnienie — rzeczownik"),
+  ).not.toBeInTheDocument();
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "vestirsi");
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Noi ci siamo vestite.",
+  );
+  expect(screen.getByLabelText("Strona czasownika")).toHaveValue("active");
+  expect(screen.getByRole("option", { name: "Bierna" })).toBeDisabled();
+  await user.selectOptions(
+    screen.getByLabelText("Tryb czasownika"),
+    "Congiuntivo",
+  );
+  await user.click(
+    screen.getByRole("button", { name: "Congiuntivo trapassato" }),
+  );
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Magari noi ci fossimo vestite!",
+  );
+  await user.click(screen.getByRole("button", { name: "Zdanie złożone" }));
+  expect(screen.getByLabelText("Pytanie")).toBeDisabled();
+  await user.click(screen.getByRole("button", { name: "Zdanie 2" }));
+  await user.click(screen.getByRole("button", { name: "tu — ty" }));
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "dormire");
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Noi ci vestiamo e tu dormi.",
+  );
+});
+it("przymiotnik prenominalny zmienia rodzajnik i współdziała z mio", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "Rzeczownik" }));
+  await user.selectOptions(
+    screen.getByLabelText("Podmiot — rzeczownik"),
+    "amica",
+  );
+  await user.click(
+    screen.getByRole("button", { name: "Dodaj przymiotnik do podmiotu" }),
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Podmiot — przymiotnik"),
+    "piccolo",
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Podmiot - pozycja przymiotnika"),
+    "before",
+  );
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "dormire");
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "La piccola amica dorme.",
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Podmiot - określenie rzeczownika"),
+    "mio",
+  );
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "La mia piccola amica dorme.",
+  );
+  await user.selectOptions(
+    screen.getByLabelText("Podmiot — przymiotnik"),
+    "italiano",
+  );
+  expect(screen.getByLabelText("Podmiot - pozycja przymiotnika")).toHaveValue(
+    "after",
+  );
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "La mia amica italiana dorme.",
+  );
+});
+
+it("klityka podmiotu jest wyłączona, a congiuntivo passato wymusza pytanie", async () => {
+  const user = userEvent.setup();
+  render(<App />);
+  await user.click(screen.getByRole("button", { name: "io — ja" }));
+  await user.selectOptions(screen.getByLabelText("Czasownik"), "lavare");
+  await user.click(screen.getByRole("button", { name: "Zaimek dopełnienia" }));
+  expect(screen.getByRole("option", { name: "mi - mnie" })).toBeDisabled();
+  await user.selectOptions(
+    screen.getByLabelText("Tryb czasownika"),
+    "Congiuntivo",
+  );
+  await user.click(screen.getByRole("button", { name: "Congiuntivo passato" }));
+  expect(screen.getByLabelText("Pytanie")).toBeChecked();
+  expect(screen.getByLabelText("Pytanie")).toBeDisabled();
+  expect(screen.getByTestId("sentence")).toHaveTextContent(
+    "Che io l’abbia lavato?",
+  );
+  await user.click(screen.getByRole("button", { name: "noi — my" }));
+  expect(screen.getByRole("option", { name: "ci - nas" })).toBeDisabled();
+  expect(screen.getByRole("option", { name: "mi - mnie" })).not.toBeDisabled();
+});
