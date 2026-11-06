@@ -22,15 +22,15 @@ Forma czasownika zależy od osoby i liczby podmiotu. Podmiot rzeczownikowy wymag
 
 Dla SVO wybierz frazę rzeczownikową lub „Zaimek dopełnienia”. Mi, ti, lo, la, ci, vi, li i le łączą się z czasownikiem, np. Io le ho lette. Dla czynności skierowanej na siebie wybierz hasło zwrotne, np. lavarsi. Opcja odpowiadająca osobie podmiotu jest niedostępna wśród klityk dopełnienia. W wariancie rzeczownikowym wybierz rzeczownik odpowiadający na „kogo? co?”, jego liczbę, rodzajnik i ewentualnie przymiotnik. Na przykład podmiot ragazza w liczbie mnogiej, przymiotnik piccolo, czasownik mangiare w presente i dopełnienie una mela dają zdanie „Le ragazze piccole mangiano una mela.”.
 
-![Kompletny przykład SVO w układzie komputerowym](screenshots/desktop.png)
+![Kompletny przykład SVO w układzie komputerowym](../../../report/figures/skladnia/svo.png)
 
 ## 5. Obejrzyj wynik i objaśnienia
 
-Podgląd zmienia się po każdym wyborze. Niebieski segment to podmiot, pomarańczowy orzeczenie, a zielony dopełnienie. Dopóki wymagane pola są puste, wyświetla się „Uzupełnij zdanie”. Dopiero kompletny wynik ma końcową kropkę i oznaczenie „Zdanie gotowe”. To oznaczenie dotyczy obsługiwanej konstrukcji; nie ocenia sensu wypowiedzi.
+Podgląd zmienia się po każdym wyborze. Schemat pod zdaniem pokazuje podmiot (S), orzeczenie (V) i dopełnienie (O) zależnie od konstrukcji. Dopóki wymagane pola są puste, wyświetla się „Uzupełnij zdanie”. Kompletny wynik ma znak końcowy dobrany do konstrukcji i oznaczenie „Zdanie gotowe”.
 
 „Wyjaśnij formy” pokazuje źródło formy czasownika, dobór rodzajników i zgodność przymiotników z rzeczownikami. Możesz potem zmienić jeden element i porównać wynik. Na przykład mangiano zmieni się na mangeranno po wybraniu futuro semplice dla tego samego podmiotu.
 
-![Przykład z rozwiniętymi wyjaśnieniami](screenshots/wyjasnienia.png)
+![Przykład z rozwiniętymi wyjaśnieniami](../../../report/figures/skladnia/futuro.png)
 
 ## 6. Przykłady i reset
 
@@ -38,9 +38,7 @@ Podgląd zmienia się po każdym wyborze. Niebieski segment to podmiot, pomarań
 
 ## Telefon i klawiatura
 
-Na telefonie podgląd znajduje się nad kartami wyborów, aby wynik można było łatwo znaleźć. Po zmianie słów przewiń do podglądu. Poniższy rzeczywisty zrzut przedstawia szerokość 360 px i zdanie „Noi sogneremo.”.
-
-![Mobilny przykład SV w futuro semplice](screenshots/mobile.png)
+Na telefonie podgląd znajduje się nad kartami wyborów, aby wynik można było łatwo znaleźć. Po zmianie słów przewiń do podglądu.
 
 Klawisz Tab przenosi fokus między elementami, Shift+Tab cofa, Enter lub Spacja aktywuje przyciski. Lista wyboru obsługuje klawiaturę zgodnie z systemem i przeglądarką; w testowanej przeglądarce otworzono ją strzałką w dół, wpisano początek hasła i zatwierdzono Enter. Widoczna obwódka wskazuje aktualny fokus. „Zakres i źródła” w stopce otwiera informacje o aplikacji; okno można zamknąć przyciskiem lub Escape.
 
@@ -48,7 +46,7 @@ Klawisz Tab przenosi fokus między elementami, Shift+Tab cofa, Enter lub Spacja 
 
 Rodzajnik nieokreślony nie ma liczby mnogiej. Program w tym zakresie stosuje w liczbie mnogiej rodzajnik określony i wyświetla informację o ograniczeniu. Rzeczownik uovo zmienia w liczbie mnogiej rodzaj na żeński: le uova fresche. Niektóre hasła osobowe oznaczono jako męskie, np. insegnante; to konkretne użycie zapisane w słowniku, a nie twierdzenie, że słowo nie ma użyć żeńskich.
 
-Kreator ćwiczy składnię i odmianę. Przypadkowo wybrane słowa mogą tworzyć zdanie dziwne znaczeniowo. Ocena znaczenia, inne konstrukcje złożone niż opisane poniżej, pytania i negacja pozostają poza tym etapem.
+Kreator ćwiczy składnię i odmianę. Przypadkowo wybrane słowa mogą tworzyć zdanie dziwne znaczeniowo. Pytania budujesz w trybie zdania prostego. Przeczenie jest dostępne również w obu członach zdania złożonego.
 
 ## Zdanie złożone: dwa zdania i spójnik
 
@@ -71,7 +69,9 @@ Przykłady dostępne przez „Wylosuj przykład” w tym trybie:
 
 W kroku czasownika zaznacz „Przeczenie”, aby wstawić non, lub „Pytanie”, aby zmienić zakończenie i intonację wypowiedzi. Pytanie jest dostępne w zdaniu prostym poza rozkazem. Congiuntivo passato realizuje samodzielnie pytanie dubitatywne i utrzymuje ten wybór.
 
-„Strona czasownika” udostępnia stronę bierną przy dopuszczającym ją czasowniku przechodnim. Podmiot staje się wtedy odbiorcą czynności, np. Le lettere sono state lette. Wybierz w kroku podmiotu osobę lub rzecz, której dotyczy czynność. Dopełnienie znika, a wykonawcę pomijamy. Zmiana na czasownik nieprzechodni lub zwrotny przywraca stronę czynną.
+„Strona czasownika” udostępnia stronę bierną przy dopuszczającym ją czasowniku przechodnim. Podmiot staje się wtedy odbiorcą czynności, np. Le lettere sono state lette. Wybierz w kroku podmiotu osobę lub rzecz, której dotyczy czynność. Dla czasownika z wyborem konstrukcji ustaw najpierw „Z dopełnieniem”. Po przełączeniu na stronę bierną karta dopełnienia znika.
+
+![Strona bierna z objaśnieniami](../../../report/figures/skladnia/bierna.png) Zmiana na czasownik nieprzechodni lub zwrotny przywraca stronę czynną.
 
 Lavarsi, vestirsi, alzarsi i svegliarsi dobierają zaimek zwrotny do osoby. Czasy złożone używają essere. Dla io, tu, noi, voi i loro pole „Rodzaj podmiotu w uzgodnieniu” pozwala wybrać formy takie jak Noi ci siamo vestite. Lui i lei określają rodzaj bez dodatkowego wyboru.
 

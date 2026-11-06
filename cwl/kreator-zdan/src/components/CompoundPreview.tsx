@@ -105,8 +105,7 @@ export function CompoundPreview({ result }: { result: CompoundResult }) {
       </section>
       <p className="scope-note">
         <Layers size={15} />
-        Ćwiczymy dwa zdania twierdzące w presente. Program nie ocenia
-        sensowności ich połączenia.
+        Oba człony są w czasie presente. Każdy może zawierać przeczenie.
       </p>
     </aside>
   );

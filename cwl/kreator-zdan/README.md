@@ -42,7 +42,7 @@ npm run preview
 - [Przewodnik użytkownika ze zrzutami](docs/przewodnik.md).
 - [Źródła językowe, licencje i zakres weryfikacji](docs/zrodla-jezykowe.md).
 
-![Kreator zdań na komputerze](docs/screenshots/desktop.png)
+![Kreator zdań na komputerze](../../report/figures/skladnia/svo.png)
 
 ## Organizacja
 

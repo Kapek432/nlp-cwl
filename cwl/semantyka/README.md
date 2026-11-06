@@ -34,13 +34,13 @@ Pierwsze wykonanie analizuje korpus i zapisuje anotacje w `cache/`. Następne ko
 
 Parametry znajdują się w `config.yaml`. Ścieżki są rozwiązywane względem tego pliku. Główna analiza wykorzystuje `log1p` zliczeń i normalizację L2, a wariant porównawczy same zliczenia z normalizacją L2. Eksperyment obejmuje siatkę 5 × 10 (50 neuronów) oraz trzy ziarna losowe.
 
-Rzeczowniki z zerowymi wektorami są wykazane osobno i nie uczestniczą w uczeniu. Zero oznacza brak obserwacji, nie zakaz językowy. Rozpoznajemy wyłącznie bezpośrednie relacje `obj`, bez propagowania dopełnień przez koordynację, rekonstrukcji elips i strony biernej. Grupy wymagają interpretacji; sam niski błąd mapy nie dowodzi poprawności semantycznej.
+Do macierzy wybieramy rzeczowniki z co najmniej dwiema obserwacjami VO dla wybranych czasowników. Wszystkie wybrane profile uczestniczą w uczeniu. Rozpoznajemy wyłącznie bezpośrednie relacje `obj`, bez propagowania dopełnień przez koordynację, rekonstrukcji elips i strony biernej. Grupy wymagają interpretacji; sam niski błąd mapy nie dowodzi poprawności semantycznej.
 
 ## Filtr słownictwa
 
 Przed rankingiem i liczeniem par sprawdzamy zarówno formę tokenu, jak i lemat. Lemat musi zawierać co najmniej dwie litery alfabetu łacińskiego; zachowujemy akcenty, apostrofy i łączniki. Forma odmieniona może być jednoliterowa, np. `è` dla `essere`. Interpunkcja, liczby, skróty z kropkami oraz zależności `punct` są odrzucane także przy błędnym oznaczeniu `NOUN` lub `VERB`. Raport `outputs/rejected_lexemes.csv` pokazuje wykluczone kandydatury i ich częstości.
 
-Poprawne rzeczowniki `regia` oraz nazwy miesięcy pozostają w słowniku. Filtr nie korzysta z ręcznej listy niechcianych słów i nie rozstrzyga wszystkich błędów językowych parsera. Wyniki poniżej przeliczono po dodaniu filtra; wcześniejsze statystyki i mapa nie opisują już aktualnej wersji analizy.
+Poprawne rzeczowniki `regia` oraz nazwy miesięcy pozostają w słowniku. Filtr nie korzysta z ręcznej listy niechcianych słów i nie rozstrzyga wszystkich błędów językowych parsera. Filtr stosujemy przed wyborem list słownictwa.
 
 ## Wynik zapisanego eksperymentu
 
